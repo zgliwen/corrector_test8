@@ -1,0 +1,16 @@
+II	Liftoff	gene	4620105	4620476	.	-	.	ID=SPBCPT2R1.06c;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPBCPT2R1.06c_0;Name=SPBCPT2R1.06c
+II	Liftoff	mRNA	4620105	4620476	.	-	.	ID=SPBCPT2R1.06c.1;Parent=SPBCPT2R1.06c;product=S. pombe specific GPI anchored protein family;matches_ref_protein=True;valid_ORF=False;missing_stop_codon=True;extra_copy_number=0;Name=SPBCPT2R1.06c
+II	Liftoff	exon	4620105	4620476	.	-	.	ID=SPBCPT2R1.06c.1:exon:1;Parent=SPBCPT2R1.06c.1;product=S. pombe specific GPI anchored protein family;extra_copy_number=0;Name=SPBCPT2R1.06c
+II	Liftoff	CDS	4620105	4620476	.	-	0	ID=SPBCPT2R1.06c.1:CDS:1;Parent=SPBCPT2R1.06c.1;product=S. pombe specific GPI anchored protein family;extra_copy_number=0;Name=SPBCPT2R1.06c
+II	Liftoff	gene	4623357	4625053	.	-	.	ID=SPBCPT2R1.07c;so_term_name=pseudogene;coverage=1.0;sequence_ID=0.999;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPBCPT2R1.07c_0;Name=SPBCPT2R1.07c
+II	Liftoff	pseudogenic_transcript	4623357	4625053	.	-	.	ID=SPBCPT2R1.07c.1;Parent=SPBCPT2R1.07c;product=pseudogene malic enzyme;matches_ref_protein=True;valid_ORF=False;missing_stop_codon=True;extra_copy_number=0;Name=SPBCPT2R1.07c
+II	Liftoff	exon	4623357	4625053	.	-	.	ID=SPBCPT2R1.07c.1:exon:1;Parent=SPBCPT2R1.07c.1;product=pseudogene malic enzyme;extra_copy_number=0;Name=SPBCPT2R1.07c
+II	Liftoff	CDS	4623357	4625053	.	-	0	ID=SPBCPT2R1.07c.1:CDS:1;Parent=SPBCPT2R1.07c.1;product=pseudogene malic enzyme;extra_copy_number=0;Name=SPBCPT2R1.07c
+II	Liftoff	gene	4626300	4626932	.	+	.	ID=SPBCPT2R1.10;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=1;copy_num_ID=SPBCPT2R1.10_1;Name=SPBCPT2R1.10
+II	Liftoff	pseudogenic_transcript	4626300	4626932	.	+	.	ID=SPBCPT2R1.10.1;Parent=SPBCPT2R1.10;product=pseudogene;matches_ref_protein=True;valid_ORF=True;extra_copy_number=1;Name=SPBCPT2R1.10
+II	Liftoff	exon	4626300	4626932	.	+	.	ID=SPBCPT2R1.10.1:exon:1;Parent=SPBCPT2R1.10.1;product=pseudogene;extra_copy_number=1;Name=SPBCPT2R1.10
+II	Liftoff	CDS	4626300	4626932	.	+	0	ID=SPBCPT2R1.10.1:CDS:1;Parent=SPBCPT2R1.10.1;product=pseudogene;extra_copy_number=1;Name=SPBCPT2R1.10
+II	TBtools	gene	4626969	4632752	.	+	.	ID=SPBCPT2R1.08c;Name=tlh2;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=0.994;valid_ORFs=0;extra_copy_number=2;copy_num_ID=SPBCPT2R1.08c_2
+II	GSAman	mRNA	4626969	4632752	.	+	.	ID=SPBCPT2R1.08c.1;Parent=SPBCPT2R1.08c;product=RecQ type DNA helicase Tlh1;extra_copy_number=2;matches_ref_protein=False;valid_ORF=False;missing_stop_codon=True;Name=tlh2
+II	GSAman	exon	4626969	4632752	.	+	.	ID=SPBCPT2R1.08c.1:exon:1;Parent=SPBCPT2R1.08c.1;product=RecQ type DNA helicase Tlh1;extra_copy_number=2;Name=tlh2
+II	GSAman	CDS	4626969	4632752	.	+	0	ID=SPBCPT2R1.08c.1:CDS:1;Parent=SPBCPT2R1.08c.1;product=RecQ type DNA helicase Tlh1;extra_copy_number=2;Name=tlh2

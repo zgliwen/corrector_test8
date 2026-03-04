@@ -1,0 +1,23 @@
+II	Liftoff	gene	4602041	4602481	.	-	.	ID=SPBPB2B2.17c;Name=ftm7;characterisation_status=conserved unknown;uniprot=Q9HDU0;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB2B2.17c_0
+II	Liftoff	mRNA	4602041	4602481	.	-	.	ID=SPBPB2B2.17c.1;Parent=SPBPB2B2.17c;product=sub-telomeric 5Tm protein family Ftm7;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	4602041	4602481	.	-	.	ID=SPBPB2B2.17c.1:exon:1;Parent=SPBPB2B2.17c.1;product=sub-telomeric 5Tm protein family Ftm7;extra_copy_number=0
+II	Liftoff	CDS	4602041	4602481	.	-	0	ID=SPBPB2B2.17c.1:CDS:1;Parent=SPBPB2B2.17c.1;product=sub-telomeric 5Tm protein family Ftm7;extra_copy_number=0
+II	TBtools	gene	4602475	4603383	.	+	.	ID=SPBPB2B2.18;characterisation_status=conserved unknown;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB2B2.18_0
+II	GSAman	exon	4602475	4602548	.	+	.	ID=SPBPB2B2.18.1:exon:1;Parent=SPBPB2B2.18.1;product=conserved fungal protein, UPF0768 family;extra_copy_number=0
+II	GSAman	exon	4602797	4602942	.	+	.	ID=SPBPB2B2.18.1:exon:2;Parent=SPBPB2B2.18.1;product=conserved fungal protein, UPF0768 family;extra_copy_number=0
+II	GSAman	exon	4603153	4603383	.	+	.	ID=SPBPB2B2.18.1:exon:3;Parent=SPBPB2B2.18.1;product=conserved fungal protein, UPF0768 family;extra_copy_number=0
+II	TBtools	CDS	4602475	4602548	.	+	0	ID=SPBPB2B2.18.1:CDS:1;Parent=SPBPB2B2.18.1;product=conserved fungal protein, UPF0768 family;extra_copy_number=0
+II	GSAman	CDS	4602797	4602942	.	+	1	ID=SPBPB2B2.18.1:CDS:2;Parent=SPBPB2B2.18.1;product=conserved fungal protein, UPF0768 family;extra_copy_number=0
+II	Liftoff	CDS	4603153	4603383	.	+	2	ID=SPBPB2B2.18.1:CDS:3;Parent=SPBPB2B2.18.1;product=conserved fungal protein, UPF0768 family;extra_copy_number=0
+II	Liftoff	gene	4603995	4605347	.	-	.	ID=SPBPB2B2.19c;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB2B2.19c_0
+II	Liftoff	exon	4603995	4605347	.	-	.	ID=SPBPB2B2.19c.1:exon:1;Parent=SPBPB2B2.19c.1;product=S. pombe specific 5Tm protein family;extra_copy_number=0
+II	Liftoff	CDS	4603995	4605347	.	-	0	ID=SPBPB2B2.19c.1:CDS:1;Parent=SPBPB2B2.19c.1;product=S. pombe specific 5Tm protein family;extra_copy_number=0
+II	Liftoff	gene	4606691	4607558	.	-	.	ID=SPBCPT2R1.01c;Name=wdk10;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;uniprot=P0CS87;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBCPT2R1.01c_0
+II	Liftoff	mRNA	4606691	4607558	.	-	.	ID=SPBCPT2R1.01c.1;Parent=SPBCPT2R1.01c;product=S. pombe specific DUF999 family protein 9;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	4606691	4607010	.	-	.	ID=SPBCPT2R1.01c.1:exon:2;Parent=SPBCPT2R1.01c.1;product=S. pombe specific DUF999 family protein 9;extra_copy_number=0
+II	Liftoff	exon	4607069	4607558	.	-	.	ID=SPBCPT2R1.01c.1:exon:1;Parent=SPBCPT2R1.01c.1;product=S. pombe specific DUF999 family protein 9;extra_copy_number=0
+II	Liftoff	CDS	4606691	4607010	.	-	2	ID=SPBCPT2R1.01c.1:CDS:2;Parent=SPBCPT2R1.01c.1;product=S. pombe specific DUF999 family protein 9;extra_copy_number=0
+II	Liftoff	CDS	4607069	4607558	.	-	0	ID=SPBCPT2R1.01c.1:CDS:1;Parent=SPBCPT2R1.01c.1;product=S. pombe specific DUF999 family protein 9;extra_copy_number=0
+II	TBtools	gene	4608357	4609176	.	+	.	ID=SPBCPT2R1.02;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBCPT2R1.02_0
+II	GSAman	exon	4608357	4609176	.	+	.	ID=SPBCPT2R1.02.1:exon:1;Parent=SPBCPT2R1.02.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0
+II	GSAman	CDS	4608357	4609176	.	+	0	ID=SPBCPT2R1.02.1:CDS:1;Parent=SPBCPT2R1.02.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0

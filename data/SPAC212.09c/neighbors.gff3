@@ -1,0 +1,20 @@
+I	TBtools	gene	11260	17025	.	-	.	ID=SPAC212.11;Name=tlh1;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=0.998;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPAC212.11_0
+I	GSAman	mRNA	11260	17025	.	-	.	ID=SPAC212.11.1;Parent=SPAC212.11;product=RecQ type DNA helicase;extra_copy_number=0;matches_ref_protein=False;valid_ORF=False;missing_stop_codon=True;Name=tlh1
+I	GSAman	exon	11260	17025	.	-	.	ID=SPAC212.11.1:exon:1;Parent=SPAC212.11.1;product=RecQ type DNA helicase;extra_copy_number=0;Name=tlh1
+I	GSAman	CDS	11260	17025	.	-	0	ID=SPAC212.11.1:CDS:1;Parent=SPAC212.11.1;product=RecQ type DNA helicase;extra_copy_number=0;Name=tlh1
+I	Liftoff	gene	17062	17694	.	-	.	ID=SPAC212.10;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC212.10_0;Name=SPAC212.10
+I	Liftoff	pseudogenic_transcript	17089	17694	.	-	.	ID=SPAC212.10.1;Parent=SPAC212.10;product=pseudogene malic acid transport protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPAC212.10
+I	Liftoff	exon	17062	17694	.	-	.	ID=SPAC212.10.1:exon:1;Parent=SPAC212.10.1;product=pseudogene malic acid transport protein;extra_copy_number=0;Name=SPAC212.10
+I	Liftoff	CDS	17062	17694	.	-	0	ID=SPAC212.10.1:CDS:1;Parent=SPAC212.10.1;product=pseudogene malic acid transport protein;extra_copy_number=0;Name=SPAC212.10
+I	Liftoff	gene	18942	20637	.	+	.	ID=SPAC212.09c;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPAC212.09c_0;Name=SPAC212.09c
+I	Liftoff	pseudogenic_transcript	18942	20637	.	+	.	ID=SPAC212.09c.1;Parent=SPAC212.09c;product=pseudogene, malic enzyme with 2 frameshifts;matches_ref_protein=True;valid_ORF=False;missing_start_codon=True;extra_copy_number=0;Name=SPAC212.09c
+I	Liftoff	exon	18942	20637	.	+	.	ID=SPAC212.09c.1:exon:1;Parent=SPAC212.09c.1;product=pseudogene, malic enzyme with 2 frameshifts;extra_copy_number=0;Name=SPAC212.09c
+I	Liftoff	CDS	18942	20637	.	+	0	ID=SPAC212.09c.1:CDS:1;Parent=SPAC212.09c.1;product=pseudogene, malic enzyme with 2 frameshifts;extra_copy_number=0;Name=SPAC212.09c
+I	Liftoff	gene	23521	24357	.	+	.	ID=SPAC212.08c;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;uniprot=Q9HGP7;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC212.08c_0;Name=SPAC212.08c
+I	Liftoff	mRNA	23521	24357	.	+	.	ID=SPAC212.08c.1;Parent=SPAC212.08c;product=S. pombe specific GPI anchored protein family 1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPAC212.08c
+I	Liftoff	exon	23521	24357	.	+	.	ID=SPAC212.08c.1:exon:1;Parent=SPAC212.08c.1;product=S. pombe specific GPI anchored protein family 1;extra_copy_number=0;Name=SPAC212.08c
+I	Liftoff	CDS	23521	24357	.	+	0	ID=SPAC212.08c.1:CDS:1;Parent=SPAC212.08c.1;product=S. pombe specific GPI anchored protein family 1;extra_copy_number=0;Name=SPAC212.08c
+I	Liftoff	gene	25028	25918	.	+	.	ID=SPAC212.07c;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPAC212.07c_0;Name=SPAC212.07c
+I	Liftoff	pseudogenic_transcript	25028	25918	.	+	.	ID=SPAC212.07c.1;Parent=SPAC212.07c;product=pseudogene;matches_ref_protein=True;valid_ORF=False;missing_start_codon=True;extra_copy_number=0;Name=SPAC212.07c
+I	Liftoff	exon	25028	25918	.	+	.	ID=SPAC212.07c.1:exon:1;Parent=SPAC212.07c.1;product=pseudogene;extra_copy_number=0;Name=SPAC212.07c
+I	Liftoff	CDS	25028	25918	.	+	0	ID=SPAC212.07c.1:CDS:1;Parent=SPAC212.07c.1;product=pseudogene;extra_copy_number=0;Name=SPAC212.07c

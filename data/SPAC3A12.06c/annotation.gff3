@@ -1,0 +1,46 @@
+I	Liftoff	gene	1435745	1436674	.	-	.	ID=SPAC3A12.03c;Name=meu34;characterisation_status=biological role inferred;uniprot=P87119;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC3A12.03c_0
+I	Liftoff	mRNA	1435745	1436674	.	-	.	ID=SPAC3A12.03c.1;Parent=SPAC3A12.03c;product=ubiquitin-protein ligase E3 Meu34, human ZNRF3 homolog;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1435745	1436674	.	-	.	ID=SPAC3A12.03c.1:exon:1;Parent=SPAC3A12.03c.1;product=ubiquitin-protein ligase E3 Meu34, human ZNRF3 homolog;extra_copy_number=0
+I	Liftoff	CDS	1435745	1436674	.	-	0	ID=SPAC3A12.03c.1:CDS:1;Parent=SPAC3A12.03c.1;product=ubiquitin-protein ligase E3 Meu34, human ZNRF3 homolog;extra_copy_number=0
+I	Liftoff	gene	1437165	1438066	.	-	.	ID=SPAC3A12.04c;Name=rpp1;characterisation_status=biological role published;uniprot=A0AAN2HA83;so_term_name=protein_coding_gene;coverage=0.998;sequence_ID=0.998;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC3A12.04c_0
+I	Liftoff	mRNA	1437165	1438066	.	-	.	ID=SPAC3A12.04c.1;Parent=SPAC3A12.04c;product=RNase P and RNase MRP subunit p30, Rpp1;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1437165	1437665	.	-	.	ID=SPAC3A12.04c.1:exon:4;Parent=SPAC3A12.04c.1;product=RNase P and RNase MRP subunit p30, Rpp1;extra_copy_number=0
+I	Liftoff	exon	1437735	1437833	.	-	.	ID=SPAC3A12.04c.1:exon:3;Parent=SPAC3A12.04c.1;product=RNase P and RNase MRP subunit p30, Rpp1;extra_copy_number=0
+I	Liftoff	exon	1437876	1437934	.	-	.	ID=SPAC3A12.04c.1:exon:2;Parent=SPAC3A12.04c.1;product=RNase P and RNase MRP subunit p30, Rpp1;extra_copy_number=0
+I	Liftoff	exon	1437982	1438066	.	-	.	ID=SPAC3A12.04c.1:exon:1;Parent=SPAC3A12.04c.1;product=RNase P and RNase MRP subunit p30, Rpp1;extra_copy_number=0
+I	Liftoff	CDS	1437165	1437665	.	-	0	ID=SPAC3A12.04c.1:CDS:4;Parent=SPAC3A12.04c.1;product=RNase P and RNase MRP subunit p30, Rpp1;extra_copy_number=0
+I	Liftoff	CDS	1437735	1437833	.	-	0	ID=SPAC3A12.04c.1:CDS:3;Parent=SPAC3A12.04c.1;product=RNase P and RNase MRP subunit p30, Rpp1;extra_copy_number=0
+I	Liftoff	CDS	1437876	1437934	.	-	2	ID=SPAC3A12.04c.1:CDS:2;Parent=SPAC3A12.04c.1;product=RNase P and RNase MRP subunit p30, Rpp1;extra_copy_number=0
+I	Liftoff	CDS	1437982	1438066	.	-	0	ID=SPAC3A12.04c.1:CDS:1;Parent=SPAC3A12.04c.1;product=RNase P and RNase MRP subunit p30, Rpp1;extra_copy_number=0
+I	TBtools	gene	1438717	1442417	.	-	.	ID=SPAC3A12.05c;Name=taf2;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC3A12.05c_0
+I	GSAman	mRNA	1438717	1442417	.	-	.	ID=SPAC3A12.05c.1;Parent=SPAC3A12.05c;product=TATA-binding protein associated factor Taf2;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+I	GSAman	exon	1438717	1439652	.	-	.	ID=SPAC3A12.05c.1:exon:4;Parent=SPAC3A12.05c.1;product=TATA-binding protein associated factor Taf2;extra_copy_number=0
+I	GSAman	exon	1439693	1442121	.	-	.	ID=SPAC3A12.05c.1:exon:3;Parent=SPAC3A12.05c.1;product=TATA-binding protein associated factor Taf2;extra_copy_number=0
+I	GSAman	exon	1442213	1442336	.	-	.	ID=SPAC3A12.05c.1:exon:2;Parent=SPAC3A12.05c.1;product=TATA-binding protein associated factor Taf2;extra_copy_number=0
+I	GSAman	exon	1442376	1442417	.	-	.	ID=SPAC3A12.05c.1:exon:1;Parent=SPAC3A12.05c.1;product=TATA-binding protein associated factor Taf2;extra_copy_number=0
+I	GSAman	CDS	1438717	1439652	.	-	0	ID=SPAC3A12.05c.1:CDS:4;Parent=SPAC3A12.05c.1;product=TATA-binding protein associated factor Taf2;extra_copy_number=0
+I	GSAman	CDS	1439693	1442121	.	-	2	ID=SPAC3A12.05c.1:CDS:3;Parent=SPAC3A12.05c.1;product=TATA-binding protein associated factor Taf2;extra_copy_number=0
+I	GSAman	CDS	1442213	1442336	.	-	0	ID=SPAC3A12.05c.1:CDS:2;Parent=SPAC3A12.05c.1;product=TATA-binding protein associated factor Taf2;extra_copy_number=0
+I	GSAman	CDS	1442376	1442417	.	-	0	ID=SPAC3A12.05c.1:CDS:1;Parent=SPAC3A12.05c.1;product=TATA-binding protein associated factor Taf2;extra_copy_number=0
+I	TBtools	gene	1442928	1445207	.	-	.	ID=SPAC3A12.06c;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC3A12.06c_0
+I	GSAman	mRNA	1442928	1445207	.	-	.	ID=SPAC3A12.06c.1;Parent=SPAC3A12.06c;product=sodium/calcium exchanger;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+I	GSAman	exon	1442928	1445207	.	-	.	ID=SPAC3A12.06c.1:exon:1;Parent=SPAC3A12.06c.1;product=sodium/calcium exchanger;extra_copy_number=0
+I	GSAman	CDS	1442928	1445207	.	-	0	ID=SPAC3A12.06c.1:CDS:1;Parent=SPAC3A12.06c.1;product=sodium/calcium exchanger;extra_copy_number=0
+I	Liftoff	gene	1445553	1445879	.	-	.	ID=SPAC3A12.19;Name=mrpl27;characterisation_status=biological role inferred;uniprot=Q5WRL1;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC3A12.19_0
+I	Liftoff	mRNA	1445553	1445879	.	-	.	ID=SPAC3A12.19.1;Parent=SPAC3A12.19;product=mitochondrial ribosomal protein subunit L41;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1445553	1445657	.	-	.	ID=SPAC3A12.19.1:exon:2;Parent=SPAC3A12.19.1;product=mitochondrial ribosomal protein subunit L41;extra_copy_number=0
+I	Liftoff	exon	1445703	1445879	.	-	.	ID=SPAC3A12.19.1:exon:1;Parent=SPAC3A12.19.1;product=mitochondrial ribosomal protein subunit L41;extra_copy_number=0
+I	Liftoff	CDS	1445553	1445657	.	-	0	ID=SPAC3A12.19.1:CDS:2;Parent=SPAC3A12.19.1;product=mitochondrial ribosomal protein subunit L41;extra_copy_number=0
+I	Liftoff	CDS	1445703	1445879	.	-	0	ID=SPAC3A12.19.1:CDS:1;Parent=SPAC3A12.19.1;product=mitochondrial ribosomal protein subunit L41;extra_copy_number=0
+I	Liftoff	gene	1446457	1446919	.	+	.	ID=SPAC3A12.07;Name=rpb11;characterisation_status=biological role published;uniprot=P87123;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC3A12.07_0
+I	Liftoff	mRNA	1446457	1446919	.	+	.	ID=SPAC3A12.07.1;Parent=SPAC3A12.07;product=DNA-directed RNA polymerase II complex subunit Rpb11;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1446457	1446506	.	+	.	ID=SPAC3A12.07.1:exon:1;Parent=SPAC3A12.07.1;product=DNA-directed RNA polymerase II complex subunit Rpb11;extra_copy_number=0
+I	Liftoff	exon	1446552	1446641	.	+	.	ID=SPAC3A12.07.1:exon:2;Parent=SPAC3A12.07.1;product=DNA-directed RNA polymerase II complex subunit Rpb11;extra_copy_number=0
+I	Liftoff	exon	1446688	1446919	.	+	.	ID=SPAC3A12.07.1:exon:3;Parent=SPAC3A12.07.1;product=DNA-directed RNA polymerase II complex subunit Rpb11;extra_copy_number=0
+I	Liftoff	CDS	1446457	1446506	.	+	0	ID=SPAC3A12.07.1:CDS:1;Parent=SPAC3A12.07.1;product=DNA-directed RNA polymerase II complex subunit Rpb11;extra_copy_number=0
+I	Liftoff	CDS	1446552	1446641	.	+	1	ID=SPAC3A12.07.1:CDS:2;Parent=SPAC3A12.07.1;product=DNA-directed RNA polymerase II complex subunit Rpb11;extra_copy_number=0
+I	Liftoff	CDS	1446688	1446919	.	+	1	ID=SPAC3A12.07.1:CDS:3;Parent=SPAC3A12.07.1;product=DNA-directed RNA polymerase II complex subunit Rpb11;extra_copy_number=0
+I	Liftoff	gene	1447643	1448287	.	+	.	ID=SPAC3A12.08;characterisation_status=biological role inferred;uniprot=P87124;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC3A12.08_0
+I	Liftoff	mRNA	1447643	1448287	.	+	.	ID=SPAC3A12.08.1;Parent=SPAC3A12.08;product=acyl-coenzyme A thioesterase;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1447643	1448287	.	+	.	ID=SPAC3A12.08.1:exon:1;Parent=SPAC3A12.08.1;product=acyl-coenzyme A thioesterase;extra_copy_number=0
+I	Liftoff	CDS	1447643	1448287	.	+	0	ID=SPAC3A12.08.1:CDS:1;Parent=SPAC3A12.08.1;product=acyl-coenzyme A thioesterase;extra_copy_number=0

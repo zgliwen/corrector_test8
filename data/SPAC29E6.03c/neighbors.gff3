@@ -1,0 +1,36 @@
+I	Liftoff	gene	4425556	4427202	.	+	.	ID=SPAC29E6.01;Name=pof11;characterisation_status=biological role published;uniprot=Q09855;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC29E6.01_0
+I	Liftoff	mRNA	4425556	4427202	.	+	.	ID=SPAC29E6.01.1;Parent=SPAC29E6.01;product=F-box/WD repeat protein Pof11;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=pof11
+I	Liftoff	exon	4425556	4425682	.	+	.	ID=SPAC29E6.01.1:exon:1;Parent=SPAC29E6.01.1;product=F-box/WD repeat protein Pof11;extra_copy_number=0;Name=pof11
+I	Liftoff	exon	4425758	4425852	.	+	.	ID=SPAC29E6.01.1:exon:2;Parent=SPAC29E6.01.1;product=F-box/WD repeat protein Pof11;extra_copy_number=0;Name=pof11
+I	Liftoff	exon	4425904	4427202	.	+	.	ID=SPAC29E6.01.1:exon:3;Parent=SPAC29E6.01.1;product=F-box/WD repeat protein Pof11;extra_copy_number=0;Name=pof11
+I	Liftoff	CDS	4425556	4425682	.	+	0	ID=SPAC29E6.01.1:CDS:1;Parent=SPAC29E6.01.1;product=F-box/WD repeat protein Pof11;extra_copy_number=0;Name=pof11
+I	Liftoff	CDS	4425758	4425852	.	+	2	ID=SPAC29E6.01.1:CDS:2;Parent=SPAC29E6.01.1;product=F-box/WD repeat protein Pof11;extra_copy_number=0;Name=pof11
+I	Liftoff	CDS	4425904	4427202	.	+	0	ID=SPAC29E6.01.1:CDS:3;Parent=SPAC29E6.01.1;product=F-box/WD repeat protein Pof11;extra_copy_number=0;Name=pof11
+I	Liftoff	gene	4427626	4429475	.	+	.	ID=SPAC29E6.02;Name=prp3;characterisation_status=biological role published;uniprot=Q09856;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC29E6.02_0
+I	Liftoff	mRNA	4427626	4429475	.	+	.	ID=SPAC29E6.02.1;Parent=SPAC29E6.02;product=U4/U6 x U5 tri-snRNP complex subunit Prp3;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=prp3
+I	Liftoff	exon	4427626	4427706	.	+	.	ID=SPAC29E6.02.1:exon:1;Parent=SPAC29E6.02.1;product=U4/U6 x U5 tri-snRNP complex subunit Prp3;extra_copy_number=0;Name=prp3
+I	Liftoff	exon	4427757	4427915	.	+	.	ID=SPAC29E6.02.1:exon:2;Parent=SPAC29E6.02.1;product=U4/U6 x U5 tri-snRNP complex subunit Prp3;extra_copy_number=0;Name=prp3
+I	Liftoff	exon	4427962	4428621	.	+	.	ID=SPAC29E6.02.1:exon:3;Parent=SPAC29E6.02.1;product=U4/U6 x U5 tri-snRNP complex subunit Prp3;extra_copy_number=0;Name=prp3
+I	Liftoff	exon	4428664	4428974	.	+	.	ID=SPAC29E6.02.1:exon:4;Parent=SPAC29E6.02.1;product=U4/U6 x U5 tri-snRNP complex subunit Prp3;extra_copy_number=0;Name=prp3
+I	Liftoff	exon	4429058	4429475	.	+	.	ID=SPAC29E6.02.1:exon:5;Parent=SPAC29E6.02.1;product=U4/U6 x U5 tri-snRNP complex subunit Prp3;extra_copy_number=0;Name=prp3
+I	Liftoff	CDS	4427626	4427706	.	+	0	ID=SPAC29E6.02.1:CDS:1;Parent=SPAC29E6.02.1;product=U4/U6 x U5 tri-snRNP complex subunit Prp3;extra_copy_number=0;Name=prp3
+I	Liftoff	CDS	4427757	4427915	.	+	0	ID=SPAC29E6.02.1:CDS:2;Parent=SPAC29E6.02.1;product=U4/U6 x U5 tri-snRNP complex subunit Prp3;extra_copy_number=0;Name=prp3
+I	Liftoff	CDS	4427962	4428621	.	+	0	ID=SPAC29E6.02.1:CDS:3;Parent=SPAC29E6.02.1;product=U4/U6 x U5 tri-snRNP complex subunit Prp3;extra_copy_number=0;Name=prp3
+I	Liftoff	CDS	4428664	4428974	.	+	0	ID=SPAC29E6.02.1:CDS:4;Parent=SPAC29E6.02.1;product=U4/U6 x U5 tri-snRNP complex subunit Prp3;extra_copy_number=0;Name=prp3
+I	Liftoff	CDS	4429058	4429475	.	+	1	ID=SPAC29E6.02.1:CDS:5;Parent=SPAC29E6.02.1;product=U4/U6 x U5 tri-snRNP complex subunit Prp3;extra_copy_number=0;Name=prp3
+I	Liftoff	gene	4429529	4432878	.	-	.	ID=SPAC29E6.03c;Name=uso1;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=0.999;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC29E6.03c_0
+I	Liftoff	mRNA	4429529	4432878	.	-	.	ID=SPAC29E6.03c.1;Parent=SPAC29E6.03c;product=ER to Golgi tether Uso1;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0;Name=uso1
+I	Liftoff	exon	4429529	4432636	.	-	.	ID=SPAC29E6.03c.1:exon:2;Parent=SPAC29E6.03c.1;product=ER to Golgi tether Uso1;extra_copy_number=0;Name=uso1
+I	Liftoff	exon	4432711	4432878	.	-	.	ID=SPAC29E6.03c.1:exon:1;Parent=SPAC29E6.03c.1;product=ER to Golgi tether Uso1;extra_copy_number=0;Name=uso1
+I	Liftoff	CDS	4429529	4432636	.	-	0	ID=SPAC29E6.03c.1:CDS:2;Parent=SPAC29E6.03c.1;product=ER to Golgi tether Uso1;extra_copy_number=0;Name=uso1
+I	Liftoff	CDS	4432711	4432878	.	-	0	ID=SPAC29E6.03c.1:CDS:1;Parent=SPAC29E6.03c.1;product=ER to Golgi tether Uso1;extra_copy_number=0;Name=uso1
+I	Liftoff	gene	4433313	4433930	.	+	.	ID=SPAC29E6.04;Name=nnf1;characterisation_status=biological role published;uniprot=Q09858;so_term_name=protein_coding_gene;coverage=0.998;sequence_ID=0.998;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC29E6.04_0
+I	Liftoff	mRNA	4433313	4433930	.	+	.	ID=SPAC29E6.04.1;Parent=SPAC29E6.04;product=MIS12/MIND complex subunit Nnf1;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0;Name=nnf1
+I	Liftoff	exon	4433313	4433930	.	+	.	ID=SPAC29E6.04.1:exon:1;Parent=SPAC29E6.04.1;product=MIS12/MIND complex subunit Nnf1;extra_copy_number=0;Name=nnf1
+I	Liftoff	CDS	4433313	4433930	.	+	0	ID=SPAC29E6.04.1:CDS:1;Parent=SPAC29E6.04.1;product=MIS12/MIND complex subunit Nnf1;extra_copy_number=0;Name=nnf1
+I	Liftoff	gene	4434144	4434711	.	-	.	ID=SPAC29E6.05c;Name=mxr1;characterisation_status=biological role published;uniprot=Q09859;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC29E6.05c_0
+I	Liftoff	mRNA	4434144	4434711	.	-	.	ID=SPAC29E6.05c.1;Parent=SPAC29E6.05c;product=peptide-methionine (S)-S-oxide reductase MsrA;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=mxr1
+I	Liftoff	exon	4434144	4434172	.	-	.	ID=SPAC29E6.05c.1:exon:2;Parent=SPAC29E6.05c.1;product=peptide-methionine (S)-S-oxide reductase MsrA;extra_copy_number=0;Name=mxr1
+I	Liftoff	exon	4434228	4434711	.	-	.	ID=SPAC29E6.05c.1:exon:1;Parent=SPAC29E6.05c.1;product=peptide-methionine (S)-S-oxide reductase MsrA;extra_copy_number=0;Name=mxr1
+I	Liftoff	CDS	4434144	4434172	.	-	2	ID=SPAC29E6.05c.1:CDS:2;Parent=SPAC29E6.05c.1;product=peptide-methionine (S)-S-oxide reductase MsrA;extra_copy_number=0;Name=mxr1
+I	Liftoff	CDS	4434228	4434711	.	-	0	ID=SPAC29E6.05c.1:CDS:1;Parent=SPAC29E6.05c.1;product=peptide-methionine (S)-S-oxide reductase MsrA;extra_copy_number=0;Name=mxr1

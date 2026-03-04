@@ -1,0 +1,20 @@
+III	Liftoff	gene	2471527	2473257	.	+	.	ID=SPCC569.05c;characterisation_status=biological role inferred;uniprot=Q9Y7S4;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC569.05c_0;Name=SPCC569.05c
+III	Liftoff	mRNA	2471527	2473257	.	+	.	ID=SPCC569.05c.1;Parent=SPCC569.05c;product=plasma membrane spermidine family transmembrane transporter;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPCC569.05c
+III	Liftoff	exon	2471527	2473257	.	+	.	ID=SPCC569.05c.1:exon:1;Parent=SPCC569.05c.1;product=plasma membrane spermidine family transmembrane transporter;extra_copy_number=0;Name=SPCC569.05c
+III	Liftoff	CDS	2471527	2473257	.	+	0	ID=SPCC569.05c.1:CDS:1;Parent=SPCC569.05c.1;product=plasma membrane spermidine family transmembrane transporter;extra_copy_number=0;Name=SPCC569.05c
+III	Liftoff	gene	2474410	2474775	.	-	.	ID=SPCC569.04;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;uniprot=Q9Y7S3;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC569.04_0;Name=SPCC569.04
+III	Liftoff	mRNA	2474410	2474775	.	-	.	ID=SPCC569.04.1;Parent=SPCC569.04;product=Schizosaccharomyces pombe specific protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPCC569.04
+III	Liftoff	exon	2474410	2474775	.	-	.	ID=SPCC569.04.1:exon:1;Parent=SPCC569.04.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPCC569.04
+III	Liftoff	CDS	2474410	2474775	.	-	0	ID=SPCC569.04.1:CDS:1;Parent=SPCC569.04.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPCC569.04
+III	Liftoff	gene	2477525	2478715	.	-	.	ID=SPCC569.03;Name=tdk12;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC569.03_0
+III	Liftoff	mRNA	2477525	2478715	.	-	.	ID=SPCC569.03.1;Parent=SPCC569.03;product=tdk family toxin-antidote meiotic driver;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=tdk12
+III	Liftoff	exon	2477525	2478715	.	-	.	ID=SPCC569.03.1:exon:1;Parent=SPCC569.03.1;product=tdk family toxin-antidote meiotic driver;extra_copy_number=0;Name=tdk12
+III	Liftoff	CDS	2477525	2478715	.	-	0	ID=SPCC569.03.1:CDS:1;Parent=SPCC569.03.1;product=tdk family toxin-antidote meiotic driver;extra_copy_number=0;Name=tdk12
+III	Liftoff	gene	2479803	2480144	.	+	.	ID=SPCC569.02c;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;uniprot=Q9Y7S1;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC569.02c_0;Name=SPCC569.02c
+III	Liftoff	mRNA	2479803	2480144	.	+	.	ID=SPCC569.02c.1;Parent=SPCC569.02c;product=S. pombe specific UPF0321 family protein 2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPCC569.02c
+III	Liftoff	exon	2479803	2480144	.	+	.	ID=SPCC569.02c.1:exon:1;Parent=SPCC569.02c.1;product=S. pombe specific UPF0321 family protein 2;extra_copy_number=0;Name=SPCC569.02c
+III	Liftoff	CDS	2479803	2480144	.	+	0	ID=SPCC569.02c.1:CDS:1;Parent=SPCC569.02c.1;product=S. pombe specific UPF0321 family protein 2;extra_copy_number=0;Name=SPCC569.02c
+III	Liftoff	gene	2481882	2482853	.	+	.	ID=SPCC569.01c;Name=tdk13;characterisation_status=biological role published;uniprot=Q9Y7S0;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC569.01c_0
+III	Liftoff	mRNA	2481882	2482853	.	+	.	ID=SPCC569.01c.1;Parent=SPCC569.01c;product=tdk family toxin-antidote meiotic driver;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=tdk13
+III	Liftoff	exon	2481882	2482853	.	+	.	ID=SPCC569.01c.1:exon:1;Parent=SPCC569.01c.1;product=tdk family toxin-antidote meiotic driver;extra_copy_number=0;Name=tdk13
+III	Liftoff	CDS	2481882	2482853	.	+	0	ID=SPCC569.01c.1:CDS:1;Parent=SPCC569.01c.1;product=tdk family toxin-antidote meiotic driver;extra_copy_number=0;Name=tdk13

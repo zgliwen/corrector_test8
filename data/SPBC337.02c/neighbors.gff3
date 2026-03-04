@@ -1,0 +1,30 @@
+II	Liftoff	gene	1076682	1080379	.	-	.	ID=SPBC146.13c;Name=myo1;characterisation_status=biological role published;uniprot=Q9Y7Z8;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC146.13c_0
+II	Liftoff	mRNA	1076682	1080379	.	-	.	ID=SPBC146.13c.1;Parent=SPBC146.13c;product=myosin type I;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=myo1
+II	Liftoff	exon	1076682	1080332	.	-	.	ID=SPBC146.13c.1:exon:2;Parent=SPBC146.13c.1;product=myosin type I;extra_copy_number=0;Name=myo1
+II	Liftoff	exon	1080377	1080379	.	-	.	ID=SPBC146.13c.1:exon:1;Parent=SPBC146.13c.1;product=myosin type I;extra_copy_number=0;Name=myo1
+II	Liftoff	CDS	1076682	1080332	.	-	0	ID=SPBC146.13c.1:CDS:2;Parent=SPBC146.13c.1;product=myosin type I;extra_copy_number=0;Name=myo1
+II	Liftoff	CDS	1080377	1080379	.	-	0	ID=SPBC146.13c.1:CDS:1;Parent=SPBC146.13c.1;product=myosin type I;extra_copy_number=0;Name=myo1
+II	Liftoff	gene	1081565	1084387	.	-	.	ID=SPBC146.14c;Name=sec26;characterisation_status=biological role inferred;uniprot=Q9UUF7;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC146.14c_0
+II	Liftoff	mRNA	1081565	1084387	.	-	.	ID=SPBC146.14c.1;Parent=SPBC146.14c;product=coatomer beta subunit;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=sec26
+II	Liftoff	exon	1081565	1084387	.	-	.	ID=SPBC146.14c.1:exon:1;Parent=SPBC146.14c.1;product=coatomer beta subunit;extra_copy_number=0;Name=sec26
+II	Liftoff	CDS	1081565	1084387	.	-	0	ID=SPBC146.14c.1:CDS:1;Parent=SPBC146.14c.1;product=coatomer beta subunit;extra_copy_number=0;Name=sec26
+II	Liftoff	gene	1085306	1086225	.	-	.	ID=SPBC337.02c;Name=tdk5;characterisation_status=biological role published;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPBC337.02c_0
+II	Liftoff	pseudogenic_transcript	1085306	1086225	.	-	.	ID=SPBC337.02c.1;Parent=SPBC337.02c;product=tdk family toxin-antidote meiotic driver;matches_ref_protein=True;valid_ORF=False;missing_stop_codon=True;extra_copy_number=0;Name=tdk5
+II	Liftoff	exon	1085306	1086225	.	-	.	ID=SPBC337.02c.1:exon:1;Parent=SPBC337.02c.1;product=tdk family toxin-antidote meiotic driver;extra_copy_number=0;Name=tdk5
+II	Liftoff	CDS	1085306	1086225	.	-	0	ID=SPBC337.02c.1:CDS:1;Parent=SPBC337.02c.1;product=tdk family toxin-antidote meiotic driver;extra_copy_number=0;Name=tdk5
+II	Liftoff	gene	1087987	1089313	.	+	.	ID=SPBC337.03;Name=rhn1;characterisation_status=biological role published;uniprot=O74814;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC337.03_0
+II	Liftoff	mRNA	1087987	1089313	.	+	.	ID=SPBC337.03.1;Parent=SPBC337.03;product=RNA polymerase II 3' end processing-associated factor;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=rhn1
+II	Liftoff	exon	1087987	1088134	.	+	.	ID=SPBC337.03.1:exon:1;Parent=SPBC337.03.1;product=RNA polymerase II 3' end processing-associated factor;extra_copy_number=0;Name=rhn1
+II	Liftoff	exon	1088183	1088283	.	+	.	ID=SPBC337.03.1:exon:2;Parent=SPBC337.03.1;product=RNA polymerase II 3' end processing-associated factor;extra_copy_number=0;Name=rhn1
+II	Liftoff	exon	1088352	1088546	.	+	.	ID=SPBC337.03.1:exon:3;Parent=SPBC337.03.1;product=RNA polymerase II 3' end processing-associated factor;extra_copy_number=0;Name=rhn1
+II	Liftoff	exon	1088594	1089313	.	+	.	ID=SPBC337.03.1:exon:4;Parent=SPBC337.03.1;product=RNA polymerase II 3' end processing-associated factor;extra_copy_number=0;Name=rhn1
+II	Liftoff	CDS	1087987	1088134	.	+	0	ID=SPBC337.03.1:CDS:1;Parent=SPBC337.03.1;product=RNA polymerase II 3' end processing-associated factor;extra_copy_number=0;Name=rhn1
+II	Liftoff	CDS	1088183	1088283	.	+	2	ID=SPBC337.03.1:CDS:2;Parent=SPBC337.03.1;product=RNA polymerase II 3' end processing-associated factor;extra_copy_number=0;Name=rhn1
+II	Liftoff	CDS	1088352	1088546	.	+	0	ID=SPBC337.03.1:CDS:3;Parent=SPBC337.03.1;product=RNA polymerase II 3' end processing-associated factor;extra_copy_number=0;Name=rhn1
+II	Liftoff	CDS	1088594	1089313	.	+	0	ID=SPBC337.03.1:CDS:4;Parent=SPBC337.03.1;product=RNA polymerase II 3' end processing-associated factor;extra_copy_number=0;Name=rhn1
+II	Liftoff	gene	1089526	1090834	.	+	.	ID=SPBC337.04;Name=ppk27;characterisation_status=biological role inferred;uniprot=O74815;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC337.04_0
+II	Liftoff	mRNA	1089526	1090834	.	+	.	ID=SPBC337.04.1;Parent=SPBC337.04;product=calcium/calmodulin-dependent protein kinase Ppk27;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=ppk27
+II	Liftoff	exon	1089526	1090231	.	+	.	ID=SPBC337.04.1:exon:1;Parent=SPBC337.04.1;product=calcium/calmodulin-dependent protein kinase Ppk27;extra_copy_number=0;Name=ppk27
+II	Liftoff	exon	1090299	1090834	.	+	.	ID=SPBC337.04.1:exon:2;Parent=SPBC337.04.1;product=calcium/calmodulin-dependent protein kinase Ppk27;extra_copy_number=0;Name=ppk27
+II	Liftoff	CDS	1089526	1090231	.	+	0	ID=SPBC337.04.1:CDS:1;Parent=SPBC337.04.1;product=calcium/calmodulin-dependent protein kinase Ppk27;extra_copy_number=0;Name=ppk27
+II	Liftoff	CDS	1090299	1090834	.	+	2	ID=SPBC337.04.1:CDS:2;Parent=SPBC337.04.1;product=calcium/calmodulin-dependent protein kinase Ppk27;extra_copy_number=0;Name=ppk27

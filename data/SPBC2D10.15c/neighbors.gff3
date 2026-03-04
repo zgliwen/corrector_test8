@@ -1,0 +1,36 @@
+II	Liftoff	gene	3088740	3090253	.	+	.	ID=SPBC2D10.13;Name=est1;characterisation_status=biological role published;uniprot=O74804;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC2D10.13_0
+II	Liftoff	mRNA	3088740	3090253	.	+	.	ID=SPBC2D10.13.1;Parent=SPBC2D10.13;product=telomerase regulator Est1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=est1
+II	Liftoff	exon	3088740	3088991	.	+	.	ID=SPBC2D10.13.1:exon:1;Parent=SPBC2D10.13.1;product=telomerase regulator Est1;extra_copy_number=0;Name=est1
+II	Liftoff	exon	3089033	3090253	.	+	.	ID=SPBC2D10.13.1:exon:2;Parent=SPBC2D10.13.1;product=telomerase regulator Est1;extra_copy_number=0;Name=est1
+II	Liftoff	CDS	3088740	3088991	.	+	0	ID=SPBC2D10.13.1:CDS:1;Parent=SPBC2D10.13.1;product=telomerase regulator Est1;extra_copy_number=0;Name=est1
+II	Liftoff	CDS	3089033	3090253	.	+	0	ID=SPBC2D10.13.1:CDS:2;Parent=SPBC2D10.13.1;product=telomerase regulator Est1;extra_copy_number=0;Name=est1
+II	Liftoff	gene	3090371	3094880	.	-	.	ID=SPBC2D10.14c;Name=myo51;characterisation_status=biological role published;uniprot=O74805;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC2D10.14c_0
+II	Liftoff	mRNA	3090371	3094880	.	-	.	ID=SPBC2D10.14c.1;Parent=SPBC2D10.14c;product=myosin type V;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=myo51
+II	Liftoff	exon	3090371	3090836	.	-	.	ID=SPBC2D10.14c.1:exon:3;Parent=SPBC2D10.14c.1;product=myosin type V;extra_copy_number=0;Name=myo51
+II	Liftoff	exon	3090876	3094796	.	-	.	ID=SPBC2D10.14c.1:exon:2;Parent=SPBC2D10.14c.1;product=myosin type V;extra_copy_number=0;Name=myo51
+II	Liftoff	exon	3094852	3094880	.	-	.	ID=SPBC2D10.14c.1:exon:1;Parent=SPBC2D10.14c.1;product=myosin type V;extra_copy_number=0;Name=myo51
+II	Liftoff	CDS	3090371	3090836	.	-	1	ID=SPBC2D10.14c.1:CDS:3;Parent=SPBC2D10.14c.1;product=myosin type V;extra_copy_number=0;Name=myo51
+II	Liftoff	CDS	3090876	3094796	.	-	1	ID=SPBC2D10.14c.1:CDS:2;Parent=SPBC2D10.14c.1;product=myosin type V;extra_copy_number=0;Name=myo51
+II	Liftoff	CDS	3094852	3094880	.	-	0	ID=SPBC2D10.14c.1:CDS:1;Parent=SPBC2D10.14c.1;product=myosin type V;extra_copy_number=0;Name=myo51
+II	TBtools	gene	3095390	3096236	.	-	.	ID=SPBC2D10.15c;Name=pth1;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC2D10.15c_0
+II	GSAman	mRNA	3095390	3096236	.	-	.	ID=SPBC2D10.15c.1;Parent=SPBC2D10.15c;product=mitochondrial peptidyl-tRNA hydrolase Pth1;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=pth1
+II	GSAman	exon	3095390	3095563	.	-	.	ID=SPBC2D10.15c.1:exon:4;Parent=SPBC2D10.15c.1;product=mitochondrial peptidyl-tRNA hydrolase Pth1;extra_copy_number=0;Name=pth1
+II	GSAman	exon	3095600	3095645	.	-	.	ID=SPBC2D10.15c.1:exon:3;Parent=SPBC2D10.15c.1;product=mitochondrial peptidyl-tRNA hydrolase Pth1;extra_copy_number=0;Name=pth1
+II	GSAman	exon	3095685	3095989	.	-	.	ID=SPBC2D10.15c.1:exon:2;Parent=SPBC2D10.15c.1;product=mitochondrial peptidyl-tRNA hydrolase Pth1;extra_copy_number=0;Name=pth1
+II	GSAman	exon	3096216	3096236	.	-	.	ID=SPBC2D10.15c.1:exon:1;Parent=SPBC2D10.15c.1;product=mitochondrial peptidyl-tRNA hydrolase Pth1;extra_copy_number=0;Name=pth1
+II	GSAman	CDS	3095390	3095563	.	-	0	ID=SPBC2D10.15c.1:CDS:4;Parent=SPBC2D10.15c.1;product=mitochondrial peptidyl-tRNA hydrolase Pth1;extra_copy_number=0;Name=pth1
+II	GSAman	CDS	3095600	3095645	.	-	1	ID=SPBC2D10.15c.1:CDS:3;Parent=SPBC2D10.15c.1;product=mitochondrial peptidyl-tRNA hydrolase Pth1;extra_copy_number=0;Name=pth1
+II	GSAman	CDS	3095685	3095989	.	-	0	ID=SPBC2D10.15c.1:CDS:2;Parent=SPBC2D10.15c.1;product=mitochondrial peptidyl-tRNA hydrolase Pth1;extra_copy_number=0;Name=pth1
+II	GSAman	CDS	3096216	3096236	.	-	0	ID=SPBC2D10.15c.1:CDS:1;Parent=SPBC2D10.15c.1;product=mitochondrial peptidyl-tRNA hydrolase Pth1;extra_copy_number=0;Name=pth1
+II	Liftoff	gene	3096518	3096945	.	+	.	ID=SPBC2D10.16;Name=mhf1;characterisation_status=biological role published;uniprot=O74807;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC2D10.16_0
+II	Liftoff	mRNA	3096518	3096945	.	+	.	ID=SPBC2D10.16.1;Parent=SPBC2D10.16;product=CENP-S ortholog, FANCM-MHF complex subunit Mhf1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=mhf1
+II	Liftoff	exon	3096518	3096529	.	+	.	ID=SPBC2D10.16.1:exon:1;Parent=SPBC2D10.16.1;product=CENP-S ortholog, FANCM-MHF complex subunit Mhf1;extra_copy_number=0;Name=mhf1
+II	Liftoff	exon	3096575	3096753	.	+	.	ID=SPBC2D10.16.1:exon:2;Parent=SPBC2D10.16.1;product=CENP-S ortholog, FANCM-MHF complex subunit Mhf1;extra_copy_number=0;Name=mhf1
+II	Liftoff	exon	3096804	3096945	.	+	.	ID=SPBC2D10.16.1:exon:3;Parent=SPBC2D10.16.1;product=CENP-S ortholog, FANCM-MHF complex subunit Mhf1;extra_copy_number=0;Name=mhf1
+II	Liftoff	CDS	3096518	3096529	.	+	0	ID=SPBC2D10.16.1:CDS:1;Parent=SPBC2D10.16.1;product=CENP-S ortholog, FANCM-MHF complex subunit Mhf1;extra_copy_number=0;Name=mhf1
+II	Liftoff	CDS	3096575	3096753	.	+	0	ID=SPBC2D10.16.1:CDS:2;Parent=SPBC2D10.16.1;product=CENP-S ortholog, FANCM-MHF complex subunit Mhf1;extra_copy_number=0;Name=mhf1
+II	Liftoff	CDS	3096804	3096945	.	+	1	ID=SPBC2D10.16.1:CDS:3;Parent=SPBC2D10.16.1;product=CENP-S ortholog, FANCM-MHF complex subunit Mhf1;extra_copy_number=0;Name=mhf1
+II	Liftoff	gene	3097304	3101020	.	+	.	ID=SPBC2D10.17;Name=clr1;characterisation_status=biological role published;uniprot=O74808;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC2D10.17_0
+II	Liftoff	mRNA	3097304	3101020	.	+	.	ID=SPBC2D10.17.1;Parent=SPBC2D10.17;product=SHREC complex intermodule linker subunit Clr1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=clr1
+II	Liftoff	exon	3097304	3101020	.	+	.	ID=SPBC2D10.17.1:exon:1;Parent=SPBC2D10.17.1;product=SHREC complex intermodule linker subunit Clr1;extra_copy_number=0;Name=clr1
+II	Liftoff	CDS	3097304	3101020	.	+	0	ID=SPBC2D10.17.1:CDS:1;Parent=SPBC2D10.17.1;product=SHREC complex intermodule linker subunit Clr1;extra_copy_number=0;Name=clr1

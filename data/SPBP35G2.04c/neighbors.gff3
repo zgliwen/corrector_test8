@@ -1,0 +1,42 @@
+II	Liftoff	gene	1019197	1019820	.	+	.	ID=SPBP35G2.02;Name=txc1;characterisation_status=biological role published;uniprot=Q9P7A1;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=0.998;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBP35G2.02_0
+II	Liftoff	mRNA	1019197	1019820	.	+	.	ID=SPBP35G2.02.1;Parent=SPBP35G2.02;product=26S proteasome co-factor Txc1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=txc1
+II	Liftoff	exon	1019197	1019820	.	+	.	ID=SPBP35G2.02.1:exon:1;Parent=SPBP35G2.02.1;product=26S proteasome co-factor Txc1;extra_copy_number=0;Name=txc1
+II	Liftoff	CDS	1019197	1019820	.	+	0	ID=SPBP35G2.02.1:CDS:1;Parent=SPBP35G2.02.1;product=26S proteasome co-factor Txc1;extra_copy_number=0;Name=txc1
+II	Liftoff	gene	1020232	1021253	.	-	.	ID=SPBP35G2.03c;Name=sgo1;characterisation_status=biological role published;uniprot=Q9P7A0;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBP35G2.03c_0
+II	Liftoff	mRNA	1020232	1021253	.	-	.	ID=SPBP35G2.03c.1;Parent=SPBP35G2.03c;product=meiotic cohesin protection protein, shugoshin, Sgo1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=sgo1
+II	Liftoff	exon	1020232	1021090	.	-	.	ID=SPBP35G2.03c.1:exon:2;Parent=SPBP35G2.03c.1;product=meiotic cohesin protection protein, shugoshin, Sgo1;extra_copy_number=0;Name=sgo1
+II	Liftoff	exon	1021153	1021253	.	-	.	ID=SPBP35G2.03c.1:exon:1;Parent=SPBP35G2.03c.1;product=meiotic cohesin protection protein, shugoshin, Sgo1;extra_copy_number=0;Name=sgo1
+II	Liftoff	CDS	1020232	1021090	.	-	1	ID=SPBP35G2.03c.1:CDS:2;Parent=SPBP35G2.03c.1;product=meiotic cohesin protection protein, shugoshin, Sgo1;extra_copy_number=0;Name=sgo1
+II	Liftoff	CDS	1021153	1021253	.	-	0	ID=SPBP35G2.03c.1:CDS:1;Parent=SPBP35G2.03c.1;product=meiotic cohesin protection protein, shugoshin, Sgo1;extra_copy_number=0;Name=sgo1
+II	TBtools	gene	1021494	1022520	.	-	.	ID=SPBP35G2.04c;characterisation_status=Schizosaccharomyces specific protein, uncharacterized;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBP35G2.04c_0;Name=SPBP35G2.04c
+II	GSAman	mRNA	1021494	1022520	.	-	.	ID=SPBP35G2.04c.1;Parent=SPBP35G2.04c;product=Schizosaccharomyces specific protein;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=SPBP35G2.04c
+II	GSAman	exon	1021494	1021751	.	-	.	ID=SPBP35G2.04c.1:exon:4;Parent=SPBP35G2.04c.1;product=Schizosaccharomyces specific protein;extra_copy_number=0;Name=SPBP35G2.04c
+II	GSAman	exon	1021937	1022180	.	-	.	ID=SPBP35G2.04c.1:exon:3;Parent=SPBP35G2.04c.1;product=Schizosaccharomyces specific protein;extra_copy_number=0;Name=SPBP35G2.04c
+II	GSAman	exon	1022265	1022357	.	-	.	ID=SPBP35G2.04c.1:exon:2;Parent=SPBP35G2.04c.1;product=Schizosaccharomyces specific protein;extra_copy_number=0;Name=SPBP35G2.04c
+II	GSAman	exon	1022450	1022520	.	-	.	ID=SPBP35G2.04c.1:exon:1;Parent=SPBP35G2.04c.1;product=Schizosaccharomyces specific protein;extra_copy_number=0;Name=SPBP35G2.04c
+II	GSAman	CDS	1021494	1021751	.	-	0	ID=SPBP35G2.04c.1:CDS:4;Parent=SPBP35G2.04c.1;product=Schizosaccharomyces specific protein;extra_copy_number=0;Name=SPBP35G2.04c
+II	GSAman	CDS	1021937	1022180	.	-	1	ID=SPBP35G2.04c.1:CDS:3;Parent=SPBP35G2.04c.1;product=Schizosaccharomyces specific protein;extra_copy_number=0;Name=SPBP35G2.04c
+II	GSAman	CDS	1022265	1022357	.	-	1	ID=SPBP35G2.04c.1:CDS:2;Parent=SPBP35G2.04c.1;product=Schizosaccharomyces specific protein;extra_copy_number=0;Name=SPBP35G2.04c
+II	GSAman	CDS	1022450	1022520	.	-	0	ID=SPBP35G2.04c.1:CDS:1;Parent=SPBP35G2.04c.1;product=Schizosaccharomyces specific protein;extra_copy_number=0;Name=SPBP35G2.04c
+II	Liftoff	gene	1023443	1024934	.	-	.	ID=SPBP35G2.05c;Name=cki2;characterisation_status=biological role published;uniprot=P40234;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBP35G2.05c_0
+II	Liftoff	mRNA	1023443	1024934	.	-	.	ID=SPBP35G2.05c.1;Parent=SPBP35G2.05c;product=serine/threonine protein kinase (CK1 family) Cki2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=cki2
+II	Liftoff	exon	1023443	1024405	.	-	.	ID=SPBP35G2.05c.1:exon:4;Parent=SPBP35G2.05c.1;product=serine/threonine protein kinase (CK1 family) Cki2;extra_copy_number=0;Name=cki2
+II	Liftoff	exon	1024471	1024619	.	-	.	ID=SPBP35G2.05c.1:exon:3;Parent=SPBP35G2.05c.1;product=serine/threonine protein kinase (CK1 family) Cki2;extra_copy_number=0;Name=cki2
+II	Liftoff	exon	1024687	1024756	.	-	.	ID=SPBP35G2.05c.1:exon:2;Parent=SPBP35G2.05c.1;product=serine/threonine protein kinase (CK1 family) Cki2;extra_copy_number=0;Name=cki2
+II	Liftoff	exon	1024809	1024934	.	-	.	ID=SPBP35G2.05c.1:exon:1;Parent=SPBP35G2.05c.1;product=serine/threonine protein kinase (CK1 family) Cki2;extra_copy_number=0;Name=cki2
+II	Liftoff	CDS	1023443	1024405	.	-	0	ID=SPBP35G2.05c.1:CDS:4;Parent=SPBP35G2.05c.1;product=serine/threonine protein kinase (CK1 family) Cki2;extra_copy_number=0;Name=cki2
+II	Liftoff	CDS	1024471	1024619	.	-	2	ID=SPBP35G2.05c.1:CDS:3;Parent=SPBP35G2.05c.1;product=serine/threonine protein kinase (CK1 family) Cki2;extra_copy_number=0;Name=cki2
+II	Liftoff	CDS	1024687	1024756	.	-	0	ID=SPBP35G2.05c.1:CDS:2;Parent=SPBP35G2.05c.1;product=serine/threonine protein kinase (CK1 family) Cki2;extra_copy_number=0;Name=cki2
+II	Liftoff	CDS	1024809	1024934	.	-	0	ID=SPBP35G2.05c.1:CDS:1;Parent=SPBP35G2.05c.1;product=serine/threonine protein kinase (CK1 family) Cki2;extra_copy_number=0;Name=cki2
+II	Liftoff	gene	1025535	1029118	.	-	.	ID=SPBP35G2.06c;Name=nup131;characterisation_status=biological role published;uniprot=Q9P797;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBP35G2.06c_0
+II	Liftoff	mRNA	1025535	1029118	.	-	.	ID=SPBP35G2.06c.1;Parent=SPBP35G2.06c;product=nucleoporin, WD repeat Nup131;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=nup131
+II	Liftoff	exon	1025535	1026667	.	-	.	ID=SPBP35G2.06c.1:exon:5;Parent=SPBP35G2.06c.1;product=nucleoporin, WD repeat Nup131;extra_copy_number=0;Name=nup131
+II	Liftoff	exon	1026709	1027063	.	-	.	ID=SPBP35G2.06c.1:exon:4;Parent=SPBP35G2.06c.1;product=nucleoporin, WD repeat Nup131;extra_copy_number=0;Name=nup131
+II	Liftoff	exon	1027103	1027488	.	-	.	ID=SPBP35G2.06c.1:exon:3;Parent=SPBP35G2.06c.1;product=nucleoporin, WD repeat Nup131;extra_copy_number=0;Name=nup131
+II	Liftoff	exon	1027530	1027623	.	-	.	ID=SPBP35G2.06c.1:exon:2;Parent=SPBP35G2.06c.1;product=nucleoporin, WD repeat Nup131;extra_copy_number=0;Name=nup131
+II	Liftoff	exon	1027658	1029118	.	-	.	ID=SPBP35G2.06c.1:exon:1;Parent=SPBP35G2.06c.1;product=nucleoporin, WD repeat Nup131;extra_copy_number=0;Name=nup131
+II	Liftoff	CDS	1025535	1026667	.	-	2	ID=SPBP35G2.06c.1:CDS:5;Parent=SPBP35G2.06c.1;product=nucleoporin, WD repeat Nup131;extra_copy_number=0;Name=nup131
+II	Liftoff	CDS	1026709	1027063	.	-	0	ID=SPBP35G2.06c.1:CDS:4;Parent=SPBP35G2.06c.1;product=nucleoporin, WD repeat Nup131;extra_copy_number=0;Name=nup131
+II	Liftoff	CDS	1027103	1027488	.	-	2	ID=SPBP35G2.06c.1:CDS:3;Parent=SPBP35G2.06c.1;product=nucleoporin, WD repeat Nup131;extra_copy_number=0;Name=nup131
+II	Liftoff	CDS	1027530	1027623	.	-	0	ID=SPBP35G2.06c.1:CDS:2;Parent=SPBP35G2.06c.1;product=nucleoporin, WD repeat Nup131;extra_copy_number=0;Name=nup131
+II	Liftoff	CDS	1027658	1029118	.	-	0	ID=SPBP35G2.06c.1:CDS:1;Parent=SPBP35G2.06c.1;product=nucleoporin, WD repeat Nup131;extra_copy_number=0;Name=nup131

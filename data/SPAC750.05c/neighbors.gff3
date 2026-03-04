@@ -1,0 +1,28 @@
+I	Liftoff	gene	5589303	5589743	.	-	.	ID=SPAC750.04c;Name=ftm3;characterisation_status=conserved unknown;uniprot=P0CU06;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC750.04c_0
+I	Liftoff	mRNA	5589303	5589743	.	-	.	ID=SPAC750.04c.1;Parent=SPAC750.04c;product=sub-telomeric 5Tm protein family Ftm3;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=ftm3
+I	Liftoff	exon	5589303	5589743	.	-	.	ID=SPAC750.04c.1:exon:1;Parent=SPAC750.04c.1;product=sub-telomeric 5Tm protein family Ftm3;extra_copy_number=0;Name=ftm3
+I	Liftoff	CDS	5589303	5589743	.	-	0	ID=SPAC750.04c.1:CDS:1;Parent=SPAC750.04c.1;product=sub-telomeric 5Tm protein family Ftm3;extra_copy_number=0;Name=ftm3
+I	Liftoff	gene	5589737	5590686	.	+	.	ID=SPA2025.08;characterisation_status=conserved unknown;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPA2025.08_0;Name=SPA2025.08
+I	Liftoff	mRNA	5589737	5590686	.	+	.	ID=SPA2025.08.1;Parent=SPA2025.08;product=conserved fungal protein,UPF0768 family;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=SPA2025.08
+I	Liftoff	exon	5589737	5589810	.	+	.	ID=SPA2025.08.1:exon:1;Parent=SPA2025.08.1;product=conserved fungal protein,UPF0768 family;extra_copy_number=0;Name=SPA2025.08
+I	Liftoff	exon	5590060	5590073	.	+	.	ID=SPA2025.08.1:exon:2;Parent=SPA2025.08.1;product=conserved fungal protein,UPF0768 family;extra_copy_number=0;Name=SPA2025.08
+I	Liftoff	exon	5590175	5590245	.	+	.	ID=SPA2025.08.1:exon:3;Parent=SPA2025.08.1;product=conserved fungal protein,UPF0768 family;extra_copy_number=0;Name=SPA2025.08
+I	Liftoff	exon	5590456	5590686	.	+	.	ID=SPA2025.08.1:exon:4;Parent=SPA2025.08.1;product=conserved fungal protein,UPF0768 family;extra_copy_number=0;Name=SPA2025.08
+I	Liftoff	CDS	5589737	5589810	.	+	0	ID=SPA2025.08.1:CDS:1;Parent=SPA2025.08.1;extra_copy_number=0;product=conserved fungal protein,UPF0768 family;Name=SPA2025.08
+I	Liftoff	CDS	5590060	5590073	.	+	1	ID=SPA2025.08.1:CDS:2;Parent=SPA2025.08.1;product=conserved fungal protein,UPF0768 family;extra_copy_number=0;Name=SPA2025.08
+I	Liftoff	CDS	5590175	5590245	.	+	2	ID=SPA2025.08.1:CDS:3;Parent=SPA2025.08.1;product=conserved fungal protein,UPF0768 family;extra_copy_number=0;Name=SPA2025.08
+I	Liftoff	CDS	5590456	5590686	.	+	0	ID=SPA2025.08.1:CDS:4;Parent=SPA2025.08.1;product=conserved fungal protein,UPF0768 family;extra_copy_number=0;Name=SPA2025.08
+I	Liftoff	gene	5591298	5592650	.	-	.	ID=SPAC750.05c;Name=ftm4;characterisation_status=conserved unknown;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC750.05c_0
+I	Liftoff	pseudogenic_transcript	5591298	5592650	.	-	.	ID=SPAC750.05c.1;Parent=SPAC750.05c;product=sub-telomeric 5Tm protein family Ftm4;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=ftm4
+I	Liftoff	exon	5591298	5592650	.	-	.	ID=SPAC750.05c.1:exon:1;Parent=SPAC750.05c.1;product=sub-telomeric 5Tm protein family Ftm4;extra_copy_number=0;Name=ftm4
+I	Liftoff	CDS	5591298	5592650	.	-	0	ID=SPAC750.05c.1:CDS:1;Parent=SPAC750.05c.1;product=sub-telomeric 5Tm protein family Ftm4;extra_copy_number=0;Name=ftm4
+I	Liftoff	gene	5593995	5594895	.	-	.	ID=SPAC750.06c;Name=wdk4;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;uniprot=Q9P3E5;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC750.06c_0
+I	Liftoff	mRNA	5593995	5594895	.	-	.	ID=SPAC750.06c.1;Parent=SPAC750.06c;product=S. pombe specific DUF999 family protein 4;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=wdk4
+I	Liftoff	exon	5593995	5594347	.	-	.	ID=SPAC750.06c.1:exon:2;Parent=SPAC750.06c.1;product=S. pombe specific DUF999 family protein 4;extra_copy_number=0;Name=wdk4
+I	Liftoff	exon	5594406	5594895	.	-	.	ID=SPAC750.06c.1:exon:1;Parent=SPAC750.06c.1;product=S. pombe specific DUF999 family protein 4;extra_copy_number=0;Name=wdk4
+I	Liftoff	CDS	5593995	5594347	.	-	2	ID=SPAC750.06c.1:CDS:2;Parent=SPAC750.06c.1;product=S. pombe specific DUF999 family protein 4;extra_copy_number=0;Name=wdk4
+I	Liftoff	CDS	5594406	5594895	.	-	0	ID=SPAC750.06c.1:CDS:1;Parent=SPAC750.06c.1;product=S. pombe specific DUF999 family protein 4;extra_copy_number=0;Name=wdk4
+I	Liftoff	gene	5595467	5595658	.	-	.	ID=SPA2025.09;so_term_name=pseudogene;coverage=1.0;sequence_ID=0.994;valid_ORFs=0;extra_copy_number=2;copy_num_ID=SPA2025.09_2;Name=SPA2025.09
+I	Liftoff	pseudogenic_transcript	5595467	5595658	.	-	.	ID=SPA2025.09.1;Parent=SPA2025.09;product=pseudogene, possibly truncated by rearrangement and LTR;matches_ref_protein=False;valid_ORF=False;missing_start_codon=True;extra_copy_number=2;Name=SPA2025.09
+I	Liftoff	exon	5595467	5595658	.	-	.	ID=SPA2025.09.1:exon:1;Parent=SPA2025.09.1;product=pseudogene, possibly truncated by rearrangement and LTR;extra_copy_number=2;Name=SPA2025.09
+I	Liftoff	CDS	5595467	5595658	.	-	0	ID=SPA2025.09.1:CDS:1;Parent=SPA2025.09.1;product=pseudogene, possibly truncated by rearrangement and LTR;extra_copy_number=2;Name=SPA2025.09

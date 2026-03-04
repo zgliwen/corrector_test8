@@ -1,0 +1,36 @@
+I	Liftoff	gene	3124261	3125480	.	-	.	ID=SPAC589.05c;Name=qng1;characterisation_status=biological role published;uniprot=Q9HDZ9;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC589.05c_0
+I	Liftoff	mRNA	3124261	3125480	.	-	.	ID=SPAC589.05c.1;Parent=SPAC589.05c;product=tRNA queuosine nucleoside glycosylase Qng1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=qng1
+I	Liftoff	exon	3124261	3125113	.	-	.	ID=SPAC589.05c.1:exon:3;Parent=SPAC589.05c.1;product=tRNA queuosine nucleoside glycosylase Qng1;extra_copy_number=0;Name=qng1
+I	Liftoff	exon	3125247	3125395	.	-	.	ID=SPAC589.05c.1:exon:2;Parent=SPAC589.05c.1;product=tRNA queuosine nucleoside glycosylase Qng1;extra_copy_number=0;Name=qng1
+I	Liftoff	exon	3125442	3125480	.	-	.	ID=SPAC589.05c.1:exon:1;Parent=SPAC589.05c.1;product=tRNA queuosine nucleoside glycosylase Qng1;extra_copy_number=0;Name=qng1
+I	Liftoff	CDS	3124261	3125113	.	-	1	ID=SPAC589.05c.1:CDS:3;Parent=SPAC589.05c.1;product=tRNA queuosine nucleoside glycosylase Qng1;extra_copy_number=0;Name=qng1
+I	Liftoff	CDS	3125247	3125395	.	-	0	ID=SPAC589.05c.1:CDS:2;Parent=SPAC589.05c.1;product=tRNA queuosine nucleoside glycosylase Qng1;extra_copy_number=0;Name=qng1
+I	Liftoff	CDS	3125442	3125480	.	-	0	ID=SPAC589.05c.1:CDS:1;Parent=SPAC589.05c.1;product=tRNA queuosine nucleoside glycosylase Qng1;extra_copy_number=0;Name=qng1
+I	Liftoff	gene	3125933	3126683	.	-	.	ID=SPAC589.06c;Name=snd302;characterisation_status=biological role inferred;uniprot=Q9HDZ8;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC589.06c_0
+I	Liftoff	mRNA	3125933	3126683	.	-	.	ID=SPAC589.06c.1;Parent=SPAC589.06c;product=SRP-independent ER targeting protein Snd3b;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=snd302
+I	Liftoff	exon	3125933	3126529	.	-	.	ID=SPAC589.06c.1:exon:2;Parent=SPAC589.06c.1;product=SRP-independent ER targeting protein Snd3b;extra_copy_number=0;Name=snd302
+I	Liftoff	exon	3126672	3126683	.	-	.	ID=SPAC589.06c.1:exon:1;Parent=SPAC589.06c.1;product=SRP-independent ER targeting protein Snd3b;extra_copy_number=0;Name=snd302
+I	Liftoff	CDS	3125933	3126529	.	-	0	ID=SPAC589.06c.1:CDS:2;Parent=SPAC589.06c.1;product=SRP-independent ER targeting protein Snd3b;extra_copy_number=0;Name=snd302
+I	Liftoff	CDS	3126672	3126683	.	-	0	ID=SPAC589.06c.1:CDS:1;Parent=SPAC589.06c.1;product=SRP-independent ER targeting protein Snd3b;extra_copy_number=0;Name=snd302
+I	TBtools	gene	3127307	3128749	.	-	.	ID=SPAC589.07c;Name=atg1801;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC589.07c_0
+I	GSAman	mRNA	3127307	3128749	.	-	.	ID=SPAC589.07c.1;Parent=SPAC589.07c;product=autophagy associated WD repeat protein Atg18a;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=atg1801
+I	GSAman	exon	3127307	3127328	.	-	.	ID=SPAC589.07c.1:exon:6;Parent=SPAC589.07c.1;product=autophagy associated WD repeat protein Atg18a;extra_copy_number=0;Name=atg1801
+I	GSAman	exon	3127397	3128117	.	-	.	ID=SPAC589.07c.1:exon:5;Parent=SPAC589.07c.1;product=autophagy associated WD repeat protein Atg18a;extra_copy_number=0;Name=atg1801
+I	GSAman	exon	3128183	3128342	.	-	.	ID=SPAC589.07c.1:exon:4;Parent=SPAC589.07c.1;product=autophagy associated WD repeat protein Atg18a;extra_copy_number=0;Name=atg1801
+I	GSAman	exon	3128405	3128511	.	-	.	ID=SPAC589.07c.1:exon:3;Parent=SPAC589.07c.1;product=autophagy associated WD repeat protein Atg18a;extra_copy_number=0;Name=atg1801
+I	GSAman	exon	3128577	3128650	.	-	.	ID=SPAC589.07c.1:exon:2;Parent=SPAC589.07c.1;product=autophagy associated WD repeat protein Atg18a;extra_copy_number=0;Name=atg1801
+I	GSAman	exon	3128697	3128749	.	-	.	ID=SPAC589.07c.1:exon:1;Parent=SPAC589.07c.1;product=autophagy associated WD repeat protein Atg18a;extra_copy_number=0;Name=atg1801
+I	GSAman	CDS	3127307	3127328	.	-	1	ID=SPAC589.07c.1:CDS:6;Parent=SPAC589.07c.1;product=autophagy associated WD repeat protein Atg18a;extra_copy_number=0;Name=atg1801
+I	GSAman	CDS	3127397	3128117	.	-	2	ID=SPAC589.07c.1:CDS:5;Parent=SPAC589.07c.1;product=autophagy associated WD repeat protein Atg18a;extra_copy_number=0;Name=atg1801
+I	GSAman	CDS	3128183	3128342	.	-	0	ID=SPAC589.07c.1:CDS:4;Parent=SPAC589.07c.1;product=autophagy associated WD repeat protein Atg18a;extra_copy_number=0;Name=atg1801
+I	GSAman	CDS	3128405	3128511	.	-	2	ID=SPAC589.07c.1:CDS:3;Parent=SPAC589.07c.1;product=autophagy associated WD repeat protein Atg18a;extra_copy_number=0;Name=atg1801
+I	GSAman	CDS	3128577	3128650	.	-	1	ID=SPAC589.07c.1:CDS:2;Parent=SPAC589.07c.1;product=autophagy associated WD repeat protein Atg18a;extra_copy_number=0;Name=atg1801
+I	GSAman	CDS	3128697	3128749	.	-	0	ID=SPAC589.07c.1:CDS:1;Parent=SPAC589.07c.1;product=autophagy associated WD repeat protein Atg18a;extra_copy_number=0;Name=atg1801
+I	Liftoff	gene	3129338	3129805	.	-	.	ID=SPAC589.08c;Name=dam1;characterisation_status=biological role published;uniprot=Q9HDZ6;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC589.08c_0
+I	Liftoff	mRNA	3129338	3129805	.	-	.	ID=SPAC589.08c.1;Parent=SPAC589.08c;product=DASH complex subunit Dam1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=dam1
+I	Liftoff	exon	3129338	3129805	.	-	.	ID=SPAC589.08c.1:exon:1;Parent=SPAC589.08c.1;product=DASH complex subunit Dam1;extra_copy_number=0;Name=dam1
+I	Liftoff	CDS	3129338	3129805	.	-	0	ID=SPAC589.08c.1:CDS:1;Parent=SPAC589.08c.1;product=DASH complex subunit Dam1;extra_copy_number=0;Name=dam1
+I	Liftoff	gene	3129804	3130970	.	+	.	ID=SPAC589.09;Name=csr101;characterisation_status=biological role inferred;uniprot=Q9HDZ5;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC589.09_0
+I	Liftoff	mRNA	3129804	3130970	.	+	.	ID=SPAC589.09.1;Parent=SPAC589.09;product=sec14 cytosolic factor family, phospholipid-intermembrane transfer protein Csr1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=csr101
+I	Liftoff	exon	3129804	3130970	.	+	.	ID=SPAC589.09.1:exon:1;Parent=SPAC589.09.1;product=sec14 cytosolic factor family, phospholipid-intermembrane transfer protein Csr1;extra_copy_number=0;Name=csr101
+I	Liftoff	CDS	3129804	3130970	.	+	0	ID=SPAC589.09.1:CDS:1;Parent=SPAC589.09.1;product=sec14 cytosolic factor family, phospholipid-intermembrane transfer protein Csr1;extra_copy_number=0;Name=csr101

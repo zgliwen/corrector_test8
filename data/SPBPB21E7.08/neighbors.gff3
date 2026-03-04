@@ -1,0 +1,20 @@
+II	Liftoff	gene	98123	98620	.	+	.	ID=SPBPB21E7.06;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPBPB21E7.06_0;Name=SPBPB21E7.06
+II	Liftoff	pseudogenic_transcript	98123	98620	.	+	.	ID=SPBPB21E7.06.1;Parent=SPBPB21E7.06;product=pseudogene;matches_ref_protein=True;valid_ORF=False;missing_start_codon=True;extra_copy_number=0;Name=SPBPB21E7.06
+II	Liftoff	exon	98123	98620	.	+	.	ID=SPBPB21E7.06.1:exon:1;Parent=SPBPB21E7.06.1;product=pseudogene;extra_copy_number=0;Name=SPBPB21E7.06
+II	Liftoff	CDS	98123	98620	.	+	0	ID=SPBPB21E7.06.1:CDS:1;Parent=SPBPB21E7.06.1;product=pseudogene;extra_copy_number=0;Name=SPBPB21E7.06
+II	Liftoff	gene	99972	100862	.	+	.	ID=SPBPB21E7.07;Name=aes1;characterisation_status=conserved unknown;uniprot=Q8NIL3;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB21E7.07_0
+II	Liftoff	mRNA	99972	100862	.	+	.	ID=SPBPB21E7.07.1;Parent=SPBPB21E7.07;product=phenazine biosynthesis PhzF protein family;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=aes1
+II	Liftoff	exon	99972	100862	.	+	.	ID=SPBPB21E7.07.1:exon:1;Parent=SPBPB21E7.07.1;product=phenazine biosynthesis PhzF protein family;extra_copy_number=0;Name=aes1
+II	Liftoff	CDS	99972	100862	.	+	0	ID=SPBPB21E7.07.1:CDS:1;Parent=SPBPB21E7.07.1;product=phenazine biosynthesis PhzF protein family;extra_copy_number=0;Name=aes1
+II	TBtools	gene	101841	103173	.	+	.	ID=SPBPB21E7.08;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPBPB21E7.08_0;Name=SPBPB21E7.08
+II	GSAman	pseudogenic_transcript	101841	103173	.	+	.	ID=SPBPB21E7.08.1;Parent=SPBPB21E7.08;product=pseudogene;Name=SPBPB21E7.08
+II	GSAman	exon	101841	103173	.	+	.	ID=SPBPB21E7.08.1:exon:1;Parent=SPBPB21E7.08.1;product=pseudogene;Name=SPBPB21E7.08
+II	GSAman	CDS	101841	103173	.	+	0	ID=SPBPB21E7.08.1:CDS:1;Parent=SPBPB21E7.08.1;product=pseudogene;Name=SPBPB21E7.08
+II	Liftoff	gene	106086	107168	.	+	.	ID=SPBPB21E7.09;characterisation_status=biological role inferred;uniprot=Q8NKC0;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB21E7.09_0;Name=SPBPB21E7.09
+II	Liftoff	mRNA	106086	107168	.	+	.	ID=SPBPB21E7.09.1;Parent=SPBPB21E7.09;product=L-asparaginase;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPBPB21E7.09
+II	Liftoff	exon	106086	107168	.	+	.	ID=SPBPB21E7.09.1:exon:1;Parent=SPBPB21E7.09.1;product=L-asparaginase;extra_copy_number=0;Name=SPBPB21E7.09
+II	Liftoff	CDS	106086	107168	.	+	0	ID=SPBPB21E7.09.1:CDS:1;Parent=SPBPB21E7.09.1;product=L-asparaginase;extra_copy_number=0;Name=SPBPB21E7.09
+II	Liftoff	gene	109836	111554	.	-	.	ID=SPBC460.01c;characterisation_status=biological role inferred;uniprot=B5BP45;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC460.01c_0;Name=SPBC460.01c
+II	Liftoff	mRNA	109836	111554	.	-	.	ID=SPBC460.01c.1;Parent=SPBC460.01c;product=plasma membrane amino acid transmembrane transporter;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPBC460.01c
+II	Liftoff	exon	109836	111554	.	-	.	ID=SPBC460.01c.1:exon:1;Parent=SPBC460.01c.1;product=plasma membrane amino acid transmembrane transporter;extra_copy_number=0;Name=SPBC460.01c
+II	Liftoff	CDS	109836	111554	.	-	0	ID=SPBC460.01c.1:CDS:1;Parent=SPBC460.01c.1;product=plasma membrane amino acid transmembrane transporter;extra_copy_number=0;Name=SPBC460.01c

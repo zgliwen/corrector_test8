@@ -1,0 +1,30 @@
+II	Liftoff	gene	2133516	2134361	.	+	.	ID=SPBC29A3.04;Name=rpl8;characterisation_status=biological role published;uniprot=O13672;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC29A3.04_0
+II	Liftoff	mRNA	2133516	2134361	.	+	.	ID=SPBC29A3.04.1;Parent=SPBC29A3.04;product=60S ribosomal protein L7a/L8;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=rpl8
+II	Liftoff	exon	2133516	2133518	.	+	.	ID=SPBC29A3.04.1:exon:1;Parent=SPBC29A3.04.1;product=60S ribosomal protein L7a/L8;extra_copy_number=0;Name=rpl8
+II	Liftoff	exon	2133585	2134361	.	+	.	ID=SPBC29A3.04.1:exon:2;Parent=SPBC29A3.04.1;product=60S ribosomal protein L7a/L8;extra_copy_number=0;Name=rpl8
+II	Liftoff	CDS	2133516	2133518	.	+	0	ID=SPBC29A3.04.1:CDS:1;Parent=SPBC29A3.04.1;product=60S ribosomal protein L7a/L8;extra_copy_number=0;Name=rpl8
+II	Liftoff	CDS	2133585	2134361	.	+	0	ID=SPBC29A3.04.1:CDS:2;Parent=SPBC29A3.04.1;product=60S ribosomal protein L7a/L8;extra_copy_number=0;Name=rpl8
+II	Liftoff	gene	2135133	2135687	.	+	.	ID=SPBC29A3.05;Name=vps71;characterisation_status=biological role published;uniprot=O59669;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC29A3.05_0
+II	Liftoff	mRNA	2135133	2135687	.	+	.	ID=SPBC29A3.05.1;Parent=SPBC29A3.05;product=Swr1 complex histone chaperone module subunit Vps71;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=vps71
+II	Liftoff	exon	2135133	2135189	.	+	.	ID=SPBC29A3.05.1:exon:1;Parent=SPBC29A3.05.1;product=Swr1 complex histone chaperone module subunit Vps71;extra_copy_number=0;Name=vps71
+II	Liftoff	exon	2135232	2135337	.	+	.	ID=SPBC29A3.05.1:exon:2;Parent=SPBC29A3.05.1;product=Swr1 complex histone chaperone module subunit Vps71;extra_copy_number=0;Name=vps71
+II	Liftoff	exon	2135386	2135465	.	+	.	ID=SPBC29A3.05.1:exon:3;Parent=SPBC29A3.05.1;product=Swr1 complex histone chaperone module subunit Vps71;extra_copy_number=0;Name=vps71
+II	Liftoff	exon	2135511	2135687	.	+	.	ID=SPBC29A3.05.1:exon:4;Parent=SPBC29A3.05.1;product=Swr1 complex histone chaperone module subunit Vps71;extra_copy_number=0;Name=vps71
+II	Liftoff	CDS	2135133	2135189	.	+	0	ID=SPBC29A3.05.1:CDS:1;Parent=SPBC29A3.05.1;product=Swr1 complex histone chaperone module subunit Vps71;extra_copy_number=0;Name=vps71
+II	Liftoff	CDS	2135232	2135337	.	+	0	ID=SPBC29A3.05.1:CDS:2;Parent=SPBC29A3.05.1;product=Swr1 complex histone chaperone module subunit Vps71;extra_copy_number=0;Name=vps71
+II	Liftoff	CDS	2135386	2135465	.	+	2	ID=SPBC29A3.05.1:CDS:3;Parent=SPBC29A3.05.1;product=Swr1 complex histone chaperone module subunit Vps71;extra_copy_number=0;Name=vps71
+II	Liftoff	CDS	2135511	2135687	.	+	0	ID=SPBC29A3.05.1:CDS:4;Parent=SPBC29A3.05.1;product=Swr1 complex histone chaperone module subunit Vps71;extra_copy_number=0;Name=vps71
+II	Liftoff	gene	2136249	2137916	.	+	.	ID=SPBC29A3.06;Name=utp18;characterisation_status=biological role published;uniprot=A0AAN2H6F9;so_term_name=protein_coding_gene;coverage=0.999;sequence_ID=0.999;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC29A3.06_0
+II	Liftoff	mRNA	2136249	2137916	.	+	.	ID=SPBC29A3.06.1;Parent=SPBC29A3.06;product=small subunit processome, CGI-48 family Utp18;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0;Name=utp18
+II	Liftoff	exon	2136249	2137916	.	+	.	ID=SPBC29A3.06.1:exon:1;Parent=SPBC29A3.06.1;product=small subunit processome, CGI-48 family Utp18;extra_copy_number=0;Name=utp18
+II	Liftoff	CDS	2136249	2137916	.	+	0	ID=SPBC29A3.06.1:CDS:1;Parent=SPBC29A3.06.1;product=small subunit processome, CGI-48 family Utp18;extra_copy_number=0;Name=utp18
+II	Liftoff	gene	2138278	2138715	.	-	.	ID=SPBC29A3.07c;Name=sap14;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC29A3.07c_0
+II	Liftoff	mRNA	2138278	2138715	.	-	.	ID=SPBC29A3.07c.1;Parent=SPBC29A3.07c;product=U2 snRNP-associated protein SF3B14 Sap14;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=sap14
+II	Liftoff	exon	2138278	2138378	.	-	.	ID=SPBC29A3.07c.1:exon:2;Parent=SPBC29A3.07c.1;product=U2 snRNP-associated protein SF3B14 Sap14;extra_copy_number=0;Name=sap14
+II	Liftoff	exon	2138472	2138715	.	-	.	ID=SPBC29A3.07c.1:exon:1;Parent=SPBC29A3.07c.1;product=U2 snRNP-associated protein SF3B14 Sap14;extra_copy_number=0;Name=sap14
+II	Liftoff	CDS	2138278	2138378	.	-	2	ID=SPBC29A3.07c.1:CDS:2;Parent=SPBC29A3.07c.1;product=U2 snRNP-associated protein SF3B14 Sap14;extra_copy_number=0;Name=sap14
+II	Liftoff	CDS	2138472	2138715	.	-	0	ID=SPBC29A3.07c.1:CDS:1;Parent=SPBC29A3.07c.1;product=U2 snRNP-associated protein SF3B14 Sap14;extra_copy_number=0;Name=sap14
+II	Liftoff	gene	2141053	2141844	.	+	.	ID=SPBC29A3.08;Name=pof4;characterisation_status=biological role inferred;uniprot=O59671;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=0.998;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC29A3.08_0
+II	Liftoff	mRNA	2141053	2141844	.	+	.	ID=SPBC29A3.08.1;Parent=SPBC29A3.08;product=elongin-A, F-box protein Pof4;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0;Name=pof4
+II	Liftoff	exon	2141053	2141844	.	+	.	ID=SPBC29A3.08.1:exon:1;Parent=SPBC29A3.08.1;product=elongin-A, F-box protein Pof4;extra_copy_number=0;Name=pof4
+II	Liftoff	CDS	2141053	2141844	.	+	0	ID=SPBC29A3.08.1:CDS:1;Parent=SPBC29A3.08.1;product=elongin-A, F-box protein Pof4;extra_copy_number=0;Name=pof4

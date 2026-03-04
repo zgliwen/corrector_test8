@@ -1,0 +1,38 @@
+III	Liftoff	gene	1813271	1816006	.	+	.	ID=SPCC1442.01;Name=ste6;characterisation_status=biological role published;uniprot=P26674;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC1442.01_0
+III	Liftoff	mRNA	1813271	1816006	.	+	.	ID=SPCC1442.01.1;Parent=SPCC1442.01;product=RasGEF Ste6;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+III	Liftoff	exon	1813271	1816006	.	+	.	ID=SPCC1442.01.1:exon:1;Parent=SPCC1442.01.1;product=RasGEF Ste6;extra_copy_number=0
+III	Liftoff	CDS	1813271	1816006	.	+	0	ID=SPCC1442.01.1:CDS:1;Parent=SPCC1442.01.1;product=RasGEF Ste6;extra_copy_number=0
+III	Liftoff	gene	1816178	1817923	.	+	.	ID=SPCC1442.02;Name=glm2;characterisation_status=biological role inferred;uniprot=Q76PC4;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC1442.02_0
+III	Liftoff	mRNA	1816178	1817923	.	+	.	ID=SPCC1442.02.1;Parent=SPCC1442.02;product=Glomulin, ubiquitin-protein transferase inhibitor Glm2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+III	Liftoff	exon	1816178	1816351	.	+	.	ID=SPCC1442.02.1:exon:1;Parent=SPCC1442.02.1;product=Glomulin, ubiquitin-protein transferase inhibitor Glm2;extra_copy_number=0
+III	Liftoff	exon	1816409	1817923	.	+	.	ID=SPCC1442.02.1:exon:2;Parent=SPCC1442.02.1;product=Glomulin, ubiquitin-protein transferase inhibitor Glm2;extra_copy_number=0
+III	Liftoff	CDS	1816178	1816351	.	+	0	ID=SPCC1442.02.1:CDS:1;Parent=SPCC1442.02.1;product=Glomulin, ubiquitin-protein transferase inhibitor Glm2;extra_copy_number=0
+III	Liftoff	CDS	1816409	1817923	.	+	0	ID=SPCC1442.02.1:CDS:2;Parent=SPCC1442.02.1;product=Glomulin, ubiquitin-protein transferase inhibitor Glm2;extra_copy_number=0
+III	Liftoff	gene	1818677	1819816	.	+	.	ID=SPCC1442.03;Name=mme1;characterisation_status=biological role inferred;uniprot=Q76PC3;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC1442.03_0
+III	Liftoff	mRNA	1818677	1819816	.	+	.	ID=SPCC1442.03.1;Parent=SPCC1442.03;product=mitochondrial carrier, magnesium ion Mme1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+III	Liftoff	exon	1818677	1819072	.	+	.	ID=SPCC1442.03.1:exon:1;Parent=SPCC1442.03.1;product=mitochondrial carrier, magnesium ion Mme1;extra_copy_number=0
+III	Liftoff	exon	1819196	1819816	.	+	.	ID=SPCC1442.03.1:exon:2;Parent=SPCC1442.03.1;product=mitochondrial carrier, magnesium ion Mme1;extra_copy_number=0
+III	Liftoff	CDS	1818677	1819072	.	+	0	ID=SPCC1442.03.1:CDS:1;Parent=SPCC1442.03.1;product=mitochondrial carrier, magnesium ion Mme1;extra_copy_number=0
+III	Liftoff	CDS	1819196	1819816	.	+	0	ID=SPCC1442.03.1:CDS:2;Parent=SPCC1442.03.1;product=mitochondrial carrier, magnesium ion Mme1;extra_copy_number=0
+III	Liftoff	gene	1821110	1822618	.	-	.	ID=SPCC1442.04c;Name=rmr1;characterisation_status=conserved unknown;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=0.997;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC1442.04c_0
+III	Liftoff	mRNA	1821110	1822618	.	-	.	ID=SPCC1442.04c.1;Parent=SPCC1442.04c;product=conserved fungal protein with ubiquitin-like domain, DUF2420 family, implicated in meiotic recombination, Rmr1;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0
+III	Liftoff	exon	1821110	1822618	.	-	.	ID=SPCC1442.04c.1:exon:1;Parent=SPCC1442.04c.1;product=conserved fungal protein with ubiquitin-like domain, DUF2420 family, implicated in meiotic recombination, Rmr1;extra_copy_number=0
+III	Liftoff	CDS	1821110	1822618	.	-	0	ID=SPCC1442.04c.1:CDS:1;Parent=SPCC1442.04c.1;product=conserved fungal protein with ubiquitin-like domain, DUF2420 family, implicated in meiotic recombination, Rmr1;extra_copy_number=0
+III	Liftoff	gene	1823783	1824316	.	-	.	ID=SPCC1442.05c;Name=mic26;characterisation_status=biological role published;uniprot=O94578;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC1442.05c_0
+III	Liftoff	mRNA	1823783	1824316	.	-	.	ID=SPCC1442.05c.1;Parent=SPCC1442.05c;product=MICOS complex subunit Mic23/26/27;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+III	Liftoff	exon	1823783	1824316	.	-	.	ID=SPCC1442.05c.1:exon:1;Parent=SPCC1442.05c.1;product=MICOS complex subunit Mic23/26/27;extra_copy_number=0
+III	Liftoff	CDS	1823783	1824316	.	-	0	ID=SPCC1442.05c.1:CDS:1;Parent=SPCC1442.05c.1;product=MICOS complex subunit Mic23/26/27;extra_copy_number=0
+III	Liftoff	gene	1825345	1826384	.	+	.	ID=SPCC1442.06;Name=pre8;characterisation_status=biological role published;uniprot=O94579;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC1442.06_0
+III	Liftoff	mRNA	1825345	1826384	.	+	.	ID=SPCC1442.06.1;Parent=SPCC1442.06;product=20S proteasome complex subunit alpha 2, Pre8;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+III	Liftoff	exon	1825345	1825459	.	+	.	ID=SPCC1442.06.1:exon:1;Parent=SPCC1442.06.1;product=20S proteasome complex subunit alpha 2, Pre8;extra_copy_number=0
+III	Liftoff	exon	1825556	1825659	.	+	.	ID=SPCC1442.06.1:exon:2;Parent=SPCC1442.06.1;product=20S proteasome complex subunit alpha 2, Pre8;extra_copy_number=0
+III	Liftoff	exon	1825729	1825883	.	+	.	ID=SPCC1442.06.1:exon:3;Parent=SPCC1442.06.1;product=20S proteasome complex subunit alpha 2, Pre8;extra_copy_number=0
+III	Liftoff	exon	1826021	1826384	.	+	.	ID=SPCC1442.06.1:exon:4;Parent=SPCC1442.06.1;product=20S proteasome complex subunit alpha 2, Pre8;extra_copy_number=0
+III	Liftoff	CDS	1825345	1825459	.	+	0	ID=SPCC1442.06.1:CDS:1;Parent=SPCC1442.06.1;product=20S proteasome complex subunit alpha 2, Pre8;extra_copy_number=0
+III	Liftoff	CDS	1825556	1825659	.	+	2	ID=SPCC1442.06.1:CDS:2;Parent=SPCC1442.06.1;product=20S proteasome complex subunit alpha 2, Pre8;extra_copy_number=0
+III	Liftoff	CDS	1825729	1825883	.	+	0	ID=SPCC1442.06.1:CDS:3;Parent=SPCC1442.06.1;product=20S proteasome complex subunit alpha 2, Pre8;extra_copy_number=0
+III	Liftoff	CDS	1826021	1826384	.	+	1	ID=SPCC1442.06.1:CDS:4;Parent=SPCC1442.06.1;product=20S proteasome complex subunit alpha 2, Pre8;extra_copy_number=0
+III	Liftoff	gene	1826801	1827649	.	-	.	ID=SPCC1442.07c;Name=wss2;characterisation_status=biological role published;uniprot=O94580;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC1442.07c_0
+III	Liftoff	mRNA	1826801	1827649	.	-	.	ID=SPCC1442.07c.1;Parent=SPCC1442.07c;product=ubiquitin/metalloprotease fusion protein Udp7;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+III	Liftoff	exon	1826801	1827649	.	-	.	ID=SPCC1442.07c.1:exon:1;Parent=SPCC1442.07c.1;product=ubiquitin/metalloprotease fusion protein Udp7;extra_copy_number=0
+III	Liftoff	CDS	1826801	1827649	.	-	0	ID=SPCC1442.07c.1:CDS:1;Parent=SPCC1442.07c.1;product=ubiquitin/metalloprotease fusion protein Udp7;extra_copy_number=0

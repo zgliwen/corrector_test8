@@ -1,0 +1,34 @@
+II	Liftoff	gene	3566648	3567607	.	-	.	ID=SPBC2G2.17c;Name=psu2;characterisation_status=biological role inferred;uniprot=O43015;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC2G2.17c_0
+II	Liftoff	mRNA	3566648	3567607	.	-	.	ID=SPBC2G2.17c.1;Parent=SPBC2G2.17c;product=cell wall beta-glucosidase Psu2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=psu2
+II	Liftoff	exon	3566648	3567607	.	-	.	ID=SPBC2G2.17c.1:exon:1;Parent=SPBC2G2.17c.1;product=cell wall beta-glucosidase Psu2;extra_copy_number=0;Name=psu2
+II	Liftoff	CDS	3566648	3567607	.	-	0	ID=SPBC2G2.17c.1:CDS:1;Parent=SPBC2G2.17c.1;product=cell wall beta-glucosidase Psu2;extra_copy_number=0;Name=psu2
+II	Liftoff	gene	3569421	3571748	.	+	.	ID=SPBC1718.01;Name=pop1;characterisation_status=biological role published;uniprot=P87060;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1718.01_0
+II	Liftoff	mRNA	3569421	3571748	.	+	.	ID=SPBC1718.01.1;Parent=SPBC1718.01;product=cullin 1 adaptor protein Pop1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=pop1
+II	Liftoff	exon	3569421	3571748	.	+	.	ID=SPBC1718.01.1:exon:1;Parent=SPBC1718.01.1;product=cullin 1 adaptor protein Pop1;extra_copy_number=0;Name=pop1
+II	Liftoff	CDS	3569421	3571748	.	+	0	ID=SPBC1718.01.1:CDS:1;Parent=SPBC1718.01.1;product=cullin 1 adaptor protein Pop1;extra_copy_number=0;Name=pop1
+II	TBtools	gene	3572397	3574247	.	+	.	ID=SPBC1718.02;Name=hop1;characterisation_status=biological role published;uniprot=A0A2I2LDX1;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1718.02_0
+II	GSAman	mRNA	3572397	3574247	.	+	.	ID=SPBC1718.02.1;Parent=SPBC1718.02;product=linear element associated protein Hop1;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=hop1
+II	GSAman	exon	3572397	3572491	.	+	.	ID=SPBC1718.02.1:exon:1;Parent=SPBC1718.02.1;product=linear element associated protein Hop1;extra_copy_number=0;Name=hop1
+II	GSAman	exon	3572540	3572687	.	+	.	ID=SPBC1718.02.1:exon:2;Parent=SPBC1718.02.1;product=linear element associated protein Hop1;extra_copy_number=0;Name=hop1
+II	GSAman	exon	3572732	3572957	.	+	.	ID=SPBC1718.02.1:exon:3;Parent=SPBC1718.02.1;product=linear element associated protein Hop1;extra_copy_number=0;Name=hop1
+II	GSAman	exon	3572999	3573179	.	+	.	ID=SPBC1718.02.1:exon:4;Parent=SPBC1718.02.1;product=linear element associated protein Hop1;extra_copy_number=0;Name=hop1
+II	GSAman	exon	3573220	3573610	.	+	.	ID=SPBC1718.02.1:exon:5;Parent=SPBC1718.02.1;product=linear element associated protein Hop1;extra_copy_number=0;Name=hop1
+II	GSAman	exon	3573658	3573883	.	+	.	ID=SPBC1718.02.1:exon:6;Parent=SPBC1718.02.1;product=linear element associated protein Hop1;extra_copy_number=0;Name=hop1
+II	GSAman	exon	3573931	3574247	.	+	.	ID=SPBC1718.02.1:exon:7;Parent=SPBC1718.02.1;product=linear element associated protein Hop1;extra_copy_number=0;Name=hop1
+II	GSAman	CDS	3572397	3572491	.	+	0	ID=SPBC1718.02.1:CDS:1;Parent=SPBC1718.02.1;product=linear element associated protein Hop1;extra_copy_number=0;Name=hop1
+II	GSAman	CDS	3572540	3572687	.	+	1	ID=SPBC1718.02.1:CDS:2;Parent=SPBC1718.02.1;product=linear element associated protein Hop1;extra_copy_number=0;Name=hop1
+II	GSAman	CDS	3572732	3572957	.	+	0	ID=SPBC1718.02.1:CDS:3;Parent=SPBC1718.02.1;product=linear element associated protein Hop1;extra_copy_number=0;Name=hop1
+II	GSAman	CDS	3572999	3573179	.	+	2	ID=SPBC1718.02.1:CDS:4;Parent=SPBC1718.02.1;product=linear element associated protein Hop1;extra_copy_number=0;Name=hop1
+II	GSAman	CDS	3573220	3573610	.	+	1	ID=SPBC1718.02.1:CDS:5;Parent=SPBC1718.02.1;product=linear element associated protein Hop1;extra_copy_number=0;Name=hop1
+II	GSAman	CDS	3573658	3573883	.	+	0	ID=SPBC1718.02.1:CDS:6;Parent=SPBC1718.02.1;product=linear element associated protein Hop1;extra_copy_number=0;Name=hop1
+II	GSAman	CDS	3573931	3574247	.	+	2	ID=SPBC1718.02.1:CDS:7;Parent=SPBC1718.02.1;product=linear element associated protein Hop1;extra_copy_number=0;Name=hop1
+II	Liftoff	gene	3574807	3575250	.	+	.	ID=SPBC1718.03;Name=ker1;characterisation_status=biological role published;uniprot=Q9P7P1;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1718.03_0
+II	Liftoff	mRNA	3574807	3575250	.	+	.	ID=SPBC1718.03.1;Parent=SPBC1718.03;product=DNA-directed RNA polymerase I complex subunit Ker1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=ker1
+II	Liftoff	exon	3574807	3575250	.	+	.	ID=SPBC1718.03.1:exon:1;Parent=SPBC1718.03.1;product=DNA-directed RNA polymerase I complex subunit Ker1;extra_copy_number=0;Name=ker1
+II	Liftoff	CDS	3574807	3575250	.	+	0	ID=SPBC1718.03.1:CDS:1;Parent=SPBC1718.03.1;product=DNA-directed RNA polymerase I complex subunit Ker1;extra_copy_number=0;Name=ker1
+II	Liftoff	gene	3575994	3578073	.	+	.	ID=SPBC1718.04;Name=sct1;characterisation_status=biological role inferred;uniprot=Q9P7P0;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1718.04_0
+II	Liftoff	mRNA	3575994	3578073	.	+	.	ID=SPBC1718.04.1;Parent=SPBC1718.04;product=glycerol-3-phosphate O-acyltransferase Sct1/Gpt1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=sct1
+II	Liftoff	exon	3575994	3576039	.	+	.	ID=SPBC1718.04.1:exon:1;Parent=SPBC1718.04.1;product=glycerol-3-phosphate O-acyltransferase Sct1/Gpt1;extra_copy_number=0;Name=sct1
+II	Liftoff	exon	3576092	3578073	.	+	.	ID=SPBC1718.04.1:exon:2;Parent=SPBC1718.04.1;product=glycerol-3-phosphate O-acyltransferase Sct1/Gpt1;extra_copy_number=0;Name=sct1
+II	Liftoff	CDS	3575994	3576039	.	+	0	ID=SPBC1718.04.1:CDS:1;Parent=SPBC1718.04.1;product=glycerol-3-phosphate O-acyltransferase Sct1/Gpt1;extra_copy_number=0;Name=sct1
+II	Liftoff	CDS	3576092	3578073	.	+	2	ID=SPBC1718.04.1:CDS:2;Parent=SPBC1718.04.1;product=glycerol-3-phosphate O-acyltransferase Sct1/Gpt1;extra_copy_number=0;Name=sct1

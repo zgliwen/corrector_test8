@@ -1,0 +1,42 @@
+II	Liftoff	gene	1644303	1649859	.	+	.	ID=SPBC28F2.12;Name=rpb1;characterisation_status=biological role published;uniprot=P36594;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC28F2.12_0
+II	Liftoff	mRNA	1644303	1649859	.	+	.	ID=SPBC28F2.12.1;Parent=SPBC28F2.12;product=DNA-directed RNA polymerase II complex large subunit Rpb1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=rpb1
+II	Liftoff	exon	1644303	1644317	.	+	.	ID=SPBC28F2.12.1:exon:1;Parent=SPBC28F2.12.1;product=DNA-directed RNA polymerase II complex large subunit Rpb1;extra_copy_number=0;Name=rpb1
+II	Liftoff	exon	1644353	1644378	.	+	.	ID=SPBC28F2.12.1:exon:2;Parent=SPBC28F2.12.1;product=DNA-directed RNA polymerase II complex large subunit Rpb1;extra_copy_number=0;Name=rpb1
+II	Liftoff	exon	1644419	1644491	.	+	.	ID=SPBC28F2.12.1:exon:3;Parent=SPBC28F2.12.1;product=DNA-directed RNA polymerase II complex large subunit Rpb1;extra_copy_number=0;Name=rpb1
+II	Liftoff	exon	1644531	1644606	.	+	.	ID=SPBC28F2.12.1:exon:4;Parent=SPBC28F2.12.1;product=DNA-directed RNA polymerase II complex large subunit Rpb1;extra_copy_number=0;Name=rpb1
+II	Liftoff	exon	1644652	1644711	.	+	.	ID=SPBC28F2.12.1:exon:5;Parent=SPBC28F2.12.1;product=DNA-directed RNA polymerase II complex large subunit Rpb1;extra_copy_number=0;Name=rpb1
+II	Liftoff	exon	1644804	1644910	.	+	.	ID=SPBC28F2.12.1:exon:6;Parent=SPBC28F2.12.1;product=DNA-directed RNA polymerase II complex large subunit Rpb1;extra_copy_number=0;Name=rpb1
+II	Liftoff	exon	1644958	1649859	.	+	.	ID=SPBC28F2.12.1:exon:7;Parent=SPBC28F2.12.1;product=DNA-directed RNA polymerase II complex large subunit Rpb1;extra_copy_number=0;Name=rpb1
+II	Liftoff	CDS	1644303	1644317	.	+	0	ID=SPBC28F2.12.1:CDS:1;Parent=SPBC28F2.12.1;product=DNA-directed RNA polymerase II complex large subunit Rpb1;extra_copy_number=0;Name=rpb1
+II	Liftoff	CDS	1644353	1644378	.	+	0	ID=SPBC28F2.12.1:CDS:2;Parent=SPBC28F2.12.1;product=DNA-directed RNA polymerase II complex large subunit Rpb1;extra_copy_number=0;Name=rpb1
+II	Liftoff	CDS	1644419	1644491	.	+	1	ID=SPBC28F2.12.1:CDS:3;Parent=SPBC28F2.12.1;product=DNA-directed RNA polymerase II complex large subunit Rpb1;extra_copy_number=0;Name=rpb1
+II	Liftoff	CDS	1644531	1644606	.	+	0	ID=SPBC28F2.12.1:CDS:4;Parent=SPBC28F2.12.1;product=DNA-directed RNA polymerase II complex large subunit Rpb1;extra_copy_number=0;Name=rpb1
+II	Liftoff	CDS	1644652	1644711	.	+	2	ID=SPBC28F2.12.1:CDS:5;Parent=SPBC28F2.12.1;product=DNA-directed RNA polymerase II complex large subunit Rpb1;extra_copy_number=0;Name=rpb1
+II	Liftoff	CDS	1644804	1644910	.	+	2	ID=SPBC28F2.12.1:CDS:6;Parent=SPBC28F2.12.1;product=DNA-directed RNA polymerase II complex large subunit Rpb1;extra_copy_number=0;Name=rpb1
+II	Liftoff	CDS	1644958	1649859	.	+	0	ID=SPBC28F2.12.1:CDS:7;Parent=SPBC28F2.12.1;product=DNA-directed RNA polymerase II complex large subunit Rpb1;extra_copy_number=0;Name=rpb1
+II	Liftoff	gene	1736252	1736857	.	+	.	ID=SPBC21B10.13c;Name=yox1;characterisation_status=biological role published;uniprot=P40923;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC21B10.13c_0
+II	Liftoff	mRNA	1736252	1736857	.	+	.	ID=SPBC21B10.13c.1;Parent=SPBC21B10.13c;product=MBF complex corepressor Yox1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=yox1
+II	Liftoff	exon	1736252	1736857	.	+	.	ID=SPBC21B10.13c.1:exon:1;Parent=SPBC21B10.13c.1;product=MBF complex corepressor Yox1;extra_copy_number=0;Name=yox1
+II	Liftoff	CDS	1736252	1736857	.	+	0	ID=SPBC21B10.13c.1:CDS:1;Parent=SPBC21B10.13c.1;product=MBF complex corepressor Yox1;extra_copy_number=0;Name=yox1
+II	TBtools	gene	1737055	1738173	.	-	.	ID=SPBC21B10.12;Name=rec6;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC21B10.12_0
+II	GSAman	mRNA	1737055	1738173	.	-	.	ID=SPBC21B10.12.1;Parent=SPBC21B10.12;product=meiotic recombination protein Rec6;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=rec6
+II	GSAman	exon	1737055	1737489	.	-	.	ID=SPBC21B10.12.1:exon:5;Parent=SPBC21B10.12.1;product=meiotic recombination protein Rec6;extra_copy_number=0;Name=rec6
+II	GSAman	exon	1737575	1737792	.	-	.	ID=SPBC21B10.12.1:exon:4;Parent=SPBC21B10.12.1;product=meiotic recombination protein Rec6;extra_copy_number=0;Name=rec6
+II	GSAman	exon	1737832	1737895	.	-	.	ID=SPBC21B10.12.1:exon:3;Parent=SPBC21B10.12.1;product=meiotic recombination protein Rec6;extra_copy_number=0;Name=rec6
+II	GSAman	exon	1737937	1738020	.	-	.	ID=SPBC21B10.12.1:exon:2;Parent=SPBC21B10.12.1;product=meiotic recombination protein Rec6;extra_copy_number=0;Name=rec6
+II	GSAman	exon	1738060	1738173	.	-	.	ID=SPBC21B10.12.1:exon:1;Parent=SPBC21B10.12.1;product=meiotic recombination protein Rec6;extra_copy_number=0;Name=rec6
+II	GSAman	CDS	1737055	1737489	.	-	0	ID=SPBC21B10.12.1:CDS:5;Parent=SPBC21B10.12.1;product=meiotic recombination protein Rec6;extra_copy_number=0;Name=rec6
+II	GSAman	CDS	1737575	1737792	.	-	2	ID=SPBC21B10.12.1:CDS:4;Parent=SPBC21B10.12.1;product=meiotic recombination protein Rec6;extra_copy_number=0;Name=rec6
+II	GSAman	CDS	1737832	1737895	.	-	0	ID=SPBC21B10.12.1:CDS:3;Parent=SPBC21B10.12.1;product=meiotic recombination protein Rec6;extra_copy_number=0;Name=rec6
+II	GSAman	CDS	1737937	1738020	.	-	0	ID=SPBC21B10.12.1:CDS:2;Parent=SPBC21B10.12.1;product=meiotic recombination protein Rec6;extra_copy_number=0;Name=rec6
+II	GSAman	CDS	1738060	1738173	.	-	0	ID=SPBC21B10.12.1:CDS:1;Parent=SPBC21B10.12.1;product=meiotic recombination protein Rec6;extra_copy_number=0;Name=rec6
+II	Liftoff	gene	1738306	1738567	.	-	.	ID=SPBC21B10.11;Name=dpm2;characterisation_status=biological role inferred;uniprot=Q9USW6;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC21B10.11_0
+II	Liftoff	mRNA	1738306	1738567	.	-	.	ID=SPBC21B10.11.1;Parent=SPBC21B10.11;product=dolichol-phosphate mannosyltransferase regulatory subunit Dpm2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=dpm2
+II	Liftoff	exon	1738306	1738464	.	-	.	ID=SPBC21B10.11.1:exon:2;Parent=SPBC21B10.11.1;product=dolichol-phosphate mannosyltransferase regulatory subunit Dpm2;extra_copy_number=0;Name=dpm2
+II	Liftoff	exon	1738508	1738567	.	-	.	ID=SPBC21B10.11.1:exon:1;Parent=SPBC21B10.11.1;product=dolichol-phosphate mannosyltransferase regulatory subunit Dpm2;extra_copy_number=0;Name=dpm2
+II	Liftoff	CDS	1738306	1738464	.	-	0	ID=SPBC21B10.11.1:CDS:2;Parent=SPBC21B10.11.1;product=dolichol-phosphate mannosyltransferase regulatory subunit Dpm2;extra_copy_number=0;Name=dpm2
+II	Liftoff	CDS	1738508	1738567	.	-	0	ID=SPBC21B10.11.1:CDS:1;Parent=SPBC21B10.11.1;product=dolichol-phosphate mannosyltransferase regulatory subunit Dpm2;extra_copy_number=0;Name=dpm2
+II	Liftoff	gene	1739039	1739827	.	-	.	ID=SPBC21B10.10;Name=rps402;characterisation_status=biological role inferred;uniprot=Q9USW5;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC21B10.10_0
+II	Liftoff	mRNA	1739039	1739827	.	-	.	ID=SPBC21B10.10.1;Parent=SPBC21B10.10;product=40S ribosomal protein S4;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=rps402
+II	Liftoff	exon	1739039	1739827	.	-	.	ID=SPBC21B10.10.1:exon:1;Parent=SPBC21B10.10.1;product=40S ribosomal protein S4;extra_copy_number=0;Name=rps402
+II	Liftoff	CDS	1739039	1739827	.	-	0	ID=SPBC21B10.10.1:CDS:1;Parent=SPBC21B10.10.1;product=40S ribosomal protein S4;extra_copy_number=0;Name=rps402

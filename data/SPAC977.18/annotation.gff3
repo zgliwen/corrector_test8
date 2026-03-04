@@ -1,0 +1,30 @@
+I	TBtools	gene	38488	39314	.	-	.	ID=SPAC212.02;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;so_term_name=pseudogene;coverage=1.0;sequence_ID=0.992;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC212.02_0
+I	GSAman	exon	38488	39314	.	-	.	ID=SPAC212.02.1:exon:1;Parent=SPAC212.02.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0
+I	GSAman	CDS	38488	39314	.	-	0	ID=SPAC212.02.1:CDS:1;Parent=SPAC212.02.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0
+I	Liftoff	gene	40111	41011	.	+	.	ID=SPAC212.01c;Name=wdk2;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;uniprot=P0CT98;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC212.01c_0
+I	Liftoff	mRNA	40111	41011	.	+	.	ID=SPAC212.01c.1;Parent=SPAC212.01c;product=S. pombe specific DUF999 family protein 2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	40111	40600	.	+	.	ID=SPAC212.01c.1:exon:1;Parent=SPAC212.01c.1;product=S. pombe specific DUF999 family protein 2;extra_copy_number=0
+I	Liftoff	exon	40659	41011	.	+	.	ID=SPAC212.01c.1:exon:2;Parent=SPAC212.01c.1;product=S. pombe specific DUF999 family protein 2;extra_copy_number=0
+I	Liftoff	CDS	40111	40600	.	+	0	ID=SPAC212.01c.1:CDS:1;Parent=SPAC212.01c.1;product=S. pombe specific DUF999 family protein 2;extra_copy_number=0
+I	Liftoff	CDS	40659	41011	.	+	2	ID=SPAC212.01c.1:CDS:2;Parent=SPAC212.01c.1;product=S. pombe specific DUF999 family protein 2;extra_copy_number=0
+I	TBtools	gene	42354	43706	.	+	.	ID=SPAC977.01;Name=ftm1;characterisation_status=conserved unknown;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPAC977.01_0
+I	GSAman	exon	42354	43706	.	+	.	ID=SPAC977.01.1:exon:1;Parent=SPAC977.01.1;product=sub-telomeric 5Tm protein family Ftm1;extra_copy_number=0
+I	GSAman	CDS	42354	43706	.	+	0	ID=SPAC977.01.1:CDS:1;Parent=SPAC977.01.1;product=sub-telomeric 5Tm protein family Ftm1;extra_copy_number=0
+I	Liftoff	gene	44317	45226	.	-	.	ID=SPAC977.18;characterisation_status=conserved unknown;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC977.18_0
+I	Liftoff	exon	44317	44547	.	-	.	ID=SPAC977.18.1:exon:3;Parent=SPAC977.18.1;product=conserved fungal protein, UPF0768 family;extra_copy_number=0
+I	Liftoff	exon	44758	44903	.	-	.	ID=SPAC977.18.1:exon:2;Parent=SPAC977.18.1;product=conserved fungal protein, UPF0768 family;extra_copy_number=0
+I	Liftoff	exon	45153	45226	.	-	.	ID=SPAC977.18.1:exon:1;Parent=SPAC977.18.1;product=conserved fungal protein, UPF0768 family;extra_copy_number=0
+I	Liftoff	CDS	44317	44547	.	-	2	ID=SPAC977.18.1:CDS:3;Parent=SPAC977.18.1;product=conserved fungal protein, UPF0768 family;extra_copy_number=0
+I	Liftoff	CDS	44758	44903	.	-	1	ID=SPAC977.18.1:CDS:2;Parent=SPAC977.18.1;product=conserved fungal protein, UPF0768 family;extra_copy_number=0
+I	Liftoff	CDS	45153	45226	.	-	0	ID=SPAC977.18.1:CDS:1;Parent=SPAC977.18.1;product=conserved fungal protein, UPF0768 family;extra_copy_number=0
+I	Liftoff	gene	45220	45660	.	+	.	ID=SPAC977.02;Name=ftm2;characterisation_status=conserved unknown;uniprot=P0CU07;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC977.02_0
+I	Liftoff	mRNA	45220	45660	.	+	.	ID=SPAC977.02.1;Parent=SPAC977.02;product=sub-telomeric 5Tm protein family Ftm2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	45220	45660	.	+	.	ID=SPAC977.02.1:exon:1;Parent=SPAC977.02.1;product=sub-telomeric 5Tm protein family Ftm2;extra_copy_number=0
+I	Liftoff	CDS	45220	45660	.	+	0	ID=SPAC977.02.1:CDS:1;Parent=SPAC977.02.1;product=sub-telomeric 5Tm protein family Ftm2;extra_copy_number=0
+I	Liftoff	gene	46825	47262	.	+	.	ID=SPAC977.03;characterisation_status=conserved unknown;uniprot=Q9P7U5;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC977.03_0
+I	Liftoff	mRNA	46825	47262	.	+	.	ID=SPAC977.03.1;Parent=SPAC977.03;product=methyltransferase;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	46825	47262	.	+	.	ID=SPAC977.03.1:exon:1;Parent=SPAC977.03.1;product=methyltransferase;extra_copy_number=0
+I	Liftoff	CDS	46825	47262	.	+	0	ID=SPAC977.03.1:CDS:1;Parent=SPAC977.03.1;product=methyltransferase;extra_copy_number=0
+I	Liftoff	gene	47339	47806	.	+	.	ID=SPAC977.04;characterisation_status=biological role inferred;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC977.04_0
+I	Liftoff	exon	47339	47806	.	+	.	ID=SPAC977.04.1:exon:1;Parent=SPAC977.04.1;product=truncated C terminal region of membrane transporter;extra_copy_number=0
+I	Liftoff	CDS	47339	47806	.	+	0	ID=SPAC977.04.1:CDS:1;Parent=SPAC977.04.1;product=truncated C terminal region of membrane transporter;extra_copy_number=0

@@ -1,0 +1,34 @@
+III	Liftoff	gene	1724656	1726621	.	-	.	ID=SPCC417.06c;Name=mug27;characterisation_status=biological role published;uniprot=O94487;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC417.06c_0
+III	Liftoff	mRNA	1724656	1726621	.	-	.	ID=SPCC417.06c.1;Parent=SPCC417.06c;product=meiosis specific Sid2-related serine/threonine protein kinase (NDR family) Mug27/Slk1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+III	Liftoff	exon	1726013	1726621	.	-	.	ID=SPCC417.06c.1:exon:1;Parent=SPCC417.06c.1;product=meiosis specific Sid2-related serine/threonine protein kinase (NDR family) Mug27/Slk1;extra_copy_number=0
+III	Liftoff	CDS	1726013	1726621	.	-	0	ID=SPCC417.06c.1:CDS:1;Parent=SPCC417.06c.1;product=meiosis specific Sid2-related serine/threonine protein kinase (NDR family) Mug27/Slk1;extra_copy_number=0
+III	Liftoff	gene	1727109	1730456	.	-	.	ID=SPCC417.07c;Name=mto1;characterisation_status=biological role published;uniprot=O94488;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC417.07c_0
+III	Liftoff	mRNA	1727109	1730456	.	-	.	ID=SPCC417.07c.1;Parent=SPCC417.07c;product=gamma tubulin complex linker Mto1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+III	Liftoff	exon	1727109	1730456	.	-	.	ID=SPCC417.07c.1:exon:1;Parent=SPCC417.07c.1;product=gamma tubulin complex linker Mto1;extra_copy_number=0
+III	Liftoff	CDS	1727109	1730456	.	-	0	ID=SPCC417.07c.1:CDS:1;Parent=SPCC417.07c.1;product=gamma tubulin complex linker Mto1;extra_copy_number=0
+III	Liftoff	gene	1732852	1735995	.	+	.	ID=SPCC417.08;Name=tef3;characterisation_status=biological role published;uniprot=O94489;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC417.08_0
+III	Liftoff	mRNA	1732852	1735995	.	+	.	ID=SPCC417.08.1;Parent=SPCC417.08;product=translation elongation factor eEF3;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+III	Liftoff	exon	1732852	1735995	.	+	.	ID=SPCC417.08.1:exon:1;Parent=SPCC417.08.1;product=translation elongation factor eEF3;extra_copy_number=0
+III	Liftoff	CDS	1732852	1735995	.	+	0	ID=SPCC417.08.1:CDS:1;Parent=SPCC417.08.1;product=translation elongation factor eEF3;extra_copy_number=0
+III	TBtools	gene	1738968	1741618	.	-	.	ID=SPCC417.09c;Name=sdr1;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC417.09c_0
+III	GSAman	mRNA	1738968	1741618	.	-	.	ID=SPCC417.09c.1;Parent=SPCC417.09c;product=DNA-binding transcription factor, sulfur depletion response, Sdr1;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+III	GSAman	exon	1738968	1739913	.	-	.	ID=SPCC417.09c.1:exon:4;Parent=SPCC417.09c.1;product=DNA-binding transcription factor, sulfur depletion response, Sdr1;extra_copy_number=0
+III	GSAman	exon	1740013	1740602	.	-	.	ID=SPCC417.09c.1:exon:3;Parent=SPCC417.09c.1;product=DNA-binding transcription factor, sulfur depletion response, Sdr1;extra_copy_number=0
+III	GSAman	exon	1740702	1741122	.	-	.	ID=SPCC417.09c.1:exon:2;Parent=SPCC417.09c.1;product=DNA-binding transcription factor, sulfur depletion response, Sdr1;extra_copy_number=0
+III	GSAman	exon	1741374	1741618	.	-	.	ID=SPCC417.09c.1:exon:1;Parent=SPCC417.09c.1;product=DNA-binding transcription factor, sulfur depletion response, Sdr1;extra_copy_number=0
+III	GSAman	CDS	1738968	1739913	.	-	1	ID=SPCC417.09c.1:CDS:4;Parent=SPCC417.09c.1;product=DNA-binding transcription factor, sulfur depletion response, Sdr1;extra_copy_number=0
+III	GSAman	CDS	1740013	1740602	.	-	0	ID=SPCC417.09c.1:CDS:3;Parent=SPCC417.09c.1;product=DNA-binding transcription factor, sulfur depletion response, Sdr1;extra_copy_number=0
+III	GSAman	CDS	1740702	1741122	.	-	1	ID=SPCC417.09c.1:CDS:2;Parent=SPCC417.09c.1;product=DNA-binding transcription factor, sulfur depletion response, Sdr1;extra_copy_number=0
+III	GSAman	CDS	1741374	1741618	.	-	0	ID=SPCC417.09c.1:CDS:1;Parent=SPCC417.09c.1;product=DNA-binding transcription factor, sulfur depletion response, Sdr1;extra_copy_number=0
+III	Liftoff	gene	1742912	1744438	.	+	.	ID=SPCC417.10;Name=dal51;characterisation_status=biological role inferred;uniprot=O94491;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC417.10_0
+III	Liftoff	mRNA	1742912	1744438	.	+	.	ID=SPCC417.10.1;Parent=SPCC417.10;product=dipeptide transmembrane transporter Dal51;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+III	Liftoff	exon	1742912	1744438	.	+	.	ID=SPCC417.10.1:exon:1;Parent=SPCC417.10.1;product=dipeptide transmembrane transporter Dal51;extra_copy_number=0
+III	Liftoff	CDS	1742912	1744438	.	+	0	ID=SPCC417.10.1:CDS:1;Parent=SPCC417.10.1;product=dipeptide transmembrane transporter Dal51;extra_copy_number=0
+III	Liftoff	gene	1745376	1746692	.	-	.	ID=SPCC417.11c;characterisation_status=biological role inferred;uniprot=O94492;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC417.11c_0
+III	Liftoff	mRNA	1745376	1746692	.	-	.	ID=SPCC417.11c.1;Parent=SPCC417.11c;product=glutamate-1-semialdehyde 2,1-aminomutase;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+III	Liftoff	exon	1745376	1746692	.	-	.	ID=SPCC417.11c.1:exon:1;Parent=SPCC417.11c.1;product=glutamate-1-semialdehyde 2,1-aminomutase;extra_copy_number=0
+III	Liftoff	CDS	1745376	1746692	.	-	0	ID=SPCC417.11c.1:CDS:1;Parent=SPCC417.11c.1;product=glutamate-1-semialdehyde 2,1-aminomutase;extra_copy_number=0
+III	Liftoff	gene	1746868	1748487	.	+	.	ID=SPCC417.12;characterisation_status=conserved unknown;uniprot=O94493;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC417.12_0
+III	Liftoff	mRNA	1746868	1748487	.	+	.	ID=SPCC417.12.1;Parent=SPCC417.12;product=carboxylesterase, type B family protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+III	Liftoff	exon	1746868	1748487	.	+	.	ID=SPCC417.12.1:exon:1;Parent=SPCC417.12.1;product=carboxylesterase, type B family protein;extra_copy_number=0
+III	Liftoff	CDS	1746868	1748487	.	+	0	ID=SPCC417.12.1:CDS:1;Parent=SPCC417.12.1;product=carboxylesterase, type B family protein;extra_copy_number=0

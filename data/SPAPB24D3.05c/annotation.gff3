@@ -1,0 +1,23 @@
+I	Liftoff	gene	2973046	2974677	.	-	.	ID=SPAPB24D3.02c;characterisation_status=biological role inferred;uniprot=Q9C0Z0;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAPB24D3.02c_0
+I	Liftoff	mRNA	2973046	2974677	.	-	.	ID=SPAPB24D3.02c.1;Parent=SPAPB24D3.02c;product=amino acid/polyamine family transmembrane transporter;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2973046	2974677	.	-	.	ID=SPAPB24D3.02c.1:exon:1;Parent=SPAPB24D3.02c.1;product=amino acid/polyamine family transmembrane transporter;extra_copy_number=0
+I	Liftoff	CDS	2973046	2974677	.	-	0	ID=SPAPB24D3.02c.1:CDS:1;Parent=SPAPB24D3.02c.1;product=amino acid/polyamine family transmembrane transporter;extra_copy_number=0
+I	Liftoff	gene	2975372	2976598	.	+	.	ID=SPAPB24D3.03;Name=agm2;characterisation_status=biological role inferred;uniprot=Q9C0Y9;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAPB24D3.03_0
+I	Liftoff	mRNA	2975372	2976598	.	+	.	ID=SPAPB24D3.03.1;Parent=SPAPB24D3.03;product=agmatinase 2, Agm2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2975372	2976598	.	+	.	ID=SPAPB24D3.03.1:exon:1;Parent=SPAPB24D3.03.1;product=agmatinase 2, Agm2;extra_copy_number=0
+I	Liftoff	CDS	2975372	2976598	.	+	0	ID=SPAPB24D3.03.1:CDS:1;Parent=SPAPB24D3.03.1;product=agmatinase 2, Agm2;extra_copy_number=0
+I	Liftoff	gene	2977094	2977780	.	-	.	ID=SPAPB24D3.04c;Name=mag1;characterisation_status=biological role published;uniprot=Q92383;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAPB24D3.04c_0
+I	Liftoff	mRNA	2977094	2977780	.	-	.	ID=SPAPB24D3.04c.1;Parent=SPAPB24D3.04c;product=DNA-3-methyladenine glycosylase Mag1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2977094	2977780	.	-	.	ID=SPAPB24D3.04c.1:exon:1;Parent=SPAPB24D3.04c.1;product=DNA-3-methyladenine glycosylase Mag1;extra_copy_number=0
+I	Liftoff	CDS	2977094	2977780	.	-	0	ID=SPAPB24D3.04c.1:CDS:1;Parent=SPAPB24D3.04c.1;product=DNA-3-methyladenine glycosylase Mag1;extra_copy_number=0
+I	Liftoff	gene	2977939	2978333	.	-	.	ID=SPAPB24D3.05c;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPAPB24D3.05c_0
+I	Liftoff	exon	2977939	2978333	.	-	.	ID=SPAPB24D3.05c.1:exon:1;Parent=SPAPB24D3.05c.1;product=ring cleavage dioxygenase, pseudogene, single frameshift and no methionine;extra_copy_number=0
+I	Liftoff	CDS	2977939	2978333	.	-	0	ID=SPAPB24D3.05c.1:CDS:1;Parent=SPAPB24D3.05c.1;product=ring cleavage dioxygenase, pseudogene, single frameshift and no methionine;extra_copy_number=0
+I	Liftoff	gene	2979020	2979970	.	-	.	ID=SPAPB24D3.06c;characterisation_status=conserved unknown;uniprot=Q9C0Y8;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAPB24D3.06c_0
+I	Liftoff	mRNA	2979020	2979970	.	-	.	ID=SPAPB24D3.06c.1;Parent=SPAPB24D3.06c;product=Alpha/Beta hydrolase fold, DUF1749 family protein, implicated in siderophore metabolism;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2979020	2979970	.	-	.	ID=SPAPB24D3.06c.1:exon:1;Parent=SPAPB24D3.06c.1;product=Alpha/Beta hydrolase fold, DUF1749 family protein, implicated in siderophore metabolism;extra_copy_number=0
+I	Liftoff	CDS	2979020	2979970	.	-	0	ID=SPAPB24D3.06c.1:CDS:1;Parent=SPAPB24D3.06c.1;product=Alpha/Beta hydrolase fold, DUF1749 family protein, implicated in siderophore metabolism;extra_copy_number=0
+I	Liftoff	gene	2980980	2981882	.	-	.	ID=SPAPB24D3.07c;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;uniprot=Q9C0Y7;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAPB24D3.07c_0
+I	Liftoff	mRNA	2980980	2981882	.	-	.	ID=SPAPB24D3.07c.1;Parent=SPAPB24D3.07c;product=glycosyl hydrolase (predicted by Pfam-N);matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2980980	2981882	.	-	.	ID=SPAPB24D3.07c.1:exon:1;Parent=SPAPB24D3.07c.1;product=glycosyl hydrolase (predicted by Pfam-N);extra_copy_number=0
+I	Liftoff	CDS	2980980	2981882	.	-	0	ID=SPAPB24D3.07c.1:CDS:1;Parent=SPAPB24D3.07c.1;product=glycosyl hydrolase (predicted by Pfam-N);extra_copy_number=0

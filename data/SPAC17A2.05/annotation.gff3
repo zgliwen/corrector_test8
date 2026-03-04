@@ -1,0 +1,30 @@
+I	Liftoff	gene	3578282	3579356	.	-	.	ID=SPAC17A2.03c;Name=vma6;characterisation_status=biological role inferred;uniprot=O13753;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC17A2.03c_0
+I	Liftoff	mRNA	3578282	3579356	.	-	.	ID=SPAC17A2.03c.1;Parent=SPAC17A2.03c;product=V-type ATPase V0 subunit d;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3578282	3579293	.	-	.	ID=SPAC17A2.03c.1:exon:2;Parent=SPAC17A2.03c.1;product=V-type ATPase V0 subunit d;extra_copy_number=0
+I	Liftoff	exon	3579337	3579356	.	-	.	ID=SPAC17A2.03c.1:exon:1;Parent=SPAC17A2.03c.1;product=V-type ATPase V0 subunit d;extra_copy_number=0
+I	Liftoff	CDS	3578282	3579293	.	-	1	ID=SPAC17A2.03c.1:CDS:2;Parent=SPAC17A2.03c.1;product=V-type ATPase V0 subunit d;extra_copy_number=0
+I	Liftoff	CDS	3579337	3579356	.	-	0	ID=SPAC17A2.03c.1:CDS:1;Parent=SPAC17A2.03c.1;product=V-type ATPase V0 subunit d;extra_copy_number=0
+I	Liftoff	gene	3580058	3581134	.	-	.	ID=SPAC17A2.04c;Name=cns1;characterisation_status=biological role inferred;uniprot=O13754;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC17A2.04c_0
+I	Liftoff	mRNA	3580058	3581134	.	-	.	ID=SPAC17A2.04c.1;Parent=SPAC17A2.04c;product=HSP chaperone complex subunit Cns1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3580058	3581134	.	-	.	ID=SPAC17A2.04c.1:exon:1;Parent=SPAC17A2.04c.1;product=HSP chaperone complex subunit Cns1;extra_copy_number=0
+I	Liftoff	CDS	3580058	3581134	.	-	0	ID=SPAC17A2.04c.1:CDS:1;Parent=SPAC17A2.04c.1;product=HSP chaperone complex subunit Cns1;extra_copy_number=0
+I	TBtools	gene	3583838	3585598	.	+	.	ID=SPAC17A2.05;Name=osm1;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC17A2.05_0
+I	GSAman	mRNA	3583838	3585598	.	+	.	ID=SPAC17A2.05.1;Parent=SPAC17A2.05;product=fumarate reductase Osm1;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+I	GSAman	exon	3583838	3583952	.	+	.	ID=SPAC17A2.05.1:exon:1;Parent=SPAC17A2.05.1;product=fumarate reductase Osm1;extra_copy_number=0
+I	GSAman	exon	3584268	3585598	.	+	.	ID=SPAC17A2.05.1:exon:2;Parent=SPAC17A2.05.1;product=fumarate reductase Osm1;extra_copy_number=0
+I	GSAman	CDS	3583838	3583952	.	+	0	ID=SPAC17A2.05.1:CDS:1;Parent=SPAC17A2.05.1;product=fumarate reductase Osm1;extra_copy_number=0
+I	GSAman	CDS	3584268	3585598	.	+	2	ID=SPAC17A2.05.1:CDS:2;Parent=SPAC17A2.05.1;product=fumarate reductase Osm1;extra_copy_number=0
+I	Liftoff	gene	3586022	3589840	.	-	.	ID=SPAC17A2.06c;Name=vps8;characterisation_status=biological role inferred;uniprot=O13756;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC17A2.06c_0
+I	Liftoff	mRNA	3586022	3589840	.	-	.	ID=SPAC17A2.06c.1;Parent=SPAC17A2.06c;product=CORVET complex WD repeat subunit Vps8;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3586022	3589840	.	-	.	ID=SPAC17A2.06c.1:exon:1;Parent=SPAC17A2.06c.1;product=CORVET complex WD repeat subunit Vps8;extra_copy_number=0
+I	Liftoff	CDS	3586022	3589840	.	-	0	ID=SPAC17A2.06c.1:CDS:1;Parent=SPAC17A2.06c.1;product=CORVET complex WD repeat subunit Vps8;extra_copy_number=0
+I	Liftoff	gene	3590234	3590869	.	-	.	ID=SPAC17A2.07c;characterisation_status=Schizosaccharomyces specific protein, uncharacterized;uniprot=O13757;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC17A2.07c_0
+I	Liftoff	mRNA	3590234	3590869	.	-	.	ID=SPAC17A2.07c.1;Parent=SPAC17A2.07c;product=Schizosaccharomyces specific protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3590234	3590649	.	-	.	ID=SPAC17A2.07c.1:exon:2;Parent=SPAC17A2.07c.1;product=Schizosaccharomyces specific protein;extra_copy_number=0
+I	Liftoff	exon	3590752	3590869	.	-	.	ID=SPAC17A2.07c.1:exon:1;Parent=SPAC17A2.07c.1;product=Schizosaccharomyces specific protein;extra_copy_number=0
+I	Liftoff	CDS	3590234	3590649	.	-	2	ID=SPAC17A2.07c.1:CDS:2;Parent=SPAC17A2.07c.1;product=Schizosaccharomyces specific protein;extra_copy_number=0
+I	Liftoff	CDS	3590752	3590869	.	-	0	ID=SPAC17A2.07c.1:CDS:1;Parent=SPAC17A2.07c.1;product=Schizosaccharomyces specific protein;extra_copy_number=0
+I	Liftoff	gene	3591278	3592550	.	-	.	ID=SPAC17A2.08c;Name=ntr2;characterisation_status=biological role published;uniprot=O13758;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC17A2.08c_0
+I	Liftoff	mRNA	3591278	3592550	.	-	.	ID=SPAC17A2.08c.1;Parent=SPAC17A2.08c;product=spliceosome complex disassembly protein Ntr2, human GCFC2 ortholog;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3591278	3592103	.	-	.	ID=SPAC17A2.08c.1:exon:4;Parent=SPAC17A2.08c.1;product=spliceosome complex disassembly protein Ntr2, human GCFC2 ortholog;extra_copy_number=0
+I	Liftoff	CDS	3591278	3592103	.	-	1	ID=SPAC17A2.08c.1:CDS:4;Parent=SPAC17A2.08c.1;product=spliceosome complex disassembly protein Ntr2, human GCFC2 ortholog;extra_copy_number=0

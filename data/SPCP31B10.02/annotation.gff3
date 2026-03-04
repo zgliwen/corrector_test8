@@ -1,0 +1,30 @@
+III	Liftoff	gene	525436	528480	.	+	.	ID=SPCC10H11.01;Name=prp11;characterisation_status=biological role published;uniprot=Q9P7C7;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC10H11.01_0
+III	Liftoff	mRNA	525436	528480	.	+	.	ID=SPCC10H11.01.1;Parent=SPCC10H11.01;product=ATP-dependent RNA helicase Prp11;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+III	Liftoff	exon	525436	528480	.	+	.	ID=SPCC10H11.01.1:exon:1;Parent=SPCC10H11.01.1;product=ATP-dependent RNA helicase Prp11;extra_copy_number=0
+III	Liftoff	CDS	525436	528480	.	+	0	ID=SPCC10H11.01.1:CDS:1;Parent=SPCC10H11.01.1;product=ATP-dependent RNA helicase Prp11;extra_copy_number=0
+III	Liftoff	gene	530028	530897	.	+	.	ID=SPCC10H11.02;Name=cwf23;characterisation_status=biological role published;uniprot=Q9P7C6;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC10H11.02_0
+III	Liftoff	mRNA	530028	530897	.	+	.	ID=SPCC10H11.02.1;Parent=SPCC10H11.02;product=DNAJ domain protein Cwf23;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+III	Liftoff	exon	530028	530897	.	+	.	ID=SPCC10H11.02.1:exon:1;Parent=SPCC10H11.02.1;product=DNAJ domain protein Cwf23;extra_copy_number=0
+III	Liftoff	CDS	530028	530897	.	+	0	ID=SPCC10H11.02.1:CDS:1;Parent=SPCC10H11.02.1;product=DNAJ domain protein Cwf23;extra_copy_number=0
+III	TBtools	gene	531109	531688	.	+	.	ID=SPCP31B10.02;characterisation_status=conserved unknown;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCP31B10.02_0
+III	GSAman	mRNA	531109	531688	.	+	.	ID=SPCP31B10.02.1;Parent=SPCP31B10.02;product=mitochondrial oxidoreductase-like protein, human OXLD1 ortholog;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+III	GSAman	exon	531109	531232	.	+	.	ID=SPCP31B10.02.1:exon:1;Parent=SPCP31B10.02.1;product=mitochondrial oxidoreductase-like protein, human OXLD1 ortholog;extra_copy_number=0
+III	GSAman	exon	531279	531688	.	+	.	ID=SPCP31B10.02.1:exon:2;Parent=SPCP31B10.02.1;product=mitochondrial oxidoreductase-like protein, human OXLD1 ortholog;extra_copy_number=0
+III	GSAman	CDS	531109	531232	.	+	0	ID=SPCP31B10.02.1:CDS:1;Parent=SPCP31B10.02.1;product=mitochondrial oxidoreductase-like protein, human OXLD1 ortholog;extra_copy_number=0
+III	GSAman	CDS	531279	531688	.	+	2	ID=SPCP31B10.02.1:CDS:2;Parent=SPCP31B10.02.1;product=mitochondrial oxidoreductase-like protein, human OXLD1 ortholog;extra_copy_number=0
+III	Liftoff	gene	532167	532586	.	-	.	ID=SPCP31B10.03c;Name=med31;characterisation_status=biological role published;uniprot=Q9USH1;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCP31B10.03c_0
+III	Liftoff	mRNA	532167	532586	.	-	.	ID=SPCP31B10.03c.1;Parent=SPCP31B10.03c;product=mediator complex subunit Med31;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+III	Liftoff	exon	532167	532586	.	-	.	ID=SPCP31B10.03c.1:exon:1;Parent=SPCP31B10.03c.1;product=mediator complex subunit Med31;extra_copy_number=0
+III	Liftoff	CDS	532167	532586	.	-	0	ID=SPCP31B10.03c.1:CDS:1;Parent=SPCP31B10.03c.1;product=mediator complex subunit Med31;extra_copy_number=0
+III	Liftoff	gene	533498	534543	.	+	.	ID=SPCP31B10.04;Name=psg2;characterisation_status=biological role inferred;uniprot=Q9USH0;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCP31B10.04_0
+III	Liftoff	mRNA	533498	534543	.	+	.	ID=SPCP31B10.04.1;Parent=SPCP31B10.04;product=membrane trafficking protein, ER to Golgi Psg2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+III	Liftoff	exon	533498	533561	.	+	.	ID=SPCP31B10.04.1:exon:1;Parent=SPCP31B10.04.1;product=membrane trafficking protein, ER to Golgi Psg2;extra_copy_number=0
+III	Liftoff	exon	533647	533988	.	+	.	ID=SPCP31B10.04.1:exon:2;Parent=SPCP31B10.04.1;product=membrane trafficking protein, ER to Golgi Psg2;extra_copy_number=0
+III	Liftoff	exon	534086	534543	.	+	.	ID=SPCP31B10.04.1:exon:3;Parent=SPCP31B10.04.1;product=membrane trafficking protein, ER to Golgi Psg2;extra_copy_number=0
+III	Liftoff	CDS	533498	533561	.	+	0	ID=SPCP31B10.04.1:CDS:1;Parent=SPCP31B10.04.1;product=membrane trafficking protein, ER to Golgi Psg2;extra_copy_number=0
+III	Liftoff	CDS	533647	533988	.	+	2	ID=SPCP31B10.04.1:CDS:2;Parent=SPCP31B10.04.1;product=membrane trafficking protein, ER to Golgi Psg2;extra_copy_number=0
+III	Liftoff	CDS	534086	534543	.	+	2	ID=SPCP31B10.04.1:CDS:3;Parent=SPCP31B10.04.1;product=membrane trafficking protein, ER to Golgi Psg2;extra_copy_number=0
+III	Liftoff	gene	535069	536679	.	+	.	ID=SPCP31B10.05;Name=tdp1;characterisation_status=biological role published;uniprot=Q9USG9;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCP31B10.05_0
+III	Liftoff	mRNA	535069	536679	.	+	.	ID=SPCP31B10.05.1;Parent=SPCP31B10.05;product=tyrosyl-DNA phosphodiesterase Tdp1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+III	Liftoff	exon	535069	536679	.	+	.	ID=SPCP31B10.05.1:exon:1;Parent=SPCP31B10.05.1;product=tyrosyl-DNA phosphodiesterase Tdp1;extra_copy_number=0
+III	Liftoff	CDS	535069	536679	.	+	0	ID=SPCP31B10.05.1:CDS:1;Parent=SPCP31B10.05.1;product=tyrosyl-DNA phosphodiesterase Tdp1;extra_copy_number=0

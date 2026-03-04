@@ -1,0 +1,22 @@
+I	Liftoff	gene	5159546	5160007	.	+	.	ID=SPAC29A4.23;Name=tdk2;characterisation_status=Schizosaccharomyces specific protein, uncharacterized;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPAC29A4.23_0
+I	Liftoff	pseudogenic_transcript	5159546	5160007	.	+	.	ID=SPAC29A4.23.1;Parent=SPAC29A4.23;product=Schizosaccharomyces specific protein;matches_ref_protein=True;valid_ORF=False;inframe_stop_codon=True;extra_copy_number=0;Name=tdk2
+I	Liftoff	exon	5159546	5160007	.	+	.	ID=SPAC29A4.23.1:exon:1;Parent=SPAC29A4.23.1;product=Schizosaccharomyces specific protein;extra_copy_number=0;Name=tdk2
+I	Liftoff	CDS	5159546	5160007	.	+	0	ID=SPAC29A4.23.1:CDS:1;Parent=SPAC29A4.23.1;product=Schizosaccharomyces specific protein;extra_copy_number=0;Name=tdk2
+I	Liftoff	gene	5160923	5162347	.	+	.	ID=SPAC29A4.04c;Name=cbf5;characterisation_status=biological role inferred;uniprot=O14007;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC29A4.04c_0
+I	Liftoff	mRNA	5160923	5162347	.	+	.	ID=SPAC29A4.04c.1;Parent=SPAC29A4.04c;product=pseudouridine synthase Cbf5;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=cbf5
+I	Liftoff	exon	5160923	5162347	.	+	.	ID=SPAC29A4.04c.1:exon:1;Parent=SPAC29A4.04c.1;product=pseudouridine synthase Cbf5;extra_copy_number=0;Name=cbf5
+I	Liftoff	CDS	5160923	5162347	.	+	0	ID=SPAC29A4.04c.1:CDS:1;Parent=SPAC29A4.04c.1;product=pseudouridine synthase Cbf5;extra_copy_number=0;Name=cbf5
+I	Liftoff	gene	5162923	5163741	.	+	.	ID=SPAC29A4.03c;Name=mrps9;characterisation_status=biological role inferred;uniprot=A0AAN2H954;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=0.998;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC29A4.03c_0
+I	Liftoff	mRNA	5162923	5163741	.	+	.	ID=SPAC29A4.03c.1;Parent=SPAC29A4.03c;product=mitochondrial ribosomal protein subunit S9;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0;Name=mrps9
+I	Liftoff	exon	5162923	5163741	.	+	.	ID=SPAC29A4.03c.1:exon:1;Parent=SPAC29A4.03c.1;product=mitochondrial ribosomal protein subunit S9;extra_copy_number=0;Name=mrps9
+I	Liftoff	CDS	5162923	5163741	.	+	0	ID=SPAC29A4.03c.1:CDS:1;Parent=SPAC29A4.03c.1;product=mitochondrial ribosomal protein subunit S9;extra_copy_number=0;Name=mrps9
+I	Liftoff	gene	5164335	5165857	.	+	.	ID=SPAC29A4.02c;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC29A4.02c_0;Name=SPAC29A4.02c
+I	Liftoff	mRNA	5164335	5165857	.	+	.	ID=SPAC29A4.02c.1;Parent=SPAC29A4.02c;product=translation elongation factor EF-1 gamma subunit;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPAC29A4.02c
+I	Liftoff	exon	5164335	5164551	.	+	.	ID=SPAC29A4.02c.1:exon:1;Parent=SPAC29A4.02c.1;product=translation elongation factor EF-1 gamma subunit;extra_copy_number=0;Name=SPAC29A4.02c
+I	Liftoff	exon	5164845	5165857	.	+	.	ID=SPAC29A4.02c.1:exon:2;Parent=SPAC29A4.02c.1;product=translation elongation factor EF-1 gamma subunit;extra_copy_number=0;Name=SPAC29A4.02c
+I	Liftoff	CDS	5164335	5164551	.	+	0	ID=SPAC29A4.02c.1:CDS:1;Parent=SPAC29A4.02c.1;product=translation elongation factor EF-1 gamma subunit;extra_copy_number=0;Name=SPAC29A4.02c
+I	Liftoff	CDS	5164845	5165857	.	+	2	ID=SPAC29A4.02c.1:CDS:2;Parent=SPAC29A4.02c.1;product=translation elongation factor EF-1 gamma subunit;extra_copy_number=0;Name=SPAC29A4.02c
+I	Liftoff	gene	5166790	5168517	.	+	.	ID=SPAC26F1.14c;Name=aif1;characterisation_status=biological role inferred;uniprot=A0AAN2H6A5;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC26F1.14c_0
+I	Liftoff	mRNA	5166790	5168517	.	+	.	ID=SPAC26F1.14c.1;Parent=SPAC26F1.14c;product=mitochondrial inner membrane anchored oxidoreductase Aif1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=aif1
+I	Liftoff	exon	5166790	5168517	.	+	.	ID=SPAC26F1.14c.1:exon:1;Parent=SPAC26F1.14c.1;product=mitochondrial inner membrane anchored oxidoreductase Aif1;extra_copy_number=0;Name=aif1
+I	Liftoff	CDS	5166790	5168517	.	+	0	ID=SPAC26F1.14c.1:CDS:1;Parent=SPAC26F1.14c.1;product=mitochondrial inner membrane anchored oxidoreductase Aif1;extra_copy_number=0;Name=aif1

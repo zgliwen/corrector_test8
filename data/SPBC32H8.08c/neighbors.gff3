@@ -1,0 +1,34 @@
+II	Liftoff	gene	1514861	1516225	.	+	.	ID=SPBC32H8.06;Name=mug93;characterisation_status=biological role inferred;uniprot=Q96WW2;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC32H8.06_0
+II	Liftoff	mRNA	1514861	1516225	.	+	.	ID=SPBC32H8.06.1;Parent=SPBC32H8.06;product=Paqosome core subunit, TPR repeat protein, human RPAP3 ortholog;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=mug93
+II	Liftoff	exon	1514861	1514917	.	+	.	ID=SPBC32H8.06.1:exon:1;Parent=SPBC32H8.06.1;product=Paqosome core subunit, TPR repeat protein, human RPAP3 ortholog;extra_copy_number=0;Name=mug93
+II	Liftoff	exon	1514977	1515086	.	+	.	ID=SPBC32H8.06.1:exon:2;Parent=SPBC32H8.06.1;product=Paqosome core subunit, TPR repeat protein, human RPAP3 ortholog;extra_copy_number=0;Name=mug93
+II	Liftoff	exon	1515241	1516225	.	+	.	ID=SPBC32H8.06.1:exon:3;Parent=SPBC32H8.06.1;product=Paqosome core subunit, TPR repeat protein, human RPAP3 ortholog;extra_copy_number=0;Name=mug93
+II	Liftoff	CDS	1514861	1514917	.	+	0	ID=SPBC32H8.06.1:CDS:1;Parent=SPBC32H8.06.1;product=Paqosome core subunit, TPR repeat protein, human RPAP3 ortholog;extra_copy_number=0;Name=mug93
+II	Liftoff	CDS	1514977	1515086	.	+	0	ID=SPBC32H8.06.1:CDS:2;Parent=SPBC32H8.06.1;product=Paqosome core subunit, TPR repeat protein, human RPAP3 ortholog;extra_copy_number=0;Name=mug93
+II	Liftoff	CDS	1515241	1516225	.	+	1	ID=SPBC32H8.06.1:CDS:3;Parent=SPBC32H8.06.1;product=Paqosome core subunit, TPR repeat protein, human RPAP3 ortholog;extra_copy_number=0;Name=mug93
+II	Liftoff	gene	1517468	1518385	.	+	.	ID=SPBC32H8.07;Name=git5;characterisation_status=biological role published;uniprot=Q10282;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC32H8.07_0
+II	Liftoff	mRNA	1517468	1518385	.	+	.	ID=SPBC32H8.07.1;Parent=SPBC32H8.07;product=heterotrimeric G protein beta (WD repeat) subunit Git5;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=git5
+II	Liftoff	exon	1517468	1518385	.	+	.	ID=SPBC32H8.07.1:exon:1;Parent=SPBC32H8.07.1;product=heterotrimeric G protein beta (WD repeat) subunit Git5;extra_copy_number=0;Name=git5
+II	Liftoff	CDS	1517468	1518385	.	+	0	ID=SPBC32H8.07.1:CDS:1;Parent=SPBC32H8.07.1;product=heterotrimeric G protein beta (WD repeat) subunit Git5;extra_copy_number=0;Name=git5
+II	TBtools	gene	1518953	1520277	.	-	.	ID=SPBC32H8.08c;Name=omh5;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC32H8.08c_0
+II	GSAman	mRNA	1518953	1520277	.	-	.	ID=SPBC32H8.08c.1;Parent=SPBC32H8.08c;product=alpha-1,2-mannosyltransferase Omh5;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=omh5
+II	GSAman	exon	1518953	1519177	.	-	.	ID=SPBC32H8.08c.1:exon:2;Parent=SPBC32H8.08c.1;product=alpha-1,2-mannosyltransferase Omh5;extra_copy_number=0;Name=omh5
+II	GSAman	exon	1519279	1520277	.	-	.	ID=SPBC32H8.08c.1:exon:1;Parent=SPBC32H8.08c.1;product=alpha-1,2-mannosyltransferase Omh5;extra_copy_number=0;Name=omh5
+II	GSAman	CDS	1518953	1519177	.	-	0	ID=SPBC32H8.08c.1:CDS:2;Parent=SPBC32H8.08c.1;product=alpha-1,2-mannosyltransferase Omh5;extra_copy_number=0;Name=omh5
+II	GSAman	CDS	1519279	1520277	.	-	0	ID=SPBC32H8.08c.1:CDS:1;Parent=SPBC32H8.08c.1;product=alpha-1,2-mannosyltransferase Omh5;extra_copy_number=0;Name=omh5
+II	Liftoff	gene	1521666	1523228	.	+	.	ID=SPBC32H8.09;Name=wdr8;characterisation_status=biological role published;uniprot=Q96WW0;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC32H8.09_0
+II	Liftoff	mRNA	1521666	1523228	.	+	.	ID=SPBC32H8.09.1;Parent=SPBC32H8.09;product=mitosis-specific spindle pole body WD repeat protein Wdr8;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=wdr8
+II	Liftoff	exon	1521666	1522028	.	+	.	ID=SPBC32H8.09.1:exon:1;Parent=SPBC32H8.09.1;product=mitosis-specific spindle pole body WD repeat protein Wdr8;extra_copy_number=0;Name=wdr8
+II	Liftoff	exon	1522101	1522176	.	+	.	ID=SPBC32H8.09.1:exon:2;Parent=SPBC32H8.09.1;product=mitosis-specific spindle pole body WD repeat protein Wdr8;extra_copy_number=0;Name=wdr8
+II	Liftoff	exon	1522216	1523228	.	+	.	ID=SPBC32H8.09.1:exon:3;Parent=SPBC32H8.09.1;product=mitosis-specific spindle pole body WD repeat protein Wdr8;extra_copy_number=0;Name=wdr8
+II	Liftoff	CDS	1521666	1522028	.	+	0	ID=SPBC32H8.09.1:CDS:1;Parent=SPBC32H8.09.1;product=mitosis-specific spindle pole body WD repeat protein Wdr8;extra_copy_number=0;Name=wdr8
+II	Liftoff	CDS	1522101	1522176	.	+	0	ID=SPBC32H8.09.1:CDS:2;Parent=SPBC32H8.09.1;product=mitosis-specific spindle pole body WD repeat protein Wdr8;extra_copy_number=0;Name=wdr8
+II	Liftoff	CDS	1522216	1523228	.	+	2	ID=SPBC32H8.09.1:CDS:3;Parent=SPBC32H8.09.1;product=mitosis-specific spindle pole body WD repeat protein Wdr8;extra_copy_number=0;Name=wdr8
+II	Liftoff	gene	1523821	1525767	.	+	.	ID=SPBC32H8.10;Name=cdk9;characterisation_status=biological role published;uniprot=Q96WV9;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC32H8.10_0
+II	Liftoff	mRNA	1523821	1525767	.	+	.	ID=SPBC32H8.10.1;Parent=SPBC32H8.10;product=P-TEFb-associated cyclin-dependent protein kinase Cdk9;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=cdk9
+II	Liftoff	exon	1523821	1523963	.	+	.	ID=SPBC32H8.10.1:exon:1;Parent=SPBC32H8.10.1;product=P-TEFb-associated cyclin-dependent protein kinase Cdk9;extra_copy_number=0;Name=cdk9
+II	Liftoff	exon	1524015	1524096	.	+	.	ID=SPBC32H8.10.1:exon:2;Parent=SPBC32H8.10.1;product=P-TEFb-associated cyclin-dependent protein kinase Cdk9;extra_copy_number=0;Name=cdk9
+II	Liftoff	exon	1524217	1525767	.	+	.	ID=SPBC32H8.10.1:exon:3;Parent=SPBC32H8.10.1;product=P-TEFb-associated cyclin-dependent protein kinase Cdk9;extra_copy_number=0;Name=cdk9
+II	Liftoff	CDS	1523821	1523963	.	+	0	ID=SPBC32H8.10.1:CDS:1;Parent=SPBC32H8.10.1;product=P-TEFb-associated cyclin-dependent protein kinase Cdk9;extra_copy_number=0;Name=cdk9
+II	Liftoff	CDS	1524015	1524096	.	+	1	ID=SPBC32H8.10.1:CDS:2;Parent=SPBC32H8.10.1;product=P-TEFb-associated cyclin-dependent protein kinase Cdk9;extra_copy_number=0;Name=cdk9
+II	Liftoff	CDS	1524217	1525767	.	+	0	ID=SPBC32H8.10.1:CDS:3;Parent=SPBC32H8.10.1;product=P-TEFb-associated cyclin-dependent protein kinase Cdk9;extra_copy_number=0;Name=cdk9

@@ -1,0 +1,38 @@
+I	Liftoff	gene	701983	703428	.	+	.	ID=SPAC22F3.08c;Name=rok1;characterisation_status=biological role inferred;uniprot=Q09775;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC22F3.08c_0
+I	Liftoff	mRNA	701983	703428	.	+	.	ID=SPAC22F3.08c.1;Parent=SPAC22F3.08c;product=ATP-dependent RNA helicase Rok1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=rok1
+I	Liftoff	exon	701983	703428	.	+	.	ID=SPAC22F3.08c.1:exon:1;Parent=SPAC22F3.08c.1;product=ATP-dependent RNA helicase Rok1;extra_copy_number=0;Name=rok1
+I	Liftoff	CDS	701983	703428	.	+	0	ID=SPAC22F3.08c.1:CDS:1;Parent=SPAC22F3.08c.1;product=ATP-dependent RNA helicase Rok1;extra_copy_number=0;Name=rok1
+I	Liftoff	gene	704030	704484	.	+	.	ID=SPAC22F3.07c;Name=atp20;characterisation_status=biological role inferred;uniprot=Q09774;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC22F3.07c_0
+I	Liftoff	mRNA	704030	704484	.	+	.	ID=SPAC22F3.07c.1;Parent=SPAC22F3.07c;product=F1-FO ATP synthase F(o) subunit G, Atp20;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=atp20
+I	Liftoff	exon	704030	704156	.	+	.	ID=SPAC22F3.07c.1:exon:1;Parent=SPAC22F3.07c.1;product=F1-FO ATP synthase F(o) subunit G, Atp20;extra_copy_number=0;Name=atp20
+I	Liftoff	exon	704206	704303	.	+	.	ID=SPAC22F3.07c.1:exon:2;Parent=SPAC22F3.07c.1;product=F1-FO ATP synthase F(o) subunit G, Atp20;extra_copy_number=0;Name=atp20
+I	Liftoff	exon	704353	704484	.	+	.	ID=SPAC22F3.07c.1:exon:3;Parent=SPAC22F3.07c.1;product=F1-FO ATP synthase F(o) subunit G, Atp20;extra_copy_number=0;Name=atp20
+I	Liftoff	CDS	704030	704156	.	+	0	ID=SPAC22F3.07c.1:CDS:1;Parent=SPAC22F3.07c.1;product=F1-FO ATP synthase F(o) subunit G, Atp20;extra_copy_number=0;Name=atp20
+I	Liftoff	CDS	704206	704303	.	+	2	ID=SPAC22F3.07c.1:CDS:2;Parent=SPAC22F3.07c.1;product=F1-FO ATP synthase F(o) subunit G, Atp20;extra_copy_number=0;Name=atp20
+I	Liftoff	CDS	704353	704484	.	+	0	ID=SPAC22F3.07c.1:CDS:3;Parent=SPAC22F3.07c.1;product=F1-FO ATP synthase F(o) subunit G, Atp20;extra_copy_number=0;Name=atp20
+I	TBtools	gene	705021	705561	.	+	.	ID=SPAC22F3.15;Name=aim41;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC22F3.15_0
+I	GSAman	mRNA	705021	705561	.	+	.	ID=SPAC22F3.15.1;Parent=SPAC22F3.15;product=mitochondrial protein, implicated in tRNA metabolism Aim41;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=aim41
+I	GSAman	exon	705021	705096	.	+	.	ID=SPAC22F3.15.1:exon:1;Parent=SPAC22F3.15.1;product=mitochondrial protein, implicated in tRNA metabolism Aim41;extra_copy_number=0;Name=aim41
+I	GSAman	exon	705140	705225	.	+	.	ID=SPAC22F3.15.1:exon:2;Parent=SPAC22F3.15.1;product=mitochondrial protein, implicated in tRNA metabolism Aim41;extra_copy_number=0;Name=aim41
+I	GSAman	exon	705349	705561	.	+	.	ID=SPAC22F3.15.1:exon:3;Parent=SPAC22F3.15.1;product=mitochondrial protein, implicated in tRNA metabolism Aim41;extra_copy_number=0;Name=aim41
+I	GSAman	CDS	705021	705096	.	+	0	ID=SPAC22F3.15.1:CDS:1;Parent=SPAC22F3.15.1;product=mitochondrial protein, implicated in tRNA metabolism Aim41;extra_copy_number=0;Name=aim41
+I	GSAman	CDS	705140	705225	.	+	2	ID=SPAC22F3.15.1:CDS:2;Parent=SPAC22F3.15.1;product=mitochondrial protein, implicated in tRNA metabolism Aim41;extra_copy_number=0;Name=aim41
+I	GSAman	CDS	705349	705561	.	+	0	ID=SPAC22F3.15.1:CDS:3;Parent=SPAC22F3.15.1;product=mitochondrial protein, implicated in tRNA metabolism Aim41;extra_copy_number=0;Name=aim41
+I	Liftoff	gene	706331	709534	.	+	.	ID=SPAC22F3.06c;Name=lon1;characterisation_status=biological role published;uniprot=Q09769;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC22F3.06c_0
+I	Liftoff	mRNA	706331	709534	.	+	.	ID=SPAC22F3.06c.1;Parent=SPAC22F3.06c;product=mitochondrial matrix Lon protease;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=lon1
+I	Liftoff	exon	706331	709534	.	+	.	ID=SPAC22F3.06c.1:exon:1;Parent=SPAC22F3.06c.1;product=mitochondrial matrix Lon protease;extra_copy_number=0;Name=lon1
+I	Liftoff	CDS	706331	709534	.	+	0	ID=SPAC22F3.06c.1:CDS:1;Parent=SPAC22F3.06c.1;product=mitochondrial matrix Lon protease;extra_copy_number=0;Name=lon1
+I	Liftoff	gene	709791	710568	.	+	.	ID=SPAC22F3.05c;Name=alp41;characterisation_status=biological role published;uniprot=Q09767;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC22F3.05c_0
+I	Liftoff	mRNA	709791	710568	.	+	.	ID=SPAC22F3.05c.1;Parent=SPAC22F3.05c;product=GTP-binding protein involved in beta-tubulin folding Alp41;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=alp41
+I	Liftoff	exon	709791	709855	.	+	.	ID=SPAC22F3.05c.1:exon:1;Parent=SPAC22F3.05c.1;product=GTP-binding protein involved in beta-tubulin folding Alp41;extra_copy_number=0;Name=alp41
+I	Liftoff	exon	709901	709955	.	+	.	ID=SPAC22F3.05c.1:exon:2;Parent=SPAC22F3.05c.1;product=GTP-binding protein involved in beta-tubulin folding Alp41;extra_copy_number=0;Name=alp41
+I	Liftoff	exon	709996	710068	.	+	.	ID=SPAC22F3.05c.1:exon:3;Parent=SPAC22F3.05c.1;product=GTP-binding protein involved in beta-tubulin folding Alp41;extra_copy_number=0;Name=alp41
+I	Liftoff	exon	710121	710266	.	+	.	ID=SPAC22F3.05c.1:exon:4;Parent=SPAC22F3.05c.1;product=GTP-binding protein involved in beta-tubulin folding Alp41;extra_copy_number=0;Name=alp41
+I	Liftoff	exon	710305	710385	.	+	.	ID=SPAC22F3.05c.1:exon:5;Parent=SPAC22F3.05c.1;product=GTP-binding protein involved in beta-tubulin folding Alp41;extra_copy_number=0;Name=alp41
+I	Liftoff	exon	710428	710568	.	+	.	ID=SPAC22F3.05c.1:exon:6;Parent=SPAC22F3.05c.1;product=GTP-binding protein involved in beta-tubulin folding Alp41;extra_copy_number=0;Name=alp41
+I	Liftoff	CDS	709791	709855	.	+	0	ID=SPAC22F3.05c.1:CDS:1;Parent=SPAC22F3.05c.1;product=GTP-binding protein involved in beta-tubulin folding Alp41;extra_copy_number=0;Name=alp41
+I	Liftoff	CDS	709901	709955	.	+	1	ID=SPAC22F3.05c.1:CDS:2;Parent=SPAC22F3.05c.1;product=GTP-binding protein involved in beta-tubulin folding Alp41;extra_copy_number=0;Name=alp41
+I	Liftoff	CDS	709996	710068	.	+	0	ID=SPAC22F3.05c.1:CDS:3;Parent=SPAC22F3.05c.1;product=GTP-binding protein involved in beta-tubulin folding Alp41;extra_copy_number=0;Name=alp41
+I	Liftoff	CDS	710121	710266	.	+	2	ID=SPAC22F3.05c.1:CDS:4;Parent=SPAC22F3.05c.1;product=GTP-binding protein involved in beta-tubulin folding Alp41;extra_copy_number=0;Name=alp41
+I	Liftoff	CDS	710305	710385	.	+	0	ID=SPAC22F3.05c.1:CDS:5;Parent=SPAC22F3.05c.1;product=GTP-binding protein involved in beta-tubulin folding Alp41;extra_copy_number=0;Name=alp41
+I	Liftoff	CDS	710428	710568	.	+	0	ID=SPAC22F3.05c.1:CDS:6;Parent=SPAC22F3.05c.1;product=GTP-binding protein involved in beta-tubulin folding Alp41;extra_copy_number=0;Name=alp41

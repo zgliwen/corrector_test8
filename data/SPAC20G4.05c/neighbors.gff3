@@ -1,0 +1,34 @@
+I	Liftoff	gene	4838772	4840886	.	-	.	ID=SPAC20G4.03c;Name=hri1;characterisation_status=biological role published;uniprot=O13889;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC20G4.03c_0
+I	Liftoff	mRNA	4838772	4840886	.	-	.	ID=SPAC20G4.03c.1;Parent=SPAC20G4.03c;product=eIF2 alpha kinase Hri1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=hri1
+I	Liftoff	exon	4838772	4840886	.	-	.	ID=SPAC20G4.03c.1:exon:1;Parent=SPAC20G4.03c.1;product=eIF2 alpha kinase Hri1;extra_copy_number=0;Name=hri1
+I	Liftoff	CDS	4838772	4840886	.	-	0	ID=SPAC20G4.03c.1:CDS:1;Parent=SPAC20G4.03c.1;product=eIF2 alpha kinase Hri1;extra_copy_number=0;Name=hri1
+I	Liftoff	gene	4842004	4843091	.	-	.	ID=SPAC20G4.04c;Name=hus1;characterisation_status=biological role published;uniprot=P78955;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC20G4.04c_0
+I	Liftoff	mRNA	4842004	4843091	.	-	.	ID=SPAC20G4.04c.1;Parent=SPAC20G4.04c;product=checkpoint clamp complex protein Hus1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=hus1
+I	Liftoff	exon	4842004	4842107	.	-	.	ID=SPAC20G4.04c.1:exon:5;Parent=SPAC20G4.04c.1;product=checkpoint clamp complex protein Hus1;extra_copy_number=0;Name=hus1
+I	Liftoff	exon	4842165	4842759	.	-	.	ID=SPAC20G4.04c.1:exon:4;Parent=SPAC20G4.04c.1;product=checkpoint clamp complex protein Hus1;extra_copy_number=0;Name=hus1
+I	Liftoff	exon	4842814	4842826	.	-	.	ID=SPAC20G4.04c.1:exon:3;Parent=SPAC20G4.04c.1;product=checkpoint clamp complex protein Hus1;extra_copy_number=0;Name=hus1
+I	Liftoff	exon	4842892	4843000	.	-	.	ID=SPAC20G4.04c.1:exon:2;Parent=SPAC20G4.04c.1;product=checkpoint clamp complex protein Hus1;extra_copy_number=0;Name=hus1
+I	Liftoff	exon	4843049	4843091	.	-	.	ID=SPAC20G4.04c.1:exon:1;Parent=SPAC20G4.04c.1;product=checkpoint clamp complex protein Hus1;extra_copy_number=0;Name=hus1
+I	Liftoff	CDS	4842004	4842107	.	-	2	ID=SPAC20G4.04c.1:CDS:5;Parent=SPAC20G4.04c.1;product=checkpoint clamp complex protein Hus1;extra_copy_number=0;Name=hus1
+I	Liftoff	CDS	4842165	4842759	.	-	0	ID=SPAC20G4.04c.1:CDS:4;Parent=SPAC20G4.04c.1;product=checkpoint clamp complex protein Hus1;extra_copy_number=0;Name=hus1
+I	Liftoff	CDS	4842814	4842826	.	-	1	ID=SPAC20G4.04c.1:CDS:3;Parent=SPAC20G4.04c.1;product=checkpoint clamp complex protein Hus1;extra_copy_number=0;Name=hus1
+I	Liftoff	CDS	4842892	4843000	.	-	2	ID=SPAC20G4.04c.1:CDS:2;Parent=SPAC20G4.04c.1;product=checkpoint clamp complex protein Hus1;extra_copy_number=0;Name=hus1
+I	Liftoff	CDS	4843049	4843091	.	-	0	ID=SPAC20G4.04c.1:CDS:1;Parent=SPAC20G4.04c.1;product=checkpoint clamp complex protein Hus1;extra_copy_number=0;Name=hus1
+I	TBtools	gene	4843456	4845195	.	-	.	ID=SPAC20G4.05c;Name=sel0;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC20G4.05c_0
+I	GSAman	mRNA	4843456	4845195	.	-	.	ID=SPAC20G4.05c.1;Parent=SPAC20G4.05c;product=mitochondrial protein adenylyltransferase SelO;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=sel0
+I	GSAman	exon	4843456	4845195	.	-	.	ID=SPAC20G4.05c.1:exon:1;Parent=SPAC20G4.05c.1;product=mitochondrial protein adenylyltransferase SelO;extra_copy_number=0;Name=sel0
+I	GSAman	CDS	4843456	4845195	.	-	0	ID=SPAC20G4.05c.1:CDS:1;Parent=SPAC20G4.05c.1;product=mitochondrial protein adenylyltransferase SelO;extra_copy_number=0;Name=sel0
+I	Liftoff	gene	4845963	4846590	.	-	.	ID=SPAC20G4.06c;Name=adf1;characterisation_status=biological role published;uniprot=P78929;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC20G4.06c_0
+I	Liftoff	mRNA	4845963	4846590	.	-	.	ID=SPAC20G4.06c.1;Parent=SPAC20G4.06c;product=actin depolymerizing factor, cofilin;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=adf1
+I	Liftoff	exon	4845963	4846267	.	-	.	ID=SPAC20G4.06c.1:exon:3;Parent=SPAC20G4.06c.1;product=actin depolymerizing factor, cofilin;extra_copy_number=0;Name=adf1
+I	Liftoff	exon	4846431	4846536	.	-	.	ID=SPAC20G4.06c.1:exon:2;Parent=SPAC20G4.06c.1;product=actin depolymerizing factor, cofilin;extra_copy_number=0;Name=adf1
+I	Liftoff	exon	4846588	4846590	.	-	.	ID=SPAC20G4.06c.1:exon:1;Parent=SPAC20G4.06c.1;product=actin depolymerizing factor, cofilin;extra_copy_number=0;Name=adf1
+I	Liftoff	CDS	4845963	4846267	.	-	2	ID=SPAC20G4.06c.1:CDS:3;Parent=SPAC20G4.06c.1;product=actin depolymerizing factor, cofilin;extra_copy_number=0;Name=adf1
+I	Liftoff	CDS	4846431	4846536	.	-	0	ID=SPAC20G4.06c.1:CDS:2;Parent=SPAC20G4.06c.1;product=actin depolymerizing factor, cofilin;extra_copy_number=0;Name=adf1
+I	Liftoff	CDS	4846588	4846590	.	-	0	ID=SPAC20G4.06c.1:CDS:1;Parent=SPAC20G4.06c.1;product=actin depolymerizing factor, cofilin;extra_copy_number=0;Name=adf1
+I	Liftoff	gene	4846743	4846862	.	+	.	ID=SPAC20G4.09;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;uniprot=C6Y4B1;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC20G4.09_0;Name=SPAC20G4.09
+I	Liftoff	mRNA	4846743	4846862	.	+	.	ID=SPAC20G4.09.1;Parent=SPAC20G4.09;product=Schizosaccharomyces pombe specific protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPAC20G4.09
+I	Liftoff	exon	4846743	4846810	.	+	.	ID=SPAC20G4.09.1:exon:1;Parent=SPAC20G4.09.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPAC20G4.09
+I	Liftoff	exon	4846856	4846862	.	+	.	ID=SPAC20G4.09.1:exon:2;Parent=SPAC20G4.09.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPAC20G4.09
+I	Liftoff	CDS	4846743	4846810	.	+	0	ID=SPAC20G4.09.1:CDS:1;Parent=SPAC20G4.09.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPAC20G4.09
+I	Liftoff	CDS	4846856	4846862	.	+	1	ID=SPAC20G4.09.1:CDS:2;Parent=SPAC20G4.09.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPAC20G4.09

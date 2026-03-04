@@ -1,0 +1,31 @@
+II	Liftoff	gene	2176461	2177021	.	+	.	ID=SPBC18E5.08;characterisation_status=conserved unknown;uniprot=O94498;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC18E5.08_0
+II	Liftoff	mRNA	2176461	2177021	.	+	.	ID=SPBC18E5.08.1;Parent=SPBC18E5.08;product=N-acetyltransferase;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2176461	2177021	.	+	.	ID=SPBC18E5.08.1:exon:1;Parent=SPBC18E5.08.1;product=N-acetyltransferase;extra_copy_number=0
+II	Liftoff	CDS	2176461	2177021	.	+	0	ID=SPBC18E5.08.1:CDS:1;Parent=SPBC18E5.08.1;product=N-acetyltransferase;extra_copy_number=0
+II	Liftoff	gene	2177965	2178348	.	-	.	ID=SPBC18E5.14c;characterisation_status=Schizosaccharomyces specific protein, uncharacterized;uniprot=Q9C0X1;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC18E5.14c_0
+II	Liftoff	mRNA	2177965	2178348	.	-	.	ID=SPBC18E5.14c.1;Parent=SPBC18E5.14c;product=Schizosaccharomyces specific protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2177965	2178348	.	-	.	ID=SPBC18E5.14c.1:exon:1;Parent=SPBC18E5.14c.1;product=Schizosaccharomyces specific protein;extra_copy_number=0
+II	Liftoff	CDS	2177965	2178348	.	-	0	ID=SPBC18E5.14c.1:CDS:1;Parent=SPBC18E5.14c.1;product=Schizosaccharomyces specific protein;extra_copy_number=0
+II	Liftoff	gene	2178578	2178964	.	-	.	ID=SPBC18E5.09c;characterisation_status=Schizosaccharomyces specific protein, uncharacterized;uniprot=U3H040;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC18E5.09c_0
+II	Liftoff	mRNA	2178578	2178964	.	-	.	ID=SPBC18E5.09c.1;Parent=SPBC18E5.09c;product=Schizosaccharomyces specific protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2178578	2178964	.	-	.	ID=SPBC18E5.09c.1:exon:1;Parent=SPBC18E5.09c.1;product=Schizosaccharomyces specific protein;extra_copy_number=0
+II	Liftoff	CDS	2178578	2178964	.	-	0	ID=SPBC18E5.09c.1:CDS:1;Parent=SPBC18E5.09c.1;product=Schizosaccharomyces specific protein;extra_copy_number=0
+II	Liftoff	gene	2179910	2180255	.	+	.	ID=SPBC18E5.15;Name=tdk6;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPBC18E5.15_0
+II	Liftoff	exon	2179910	2180255	.	+	.	ID=SPBC18E5.15.1:exon:1;Parent=SPBC18E5.15.1;product=pseudogene, mug2/mug135/meu2 family;extra_copy_number=0
+II	Liftoff	CDS	2179910	2180255	.	+	0	ID=SPBC18E5.15.1:CDS:1;Parent=SPBC18E5.15.1;product=pseudogene, mug2/mug135/meu2 family;extra_copy_number=0
+II	Liftoff	gene	2180872	2182298	.	+	.	ID=SPBC18E5.10;characterisation_status=biological role inferred;uniprot=O94500;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC18E5.10_0
+II	Liftoff	mRNA	2180872	2182298	.	+	.	ID=SPBC18E5.10.1;Parent=SPBC18E5.10;product=mitochondrial iron-sulfur cluster protein, ortholog of human NDUFV1 Complex I FAD binding subunit, implicated in respiratory complex assembly;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2180872	2181078	.	+	.	ID=SPBC18E5.10.1:exon:1;Parent=SPBC18E5.10.1;product=mitochondrial iron-sulfur cluster protein, ortholog of human NDUFV1 Complex I FAD binding subunit, implicated in respiratory complex assembly;extra_copy_number=0
+II	Liftoff	exon	2181147	2182298	.	+	.	ID=SPBC18E5.10.1:exon:2;Parent=SPBC18E5.10.1;product=mitochondrial iron-sulfur cluster protein, ortholog of human NDUFV1 Complex I FAD binding subunit, implicated in respiratory complex assembly;extra_copy_number=0
+II	Liftoff	CDS	2180872	2181078	.	+	0	ID=SPBC18E5.10.1:CDS:1;Parent=SPBC18E5.10.1;product=mitochondrial iron-sulfur cluster protein, ortholog of human NDUFV1 Complex I FAD binding subunit, implicated in respiratory complex assembly;extra_copy_number=0
+II	Liftoff	CDS	2181147	2182298	.	+	0	ID=SPBC18E5.10.1:CDS:2;Parent=SPBC18E5.10.1;product=mitochondrial iron-sulfur cluster protein, ortholog of human NDUFV1 Complex I FAD binding subunit, implicated in respiratory complex assembly;extra_copy_number=0
+II	Liftoff	gene	2182414	2183869	.	-	.	ID=SPBC18E5.11c;Name=edc3;characterisation_status=biological role published;uniprot=O94752;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC18E5.11c_0
+II	Liftoff	mRNA	2182414	2183869	.	-	.	ID=SPBC18E5.11c.1;Parent=SPBC18E5.11c;product=enhancer of mRNA decapping Edc3;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2182414	2183424	.	-	.	ID=SPBC18E5.11c.1:exon:2;Parent=SPBC18E5.11c.1;product=enhancer of mRNA decapping Edc3;extra_copy_number=0
+II	Liftoff	exon	2183516	2183869	.	-	.	ID=SPBC18E5.11c.1:exon:1;Parent=SPBC18E5.11c.1;product=enhancer of mRNA decapping Edc3;extra_copy_number=0
+II	Liftoff	CDS	2182414	2183424	.	-	0	ID=SPBC18E5.11c.1:CDS:2;Parent=SPBC18E5.11c.1;product=enhancer of mRNA decapping Edc3;extra_copy_number=0
+II	Liftoff	CDS	2183516	2183869	.	-	0	ID=SPBC18E5.11c.1:CDS:1;Parent=SPBC18E5.11c.1;product=enhancer of mRNA decapping Edc3;extra_copy_number=0
+II	Liftoff	gene	2184549	2186033	.	-	.	ID=SPBC18E5.12c;Name=mas2;characterisation_status=biological role inferred;uniprot=A0AAN2L5G4;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC18E5.12c_0
+II	Liftoff	mRNA	2184549	2186033	.	-	.	ID=SPBC18E5.12c.1;Parent=SPBC18E5.12c;product=mitochondrial processing peptidase (MPP) complex alpha subunit Mas2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2184549	2186033	.	-	.	ID=SPBC18E5.12c.1:exon:1;Parent=SPBC18E5.12c.1;product=mitochondrial processing peptidase (MPP) complex alpha subunit Mas2;extra_copy_number=0
+II	Liftoff	CDS	2184549	2186033	.	-	0	ID=SPBC18E5.12c.1:CDS:1;Parent=SPBC18E5.12c.1;product=mitochondrial processing peptidase (MPP) complex alpha subunit Mas2;extra_copy_number=0

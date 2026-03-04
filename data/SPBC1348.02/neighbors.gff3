@@ -1,0 +1,28 @@
+II	Liftoff	gene	33600	34419	.	-	.	ID=SPB2025.20;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPB2025.20_0;Name=SPB2025.20
+II	Liftoff	pseudogenic_transcript	33600	34419	.	-	.	ID=SPB2025.20.1;Parent=SPB2025.20;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;matches_ref_protein=True;valid_ORF=False;missing_stop_codon=True;Name=SPB2025.20
+II	Liftoff	exon	33600	34419	.	-	.	ID=SPB2025.20.1:exon:1;Parent=SPB2025.20.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPB2025.20
+II	Liftoff	CDS	33600	34419	.	-	0	ID=SPB2025.20.1:CDS:1;Parent=SPB2025.20.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPB2025.20
+II	Liftoff	gene	35218	36085	.	+	.	ID=SPBC1348.01;Name=wdk6;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;uniprot=P0CS86;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1348.01_0
+II	Liftoff	mRNA	35218	36085	.	+	.	ID=SPBC1348.01.1;Parent=SPBC1348.01;product=S. pombe specific DUF999 family protein 5;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=wdk6
+II	Liftoff	exon	35218	35707	.	+	.	ID=SPBC1348.01.1:exon:1;Parent=SPBC1348.01.1;product=S. pombe specific DUF999 family protein 5;extra_copy_number=0;Name=wdk6
+II	Liftoff	exon	35766	36085	.	+	.	ID=SPBC1348.01.1:exon:2;Parent=SPBC1348.01.1;product=S. pombe specific DUF999 family protein 5;extra_copy_number=0;Name=wdk6
+II	Liftoff	CDS	35218	35707	.	+	0	ID=SPBC1348.01.1:CDS:1;Parent=SPBC1348.01.1;product=S. pombe specific DUF999 family protein 5;extra_copy_number=0;Name=wdk6
+II	Liftoff	CDS	35766	36085	.	+	2	ID=SPBC1348.01.1:CDS:2;Parent=SPBC1348.01.1;product=S. pombe specific DUF999 family protein 5;extra_copy_number=0;Name=wdk6
+II	Liftoff	gene	37429	38781	.	+	.	ID=SPBC1348.02;Name=ftm5;characterisation_status=conserved unknown;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1348.02_0
+II	Liftoff	pseudogenic_transcript	37429	38781	.	+	.	ID=SPBC1348.02.1;Parent=SPBC1348.02;product=sub-telomeric 5Tm protein family Ftm5;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=ftm5
+II	Liftoff	exon	37429	38781	.	+	.	ID=SPBC1348.02.1:exon:1;Parent=SPBC1348.02.1;product=sub-telomeric 5Tm protein family Ftm5;extra_copy_number=0;Name=ftm5
+II	Liftoff	CDS	37429	38781	.	+	0	ID=SPBC1348.02.1:CDS:1;Parent=SPBC1348.02.1;product=sub-telomeric 5Tm protein family Ftm5;extra_copy_number=0;Name=ftm5
+II	Liftoff	gene	39393	40342	.	-	.	ID=SPB2025.21;characterisation_status=conserved unknown;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPB2025.21_0;Name=SPB2025.21
+II	Liftoff	mRNA	39393	40342	.	-	.	ID=SPB2025.21.1;Parent=SPB2025.21;product=conserved fungal protein,UPF0768 family;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=SPB2025.21
+II	Liftoff	exon	39393	39623	.	-	.	ID=SPB2025.21.1:exon:4;Parent=SPB2025.21.1;product=conserved fungal protein,UPF0768 family;extra_copy_number=0;Name=SPB2025.21
+II	Liftoff	exon	39834	39904	.	-	.	ID=SPB2025.21.1:exon:3;Parent=SPB2025.21.1;product=conserved fungal protein,UPF0768 family;extra_copy_number=0;Name=SPB2025.21
+II	Liftoff	exon	40006	40019	.	-	.	ID=SPB2025.21.1:exon:2;Parent=SPB2025.21.1;product=conserved fungal protein,UPF0768 family;extra_copy_number=0;Name=SPB2025.21
+II	Liftoff	exon	40269	40342	.	-	.	ID=SPB2025.21.1:exon:1;Parent=SPB2025.21.1;product=conserved fungal protein,UPF0768 family;extra_copy_number=0;Name=SPB2025.21
+II	Liftoff	CDS	39393	39623	.	-	0	ID=SPB2025.21.1:CDS:4;Parent=SPB2025.21.1;product=conserved fungal protein,UPF0768 family;extra_copy_number=0;Name=SPB2025.21
+II	Liftoff	CDS	39834	39904	.	-	2	ID=SPB2025.21.1:CDS:3;Parent=SPB2025.21.1;product=conserved fungal protein,UPF0768 family;extra_copy_number=0;Name=SPB2025.21
+II	Liftoff	CDS	40006	40019	.	-	1	ID=SPB2025.21.1:CDS:2;Parent=SPB2025.21.1;product=conserved fungal protein,UPF0768 family;extra_copy_number=0;Name=SPB2025.21
+II	Liftoff	CDS	40269	40342	.	-	0	ID=SPB2025.21.1:CDS:1;Parent=SPB2025.21.1;extra_copy_number=0;product=conserved fungal protein,UPF0768 family;Name=SPB2025.21
+II	Liftoff	gene	40336	40776	.	+	.	ID=SPBC1348.03;Name=ftm6;characterisation_status=conserved unknown;uniprot=Q9P3V7;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1348.03_0
+II	Liftoff	mRNA	40336	40776	.	+	.	ID=SPBC1348.03.1;Parent=SPBC1348.03;product=sub-telomeric 5Tm protein family Ftm6;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=ftm6
+II	Liftoff	exon	40336	40776	.	+	.	ID=SPBC1348.03.1:exon:1;Parent=SPBC1348.03.1;product=sub-telomeric 5Tm protein family Ftm6;extra_copy_number=0;Name=ftm6
+II	Liftoff	CDS	40336	40776	.	+	0	ID=SPBC1348.03.1:CDS:1;Parent=SPBC1348.03.1;product=sub-telomeric 5Tm protein family Ftm6;extra_copy_number=0;Name=ftm6

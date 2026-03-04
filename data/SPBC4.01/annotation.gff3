@@ -1,0 +1,38 @@
+II	Liftoff	gene	1229996	1230574	.	+	.	ID=SPBC409.21;Name=sec66;characterisation_status=biological role inferred;uniprot=Q9UUA4;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC409.21_0
+II	Liftoff	mRNA	1229996	1230574	.	+	.	ID=SPBC409.21.1;Parent=SPBC409.21;product=ER protein translocation subcomplex subunit Sec66;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	1229996	1230574	.	+	.	ID=SPBC409.21.1:exon:1;Parent=SPBC409.21.1;product=ER protein translocation subcomplex subunit Sec66;extra_copy_number=0
+II	Liftoff	CDS	1229996	1230574	.	+	0	ID=SPBC409.21.1:CDS:1;Parent=SPBC409.21.1;product=ER protein translocation subcomplex subunit Sec66;extra_copy_number=0
+II	Liftoff	gene	1231215	1233527	.	-	.	ID=SPBC1306.01c;Name=gfm1;characterisation_status=biological role inferred;uniprot=Q9USZ1;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1306.01c_0
+II	Liftoff	mRNA	1231215	1233527	.	-	.	ID=SPBC1306.01c.1;Parent=SPBC1306.01c;product=mitochondrial elongation factor G, Gfm1/Mef1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	1231215	1233527	.	-	.	ID=SPBC1306.01c.1:exon:1;Parent=SPBC1306.01c.1;product=mitochondrial elongation factor G, Gfm1/Mef1;extra_copy_number=0
+II	Liftoff	CDS	1231215	1233527	.	-	0	ID=SPBC1306.01c.1:CDS:1;Parent=SPBC1306.01c.1;product=mitochondrial elongation factor G, Gfm1/Mef1;extra_copy_number=0
+II	Liftoff	gene	1234179	1237239	.	+	.	ID=SPBC1306.02;Name=trm734;characterisation_status=biological role published;uniprot=Q9USZ0;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1306.02_0
+II	Liftoff	mRNA	1234179	1237239	.	+	.	ID=SPBC1306.02.1;Parent=SPBC1306.02;product=tRNA (guanosine 34-2'-O)-methyltransferase regulator Trm734;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	1234179	1235224	.	+	.	ID=SPBC1306.02.1:exon:1;Parent=SPBC1306.02.1;product=tRNA (guanosine 34-2'-O)-methyltransferase regulator Trm734;extra_copy_number=0
+II	Liftoff	exon	1235278	1235926	.	+	.	ID=SPBC1306.02.1:exon:2;Parent=SPBC1306.02.1;product=tRNA (guanosine 34-2'-O)-methyltransferase regulator Trm734;extra_copy_number=0
+II	Liftoff	exon	1235980	1237239	.	+	.	ID=SPBC1306.02.1:exon:3;Parent=SPBC1306.02.1;product=tRNA (guanosine 34-2'-O)-methyltransferase regulator Trm734;extra_copy_number=0
+II	Liftoff	CDS	1234179	1235224	.	+	0	ID=SPBC1306.02.1:CDS:1;Parent=SPBC1306.02.1;product=tRNA (guanosine 34-2'-O)-methyltransferase regulator Trm734;extra_copy_number=0
+II	Liftoff	CDS	1235278	1235926	.	+	1	ID=SPBC1306.02.1:CDS:2;Parent=SPBC1306.02.1;product=tRNA (guanosine 34-2'-O)-methyltransferase regulator Trm734;extra_copy_number=0
+II	Liftoff	CDS	1235980	1237239	.	+	0	ID=SPBC1306.02.1:CDS:3;Parent=SPBC1306.02.1;product=tRNA (guanosine 34-2'-O)-methyltransferase regulator Trm734;extra_copy_number=0
+II	TBtools	gene	1237562	1238254	.	+	.	ID=SPBC4.01;Name=dni2;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC4.01_0
+II	GSAman	mRNA	1237562	1238254	.	+	.	ID=SPBC4.01.1;Parent=SPBC4.01;product=meiotic tetraspan protein, claudin Dni2;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+II	GSAman	exon	1237562	1238254	.	+	.	ID=SPBC4.01.1:exon:1;Parent=SPBC4.01.1;product=meiotic tetraspan protein, claudin Dni2;extra_copy_number=0
+II	GSAman	CDS	1237562	1238254	.	+	0	ID=SPBC4.01.1:CDS:1;Parent=SPBC4.01.1;product=meiotic tetraspan protein, claudin Dni2;extra_copy_number=0
+II	Liftoff	gene	1238752	1240459	.	-	.	ID=SPBC4.02c;characterisation_status=biological role inferred;uniprot=Q9USS8;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC4.02c_0
+II	Liftoff	mRNA	1238752	1240459	.	-	.	ID=SPBC4.02c.1;Parent=SPBC4.02c;product=rRNA 2'-O-methyltransferase fibrillarin-like;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	1238752	1239775	.	-	.	ID=SPBC4.02c.1:exon:4;Parent=SPBC4.02c.1;product=rRNA 2'-O-methyltransferase fibrillarin-like;extra_copy_number=0
+II	Liftoff	exon	1239873	1239981	.	-	.	ID=SPBC4.02c.1:exon:3;Parent=SPBC4.02c.1;product=rRNA 2'-O-methyltransferase fibrillarin-like;extra_copy_number=0
+II	Liftoff	exon	1240222	1240297	.	-	.	ID=SPBC4.02c.1:exon:2;Parent=SPBC4.02c.1;product=rRNA 2'-O-methyltransferase fibrillarin-like;extra_copy_number=0
+II	Liftoff	exon	1240355	1240459	.	-	.	ID=SPBC4.02c.1:exon:1;Parent=SPBC4.02c.1;product=rRNA 2'-O-methyltransferase fibrillarin-like;extra_copy_number=0
+II	Liftoff	CDS	1238752	1239775	.	-	1	ID=SPBC4.02c.1:CDS:4;Parent=SPBC4.02c.1;product=rRNA 2'-O-methyltransferase fibrillarin-like;extra_copy_number=0
+II	Liftoff	CDS	1239873	1239981	.	-	2	ID=SPBC4.02c.1:CDS:3;Parent=SPBC4.02c.1;product=rRNA 2'-O-methyltransferase fibrillarin-like;extra_copy_number=0
+II	Liftoff	CDS	1240222	1240297	.	-	0	ID=SPBC4.02c.1:CDS:2;Parent=SPBC4.02c.1;product=rRNA 2'-O-methyltransferase fibrillarin-like;extra_copy_number=0
+II	Liftoff	CDS	1240355	1240459	.	-	0	ID=SPBC4.02c.1:CDS:1;Parent=SPBC4.02c.1;product=rRNA 2'-O-methyltransferase fibrillarin-like;extra_copy_number=0
+II	Liftoff	gene	1241272	1243947	.	-	.	ID=SPBC4.03c;Name=sfb3;characterisation_status=biological role inferred;uniprot=Q9USS7;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC4.03c_0
+II	Liftoff	mRNA	1241272	1243947	.	-	.	ID=SPBC4.03c.1;Parent=SPBC4.03c;product=COPII-coated vesicle component Sfb3;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	1241272	1243947	.	-	.	ID=SPBC4.03c.1:exon:1;Parent=SPBC4.03c.1;product=COPII-coated vesicle component Sfb3;extra_copy_number=0
+II	Liftoff	CDS	1241272	1243947	.	-	0	ID=SPBC4.03c.1:CDS:1;Parent=SPBC4.03c.1;product=COPII-coated vesicle component Sfb3;extra_copy_number=0
+II	Liftoff	gene	1244532	1247243	.	-	.	ID=SPBC4.04c;Name=mcm2;characterisation_status=biological role published;uniprot=P40377;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC4.04c_0
+II	Liftoff	mRNA	1244532	1247243	.	-	.	ID=SPBC4.04c.1;Parent=SPBC4.04c;product=MCM complex subunit Mcm2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	1244532	1246791	.	-	.	ID=SPBC4.04c.1:exon:2;Parent=SPBC4.04c.1;product=MCM complex subunit Mcm2;extra_copy_number=0
+II	Liftoff	CDS	1244532	1246791	.	-	1	ID=SPBC4.04c.1:CDS:2;Parent=SPBC4.04c.1;product=MCM complex subunit Mcm2;extra_copy_number=0

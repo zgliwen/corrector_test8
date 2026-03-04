@@ -1,0 +1,30 @@
+I	Liftoff	gene	2677053	2677508	.	-	.	ID=SPAC4F8.08;Name=mug114;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;uniprot=O14183;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC4F8.08_0
+I	Liftoff	mRNA	2677053	2677508	.	-	.	ID=SPAC4F8.08.1;Parent=SPAC4F8.08;product=Schizosaccharomyces pombe specific protein Mug114;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2677053	2677508	.	-	.	ID=SPAC4F8.08.1:exon:1;Parent=SPAC4F8.08.1;product=Schizosaccharomyces pombe specific protein Mug114;extra_copy_number=0
+I	Liftoff	CDS	2677053	2677508	.	-	0	ID=SPAC4F8.08.1:CDS:1;Parent=SPAC4F8.08.1;product=Schizosaccharomyces pombe specific protein Mug114;extra_copy_number=0
+I	Liftoff	gene	2678345	2679712	.	+	.	ID=SPAC4F8.07c;Name=hxk2;characterisation_status=biological role published;uniprot=P50521;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC4F8.07c_0
+I	Liftoff	mRNA	2678345	2679712	.	+	.	ID=SPAC4F8.07c.1;Parent=SPAC4F8.07c;product=hexokinase 2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2678345	2679712	.	+	.	ID=SPAC4F8.07c.1:exon:1;Parent=SPAC4F8.07c.1;product=hexokinase 2;extra_copy_number=0
+I	Liftoff	CDS	2678345	2679712	.	+	0	ID=SPAC4F8.07c.1:CDS:1;Parent=SPAC4F8.07c.1;product=hexokinase 2;extra_copy_number=0
+I	Liftoff	gene	2680863	2681351	.	-	.	ID=SPAC4F8.06;Name=mrps12;characterisation_status=biological role inferred;uniprot=O14182;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC4F8.06_0
+I	Liftoff	mRNA	2680863	2681351	.	-	.	ID=SPAC4F8.06.1;Parent=SPAC4F8.06;product=mitochondrial ribosomal protein subunit S12;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2680863	2681351	.	-	.	ID=SPAC4F8.06.1:exon:1;Parent=SPAC4F8.06.1;product=mitochondrial ribosomal protein subunit S12;extra_copy_number=0
+I	Liftoff	CDS	2680863	2681351	.	-	0	ID=SPAC4F8.06.1:CDS:1;Parent=SPAC4F8.06.1;product=mitochondrial ribosomal protein subunit S12;extra_copy_number=0
+I	TBtools	gene	2682321	2682698	.	+	.	ID=SPAC4F8.05c;Name=mrpl28;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC4F8.05c_0
+I	GSAman	mRNA	2682321	2682698	.	+	.	ID=SPAC4F8.05c.1;Parent=SPAC4F8.05c;product=mitochondrial ribosomal protein subunit L40;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+I	GSAman	exon	2682321	2682698	.	+	.	ID=SPAC4F8.05c.1:exon:1;Parent=SPAC4F8.05c.1;product=mitochondrial ribosomal protein subunit L40;extra_copy_number=0
+I	GSAman	CDS	2682321	2682698	.	+	0	ID=SPAC4F8.05c.1:CDS:1;Parent=SPAC4F8.05c.1;product=mitochondrial ribosomal protein subunit L40;extra_copy_number=0
+I	Liftoff	gene	2683058	2683978	.	-	.	ID=SPAC4F8.04;Name=rpf1;characterisation_status=biological role published;uniprot=O14180;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC4F8.04_0
+I	Liftoff	mRNA	2683058	2683978	.	-	.	ID=SPAC4F8.04.1;Parent=SPAC4F8.04;product=Brix domain protein Rpf1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2683058	2683978	.	-	.	ID=SPAC4F8.04.1:exon:1;Parent=SPAC4F8.04.1;product=Brix domain protein Rpf1;extra_copy_number=0
+I	Liftoff	CDS	2683058	2683978	.	-	0	ID=SPAC4F8.04.1:CDS:1;Parent=SPAC4F8.04.1;product=Brix domain protein Rpf1;extra_copy_number=0
+I	Liftoff	gene	2684700	2685634	.	-	.	ID=SPAC4F8.03;Name=sdo1;characterisation_status=biological role inferred;uniprot=O14179;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC4F8.03_0
+I	Liftoff	mRNA	2684700	2685634	.	-	.	ID=SPAC4F8.03.1;Parent=SPAC4F8.03;product=SBDS family ribosome assembly protein Sdo1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2684700	2685312	.	-	.	ID=SPAC4F8.03.1:exon:2;Parent=SPAC4F8.03.1;product=SBDS family ribosome assembly protein Sdo1;extra_copy_number=0
+I	Liftoff	exon	2685507	2685634	.	-	.	ID=SPAC4F8.03.1:exon:1;Parent=SPAC4F8.03.1;product=SBDS family ribosome assembly protein Sdo1;extra_copy_number=0
+I	Liftoff	CDS	2684700	2685312	.	-	1	ID=SPAC4F8.03.1:CDS:2;Parent=SPAC4F8.03.1;product=SBDS family ribosome assembly protein Sdo1;extra_copy_number=0
+I	Liftoff	CDS	2685507	2685634	.	-	0	ID=SPAC4F8.03.1:CDS:1;Parent=SPAC4F8.03.1;product=SBDS family ribosome assembly protein Sdo1;extra_copy_number=0
+I	Liftoff	gene	2686509	2687348	.	+	.	ID=SPAC4F8.02c;Name=mrpl40;characterisation_status=biological role inferred;uniprot=O14178;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC4F8.02c_0
+I	Liftoff	mRNA	2686509	2687348	.	+	.	ID=SPAC4F8.02c.1;Parent=SPAC4F8.02c;product=mitochondrial ribosomal protein subunit L24;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2686509	2687348	.	+	.	ID=SPAC4F8.02c.1:exon:1;Parent=SPAC4F8.02c.1;product=mitochondrial ribosomal protein subunit L24;extra_copy_number=0
+I	Liftoff	CDS	2686509	2687348	.	+	0	ID=SPAC4F8.02c.1:CDS:1;Parent=SPAC4F8.02c.1;product=mitochondrial ribosomal protein subunit L24;extra_copy_number=0

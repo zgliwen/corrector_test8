@@ -1,0 +1,30 @@
+I	Liftoff	gene	2350696	2351538	.	+	.	ID=SPAC6C3.08;Name=nas6;characterisation_status=biological role published;uniprot=Q10311;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC6C3.08_0
+I	Liftoff	mRNA	2350696	2351538	.	+	.	ID=SPAC6C3.08.1;Parent=SPAC6C3.08;product=proteasome assembly chaperone, gankyrin;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=nas6
+I	Liftoff	exon	2350696	2350800	.	+	.	ID=SPAC6C3.08.1:exon:1;Parent=SPAC6C3.08.1;product=proteasome assembly chaperone, gankyrin;extra_copy_number=0;Name=nas6
+I	Liftoff	exon	2350939	2351538	.	+	.	ID=SPAC6C3.08.1:exon:2;Parent=SPAC6C3.08.1;product=proteasome assembly chaperone, gankyrin;extra_copy_number=0;Name=nas6
+I	Liftoff	CDS	2350696	2350800	.	+	0	ID=SPAC6C3.08.1:CDS:1;Parent=SPAC6C3.08.1;product=proteasome assembly chaperone, gankyrin;extra_copy_number=0;Name=nas6
+I	Liftoff	CDS	2350939	2351538	.	+	0	ID=SPAC6C3.08.1:CDS:2;Parent=SPAC6C3.08.1;product=proteasome assembly chaperone, gankyrin;extra_copy_number=0;Name=nas6
+I	Liftoff	gene	2352405	2353662	.	+	.	ID=SPAC6C3.09;Name=rpp40;characterisation_status=biological role published;uniprot=Q10312;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC6C3.09_0
+I	Liftoff	mRNA	2352405	2353662	.	+	.	ID=SPAC6C3.09.1;Parent=SPAC6C3.09;product=RNase P and RNase MRP subunit Rpp40;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=rpp40
+I	Liftoff	exon	2352405	2352497	.	+	.	ID=SPAC6C3.09.1:exon:1;Parent=SPAC6C3.09.1;product=RNase P and RNase MRP subunit Rpp40;extra_copy_number=0;Name=rpp40
+I	Liftoff	exon	2352542	2352689	.	+	.	ID=SPAC6C3.09.1:exon:2;Parent=SPAC6C3.09.1;product=RNase P and RNase MRP subunit Rpp40;extra_copy_number=0;Name=rpp40
+I	Liftoff	exon	2352740	2352796	.	+	.	ID=SPAC6C3.09.1:exon:3;Parent=SPAC6C3.09.1;product=RNase P and RNase MRP subunit Rpp40;extra_copy_number=0;Name=rpp40
+I	Liftoff	exon	2352913	2353471	.	+	.	ID=SPAC6C3.09.1:exon:4;Parent=SPAC6C3.09.1;product=RNase P and RNase MRP subunit Rpp40;extra_copy_number=0;Name=rpp40
+I	Liftoff	exon	2353512	2353662	.	+	.	ID=SPAC6C3.09.1:exon:5;Parent=SPAC6C3.09.1;product=RNase P and RNase MRP subunit Rpp40;extra_copy_number=0;Name=rpp40
+I	Liftoff	CDS	2352405	2352497	.	+	0	ID=SPAC6C3.09.1:CDS:1;Parent=SPAC6C3.09.1;product=RNase P and RNase MRP subunit Rpp40;extra_copy_number=0;Name=rpp40
+I	Liftoff	CDS	2352542	2352689	.	+	0	ID=SPAC6C3.09.1:CDS:2;Parent=SPAC6C3.09.1;product=RNase P and RNase MRP subunit Rpp40;extra_copy_number=0;Name=rpp40
+I	Liftoff	CDS	2352740	2352796	.	+	2	ID=SPAC6C3.09.1:CDS:3;Parent=SPAC6C3.09.1;product=RNase P and RNase MRP subunit Rpp40;extra_copy_number=0;Name=rpp40
+I	Liftoff	CDS	2352913	2353471	.	+	2	ID=SPAC6C3.09.1:CDS:4;Parent=SPAC6C3.09.1;product=RNase P and RNase MRP subunit Rpp40;extra_copy_number=0;Name=rpp40
+I	Liftoff	CDS	2353512	2353662	.	+	1	ID=SPAC6C3.09.1:CDS:5;Parent=SPAC6C3.09.1;product=RNase P and RNase MRP subunit Rpp40;extra_copy_number=0;Name=rpp40
+I	Liftoff	gene	2353867	2356278	.	-	.	ID=SPAC17G8.01c;Name=trl1;characterisation_status=biological role inferred;uniprot=A0AAN2H642;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=0.999;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC17G8.01c_0
+I	Liftoff	mRNA	2353867	2356278	.	-	.	ID=SPAC17G8.01c.1;Parent=SPAC17G8.01c;product=tRNA ligase Trl1;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0;Name=trl1
+I	Liftoff	exon	2353867	2356278	.	-	.	ID=SPAC17G8.01c.1:exon:1;Parent=SPAC17G8.01c.1;product=tRNA ligase Trl1;extra_copy_number=0;Name=trl1
+I	Liftoff	CDS	2353867	2356278	.	-	0	ID=SPAC17G8.01c.1:CDS:1;Parent=SPAC17G8.01c.1;product=tRNA ligase Trl1;extra_copy_number=0;Name=trl1
+I	Liftoff	gene	2357337	2358329	.	+	.	ID=SPAC17G8.02;Name=urh2;characterisation_status=biological role inferred;uniprot=Q10314;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC17G8.02_0
+I	Liftoff	mRNA	2357337	2358329	.	+	.	ID=SPAC17G8.02.1;Parent=SPAC17G8.02;product=uridine ribohydrolase Urh2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=urh2
+I	Liftoff	exon	2357337	2358329	.	+	.	ID=SPAC17G8.02.1:exon:1;Parent=SPAC17G8.02.1;product=uridine ribohydrolase Urh2;extra_copy_number=0;Name=urh2
+I	Liftoff	CDS	2357337	2358329	.	+	0	ID=SPAC17G8.02.1:CDS:1;Parent=SPAC17G8.02.1;product=uridine ribohydrolase Urh2;extra_copy_number=0;Name=urh2
+I	Liftoff	gene	2358954	2359553	.	-	.	ID=SPAC17G8.03c;Name=bur6;characterisation_status=biological role published;uniprot=Q10315;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC17G8.03c_0
+I	Liftoff	mRNA	2358954	2359553	.	-	.	ID=SPAC17G8.03c.1;Parent=SPAC17G8.03c;product=negative cofactor 2 complex subunit Bur6;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=bur6
+I	Liftoff	exon	2358954	2359553	.	-	.	ID=SPAC17G8.03c.1:exon:1;Parent=SPAC17G8.03c.1;product=negative cofactor 2 complex subunit Bur6;extra_copy_number=0;Name=bur6
+I	Liftoff	CDS	2358954	2359553	.	-	0	ID=SPAC17G8.03c.1:CDS:1;Parent=SPAC17G8.03c.1;product=negative cofactor 2 complex subunit Bur6;extra_copy_number=0;Name=bur6

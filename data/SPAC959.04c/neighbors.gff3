@@ -1,0 +1,30 @@
+I	Liftoff	gene	3414875	3415240	.	-	.	ID=SPAC959.11;characterisation_status=Schizosaccharomyces specific protein, uncharacterized;uniprot=G2TRM5;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC959.11_0;Name=SPAC959.11
+I	Liftoff	mRNA	3414875	3415240	.	-	.	ID=SPAC959.11.1;Parent=SPAC959.11;product=Schizosaccharomyces specific protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPAC959.11
+I	Liftoff	exon	3414875	3415240	.	-	.	ID=SPAC959.11.1:exon:1;Parent=SPAC959.11.1;product=Schizosaccharomyces specific protein;extra_copy_number=0;Name=SPAC959.11
+I	Liftoff	CDS	3414875	3415240	.	-	0	ID=SPAC959.11.1:CDS:1;Parent=SPAC959.11.1;product=Schizosaccharomyces specific protein;extra_copy_number=0;Name=SPAC959.11
+I	Liftoff	gene	3415225	3415656	.	+	.	ID=SPAC959.10;Name=sen15;characterisation_status=biological role inferred;uniprot=Q7LKV3;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC959.10_0
+I	Liftoff	mRNA	3415225	3415656	.	+	.	ID=SPAC959.10.1;Parent=SPAC959.10;product=tRNA-splicing endonuclease subunit Sen15;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=sen15
+I	Liftoff	exon	3415225	3415656	.	+	.	ID=SPAC959.10.1:exon:1;Parent=SPAC959.10.1;product=tRNA-splicing endonuclease subunit Sen15;extra_copy_number=0;Name=sen15
+I	Liftoff	CDS	3415225	3415656	.	+	0	ID=SPAC959.10.1:CDS:1;Parent=SPAC959.10.1;product=tRNA-splicing endonuclease subunit Sen15;extra_copy_number=0;Name=sen15
+I	TBtools	gene	3415852	3417078	.	-	.	ID=SPAC959.04c;Name=omh6;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC959.04c_0
+I	GSAman	mRNA	3415852	3417078	.	-	.	ID=SPAC959.04c.1;Parent=SPAC959.04c;product=alpha-1,2-mannosyltransferase Omh6;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=omh6
+I	GSAman	exon	3415852	3415994	.	-	.	ID=SPAC959.04c.1:exon:5;Parent=SPAC959.04c.1;product=alpha-1,2-mannosyltransferase Omh6;extra_copy_number=0;Name=omh6
+I	GSAman	exon	3416091	3416377	.	-	.	ID=SPAC959.04c.1:exon:4;Parent=SPAC959.04c.1;product=alpha-1,2-mannosyltransferase Omh6;extra_copy_number=0;Name=omh6
+I	GSAman	exon	3416449	3416671	.	-	.	ID=SPAC959.04c.1:exon:3;Parent=SPAC959.04c.1;product=alpha-1,2-mannosyltransferase Omh6;extra_copy_number=0;Name=omh6
+I	GSAman	exon	3416732	3416889	.	-	.	ID=SPAC959.04c.1:exon:2;Parent=SPAC959.04c.1;product=alpha-1,2-mannosyltransferase Omh6;extra_copy_number=0;Name=omh6
+I	GSAman	exon	3416933	3417078	.	-	.	ID=SPAC959.04c.1:exon:1;Parent=SPAC959.04c.1;product=alpha-1,2-mannosyltransferase Omh6;extra_copy_number=0;Name=omh6
+I	GSAman	CDS	3415852	3415994	.	-	2	ID=SPAC959.04c.1:CDS:5;Parent=SPAC959.04c.1;product=alpha-1,2-mannosyltransferase Omh6;extra_copy_number=0;Name=omh6
+I	GSAman	CDS	3416091	3416377	.	-	1	ID=SPAC959.04c.1:CDS:4;Parent=SPAC959.04c.1;product=alpha-1,2-mannosyltransferase Omh6;extra_copy_number=0;Name=omh6
+I	GSAman	CDS	3416449	3416671	.	-	2	ID=SPAC959.04c.1:CDS:3;Parent=SPAC959.04c.1;product=alpha-1,2-mannosyltransferase Omh6;extra_copy_number=0;Name=omh6
+I	GSAman	CDS	3416732	3416889	.	-	1	ID=SPAC959.04c.1:CDS:2;Parent=SPAC959.04c.1;product=alpha-1,2-mannosyltransferase Omh6;extra_copy_number=0;Name=omh6
+I	GSAman	CDS	3416933	3417078	.	-	0	ID=SPAC959.04c.1:CDS:1;Parent=SPAC959.04c.1;product=alpha-1,2-mannosyltransferase Omh6;extra_copy_number=0;Name=omh6
+I	Liftoff	gene	3418651	3420640	.	-	.	ID=SPAC959.05c;Name=pdi4;characterisation_status=biological role inferred;uniprot=Q9P4X1;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=0.981;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC959.05c_0
+I	Liftoff	mRNA	3418651	3420640	.	-	.	ID=SPAC959.05c.1;Parent=SPAC959.05c;product=ER membrane protein disulfide isomerase Pdi4;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0;Name=pdi4
+I	Liftoff	exon	3418651	3420329	.	-	.	ID=SPAC959.05c.1:exon:2;Parent=SPAC959.05c.1;product=ER membrane protein disulfide isomerase Pdi4;extra_copy_number=0;Name=pdi4
+I	Liftoff	exon	3420385	3420640	.	-	.	ID=SPAC959.05c.1:exon:1;Parent=SPAC959.05c.1;product=ER membrane protein disulfide isomerase Pdi4;extra_copy_number=0;Name=pdi4
+I	Liftoff	CDS	3418651	3420329	.	-	2	ID=SPAC959.05c.1:CDS:2;Parent=SPAC959.05c.1;product=ER membrane protein disulfide isomerase Pdi4;extra_copy_number=0;Name=pdi4
+I	Liftoff	CDS	3420385	3420640	.	-	0	ID=SPAC959.05c.1:CDS:1;Parent=SPAC959.05c.1;product=ER membrane protein disulfide isomerase Pdi4;extra_copy_number=0;Name=pdi4
+I	Liftoff	gene	3421026	3421703	.	-	.	ID=SPAC959.06c;characterisation_status=conserved unknown;uniprot=P0CS92;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC959.06c_0;Name=SPAC959.06c
+I	Liftoff	mRNA	3421026	3421703	.	-	.	ID=SPAC959.06c.1;Parent=SPAC959.06c;product=alpha/beta hydrolase fold;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPAC959.06c
+I	Liftoff	exon	3421026	3421703	.	-	.	ID=SPAC959.06c.1:exon:1;Parent=SPAC959.06c.1;product=alpha/beta hydrolase fold;extra_copy_number=0;Name=SPAC959.06c
+I	Liftoff	CDS	3421026	3421703	.	-	0	ID=SPAC959.06c.1:CDS:1;Parent=SPAC959.06c.1;product=alpha/beta hydrolase fold;extra_copy_number=0;Name=SPAC959.06c

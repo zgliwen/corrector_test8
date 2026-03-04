@@ -1,0 +1,40 @@
+I	Liftoff	gene	3966220	3969069	.	+	.	ID=SPAC2F3.10;Name=vps54;characterisation_status=biological role inferred;uniprot=O14093;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC2F3.10_0
+I	Liftoff	mRNA	3966220	3969069	.	+	.	ID=SPAC2F3.10.1;Parent=SPAC2F3.10;product=GARP complex subunit Vps54;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=vps54
+I	Liftoff	exon	3966220	3969069	.	+	.	ID=SPAC2F3.10.1:exon:1;Parent=SPAC2F3.10.1;product=GARP complex subunit Vps54;extra_copy_number=0;Name=vps54
+I	Liftoff	CDS	3966220	3969069	.	+	0	ID=SPAC2F3.10.1:CDS:1;Parent=SPAC2F3.10.1;product=GARP complex subunit Vps54;extra_copy_number=0;Name=vps54
+I	Liftoff	gene	3969604	3970800	.	+	.	ID=SPAC2F3.11;Name=ppx1;characterisation_status=biological role inferred;uniprot=O14094;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC2F3.11_0
+I	Liftoff	mRNA	3969604	3970800	.	+	.	ID=SPAC2F3.11.1;Parent=SPAC2F3.11;product=exopolyphosphatase, prune Ppx1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=ppx1
+I	Liftoff	exon	3969604	3969721	.	+	.	ID=SPAC2F3.11.1:exon:1;Parent=SPAC2F3.11.1;product=exopolyphosphatase, prune Ppx1;extra_copy_number=0;Name=ppx1
+I	Liftoff	exon	3969764	3970800	.	+	.	ID=SPAC2F3.11.1:exon:2;Parent=SPAC2F3.11.1;product=exopolyphosphatase, prune Ppx1;extra_copy_number=0;Name=ppx1
+I	Liftoff	CDS	3969604	3969721	.	+	0	ID=SPAC2F3.11.1:CDS:1;Parent=SPAC2F3.11.1;product=exopolyphosphatase, prune Ppx1;extra_copy_number=0;Name=ppx1
+I	Liftoff	CDS	3969764	3970800	.	+	2	ID=SPAC2F3.11.1:CDS:2;Parent=SPAC2F3.11.1;product=exopolyphosphatase, prune Ppx1;extra_copy_number=0;Name=ppx1
+I	TBtools	gene	3970956	3973204	.	-	.	ID=SPAC2F3.13c;Name=qtr2;characterisation_status=biological role published;uniprot=O14096;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC2F3.13c_0
+I	GSAman	mRNA	3970956	3973204	.	-	.	ID=SPAC2F3.13c.1;Parent=SPAC2F3.13c;product=queuine tRNA-ribosyltransferase accessory subunit Qtrtd1/Qtr2;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=qtr2
+I	GSAman	exon	3970956	3971267	.	-	.	ID=SPAC2F3.13c.1:exon:7;Parent=SPAC2F3.13c.1;product=queuine tRNA-ribosyltransferase accessory subunit Qtrtd1/Qtr2;extra_copy_number=0;Name=qtr2
+I	GSAman	exon	3971309	3971384	.	-	.	ID=SPAC2F3.13c.1:exon:6;Parent=SPAC2F3.13c.1;product=queuine tRNA-ribosyltransferase accessory subunit Qtrtd1/Qtr2;extra_copy_number=0;Name=qtr2
+I	GSAman	exon	3971433	3971519	.	-	.	ID=SPAC2F3.13c.1:exon:5;Parent=SPAC2F3.13c.1;product=queuine tRNA-ribosyltransferase accessory subunit Qtrtd1/Qtr2;extra_copy_number=0;Name=qtr2
+I	GSAman	exon	3971564	3971716	.	-	.	ID=SPAC2F3.13c.1:exon:4;Parent=SPAC2F3.13c.1;product=queuine tRNA-ribosyltransferase accessory subunit Qtrtd1/Qtr2;extra_copy_number=0;Name=qtr2
+I	GSAman	exon	3971761	3972072	.	-	.	ID=SPAC2F3.13c.1:exon:3;Parent=SPAC2F3.13c.1;product=queuine tRNA-ribosyltransferase accessory subunit Qtrtd1/Qtr2;extra_copy_number=0;Name=qtr2
+I	GSAman	exon	3972120	3972947	.	-	.	ID=SPAC2F3.13c.1:exon:2;Parent=SPAC2F3.13c.1;product=queuine tRNA-ribosyltransferase accessory subunit Qtrtd1/Qtr2;extra_copy_number=0;Name=qtr2
+I	Liftoff	exon	3973023	3973204	.	-	.	ID=SPAC2F3.13c.1:exon:1;Parent=SPAC2F3.13c.1;product=queuine tRNA-ribosyltransferase accessory subunit Qtrtd1/Qtr2;extra_copy_number=0;Name=qtr2
+I	TBtools	CDS	3970956	3971267	.	-	0	ID=SPAC2F3.13c.1:CDS:7;Parent=SPAC2F3.13c.1;product=queuine tRNA-ribosyltransferase accessory subunit Qtrtd1/Qtr2;extra_copy_number=0;Name=qtr2
+I	TBtools	CDS	3971309	3971384	.	-	1	ID=SPAC2F3.13c.1:CDS:6;Parent=SPAC2F3.13c.1;product=queuine tRNA-ribosyltransferase accessory subunit Qtrtd1/Qtr2;extra_copy_number=0;Name=qtr2
+I	TBtools	CDS	3971433	3971519	.	-	1	ID=SPAC2F3.13c.1:CDS:5;Parent=SPAC2F3.13c.1;product=queuine tRNA-ribosyltransferase accessory subunit Qtrtd1/Qtr2;extra_copy_number=0;Name=qtr2
+I	TBtools	CDS	3971564	3971716	.	-	1	ID=SPAC2F3.13c.1:CDS:4;Parent=SPAC2F3.13c.1;product=queuine tRNA-ribosyltransferase accessory subunit Qtrtd1/Qtr2;extra_copy_number=0;Name=qtr2
+I	TBtools	CDS	3971761	3972072	.	-	1	ID=SPAC2F3.13c.1:CDS:3;Parent=SPAC2F3.13c.1;product=queuine tRNA-ribosyltransferase accessory subunit Qtrtd1/Qtr2;extra_copy_number=0;Name=qtr2
+I	GSAman	CDS	3972120	3972947	.	-	1	ID=SPAC2F3.13c.1:CDS:2;Parent=SPAC2F3.13c.1;product=queuine tRNA-ribosyltransferase accessory subunit Qtrtd1/Qtr2;extra_copy_number=0;Name=qtr2
+I	Liftoff	CDS	3973023	3973204	.	-	0	ID=SPAC2F3.13c.1:CDS:1;Parent=SPAC2F3.13c.1;product=queuine tRNA-ribosyltransferase accessory subunit Qtrtd1/Qtr2;extra_copy_number=0;Name=qtr2
+I	Liftoff	gene	3973546	3974541	.	-	.	ID=SPAC2F3.14c;Name=saf2;characterisation_status=biological role published;uniprot=O14097;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC2F3.14c_0
+I	Liftoff	mRNA	3973546	3974541	.	-	.	ID=SPAC2F3.14c.1;Parent=SPAC2F3.14c;product=splicing associated factor Saf2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=saf2
+I	Liftoff	exon	3973546	3974541	.	-	.	ID=SPAC2F3.14c.1:exon:1;Parent=SPAC2F3.14c.1;product=splicing associated factor Saf2;extra_copy_number=0;Name=saf2
+I	Liftoff	CDS	3973546	3974541	.	-	0	ID=SPAC2F3.14c.1:CDS:1;Parent=SPAC2F3.14c.1;product=splicing associated factor Saf2;extra_copy_number=0;Name=saf2
+I	Liftoff	gene	3977497	3979441	.	+	.	ID=SPAC2F3.15;Name=lsk1;characterisation_status=biological role published;uniprot=O14098;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC2F3.15_0
+I	Liftoff	mRNA	3977497	3979441	.	+	.	ID=SPAC2F3.15.1;Parent=SPAC2F3.15;product=Lsk1 complex cyclin-dependent protein kinase Lsk1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=lsk1
+I	Liftoff	exon	3977497	3978444	.	+	.	ID=SPAC2F3.15.1:exon:1;Parent=SPAC2F3.15.1;product=Lsk1 complex cyclin-dependent protein kinase Lsk1;extra_copy_number=0;Name=lsk1
+I	Liftoff	exon	3978491	3978581	.	+	.	ID=SPAC2F3.15.1:exon:2;Parent=SPAC2F3.15.1;product=Lsk1 complex cyclin-dependent protein kinase Lsk1;extra_copy_number=0;Name=lsk1
+I	Liftoff	exon	3978648	3979326	.	+	.	ID=SPAC2F3.15.1:exon:3;Parent=SPAC2F3.15.1;product=Lsk1 complex cyclin-dependent protein kinase Lsk1;extra_copy_number=0;Name=lsk1
+I	Liftoff	exon	3979378	3979441	.	+	.	ID=SPAC2F3.15.1:exon:4;Parent=SPAC2F3.15.1;product=Lsk1 complex cyclin-dependent protein kinase Lsk1;extra_copy_number=0;Name=lsk1
+I	Liftoff	CDS	3977497	3978444	.	+	0	ID=SPAC2F3.15.1:CDS:1;Parent=SPAC2F3.15.1;product=Lsk1 complex cyclin-dependent protein kinase Lsk1;extra_copy_number=0;Name=lsk1
+I	Liftoff	CDS	3978491	3978581	.	+	0	ID=SPAC2F3.15.1:CDS:2;Parent=SPAC2F3.15.1;product=Lsk1 complex cyclin-dependent protein kinase Lsk1;extra_copy_number=0;Name=lsk1
+I	Liftoff	CDS	3978648	3979326	.	+	2	ID=SPAC2F3.15.1:CDS:3;Parent=SPAC2F3.15.1;product=Lsk1 complex cyclin-dependent protein kinase Lsk1;extra_copy_number=0;Name=lsk1
+I	Liftoff	CDS	3979378	3979441	.	+	1	ID=SPAC2F3.15.1:CDS:4;Parent=SPAC2F3.15.1;product=Lsk1 complex cyclin-dependent protein kinase Lsk1;extra_copy_number=0;Name=lsk1

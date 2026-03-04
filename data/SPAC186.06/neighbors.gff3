@@ -1,0 +1,22 @@
+I	Liftoff	gene	5563665	5564192	.	-	.	ID=SPAC186.04c;characterisation_status=biological role inferred;uniprot=G2TRL1;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC186.04c_0;Name=SPAC186.04c
+I	Liftoff	pseudogenic_transcript	5563665	5564192	.	-	.	ID=SPAC186.04c.1;Parent=SPAC186.04c;product=N-terminal of transmembrane channel, truncated;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPAC186.04c
+I	Liftoff	exon	5563665	5564192	.	-	.	ID=SPAC186.04c.1:exon:1;Parent=SPAC186.04c.1;product=N-terminal of transmembrane channel, truncated;extra_copy_number=0;Name=SPAC186.04c
+I	Liftoff	CDS	5563665	5564192	.	-	0	ID=SPAC186.04c.1:CDS:1;Parent=SPAC186.04c.1;product=N-terminal of transmembrane channel, truncated;extra_copy_number=0;Name=SPAC186.04c
+I	Liftoff	gene	5565441	5566229	.	-	.	ID=SPAC186.05c;Name=gdt1;characterisation_status=biological role inferred;uniprot=Q9P7Q0;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC186.05c_0
+I	Liftoff	mRNA	5565441	5566229	.	-	.	ID=SPAC186.05c.1;Parent=SPAC186.05c;product=Golgi calcium and manganese antiporter Gdt1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=gdt1
+I	Liftoff	exon	5565441	5566229	.	-	.	ID=SPAC186.05c.1:exon:1;Parent=SPAC186.05c.1;product=Golgi calcium and manganese antiporter Gdt1;extra_copy_number=0;Name=gdt1
+I	Liftoff	CDS	5565441	5566229	.	-	0	ID=SPAC186.05c.1:CDS:1;Parent=SPAC186.05c.1;product=Golgi calcium and manganese antiporter Gdt1;extra_copy_number=0;Name=gdt1
+I	TBtools	gene	5567164	5568064	.	+	.	ID=SPAC186.06;characterisation_status=conserved unknown;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC186.06_0;Name=SPAC186.06
+I	GSAman	pseudogenic_transcript	5567164	5568064	.	+	.	ID=SPAC186.06.1;Parent=SPAC186.06;product=phenazine biosynthesis PhzF protein family;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=SPAC186.06
+I	GSAman	exon	5567164	5568064	.	+	.	ID=SPAC186.06.1:exon:1;Parent=SPAC186.06.1;product=phenazine biosynthesis PhzF protein family;extra_copy_number=0;Name=SPAC186.06
+I	GSAman	CDS	5567164	5568064	.	+	0	ID=SPAC186.06.1:CDS:1;Parent=SPAC186.06.1;product=phenazine biosynthesis PhzF protein family;extra_copy_number=0;Name=SPAC186.06
+I	Liftoff	gene	5570706	5571704	.	-	.	ID=SPAC186.07c;characterisation_status=conserved unknown;uniprot=Q9P7P8;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC186.07c_0;Name=SPAC186.07c
+I	Liftoff	mRNA	5570706	5571704	.	-	.	ID=SPAC186.07c.1;Parent=SPAC186.07c;product=hydroxyacid dehydrogenase, implicated in cellular detoxification;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPAC186.07c
+I	Liftoff	exon	5570706	5571704	.	-	.	ID=SPAC186.07c.1:exon:1;Parent=SPAC186.07c.1;product=hydroxyacid dehydrogenase, implicated in cellular detoxification;extra_copy_number=0;Name=SPAC186.07c
+I	Liftoff	CDS	5570706	5571704	.	-	0	ID=SPAC186.07c.1:CDS:1;Parent=SPAC186.07c.1;product=hydroxyacid dehydrogenase, implicated in cellular detoxification;extra_copy_number=0;Name=SPAC186.07c
+I	Liftoff	gene	5573975	5575103	.	-	.	ID=SPAC186.08c;Name=ldh1;characterisation_status=biological role inferred;uniprot=Q9P7P7;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC186.08c_0
+I	Liftoff	mRNA	5573975	5575103	.	-	.	ID=SPAC186.08c.1;Parent=SPAC186.08c;product=L-lactate dehydrogenase Ldh1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=ldh1
+I	Liftoff	exon	5573975	5574910	.	-	.	ID=SPAC186.08c.1:exon:2;Parent=SPAC186.08c.1;product=L-lactate dehydrogenase Ldh1;extra_copy_number=0;Name=ldh1
+I	Liftoff	exon	5575047	5575103	.	-	.	ID=SPAC186.08c.1:exon:1;Parent=SPAC186.08c.1;product=L-lactate dehydrogenase Ldh1;extra_copy_number=0;Name=ldh1
+I	Liftoff	CDS	5573975	5574910	.	-	0	ID=SPAC186.08c.1:CDS:2;Parent=SPAC186.08c.1;product=L-lactate dehydrogenase Ldh1;extra_copy_number=0;Name=ldh1
+I	Liftoff	CDS	5575047	5575103	.	-	0	ID=SPAC186.08c.1:CDS:1;Parent=SPAC186.08c.1;product=L-lactate dehydrogenase Ldh1;extra_copy_number=0;Name=ldh1

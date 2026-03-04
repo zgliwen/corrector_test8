@@ -1,0 +1,56 @@
+I	Liftoff	gene	2767296	2768657	.	+	.	ID=SPAC6F6.12;Name=atg24;characterisation_status=biological role published;uniprot=O14243;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC6F6.12_0
+I	Liftoff	mRNA	2767296	2768657	.	+	.	ID=SPAC6F6.12.1;Parent=SPAC6F6.12;product=autophagy associated PX/BAR domain sorting nexin Atg24;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2767296	2767427	.	+	.	ID=SPAC6F6.12.1:exon:1;Parent=SPAC6F6.12.1;product=autophagy associated PX/BAR domain sorting nexin Atg24;extra_copy_number=0
+I	Liftoff	exon	2767496	2767631	.	+	.	ID=SPAC6F6.12.1:exon:2;Parent=SPAC6F6.12.1;product=autophagy associated PX/BAR domain sorting nexin Atg24;extra_copy_number=0
+I	Liftoff	exon	2767720	2768657	.	+	.	ID=SPAC6F6.12.1:exon:3;Parent=SPAC6F6.12.1;product=autophagy associated PX/BAR domain sorting nexin Atg24;extra_copy_number=0
+I	Liftoff	CDS	2767296	2767427	.	+	0	ID=SPAC6F6.12.1:CDS:1;Parent=SPAC6F6.12.1;product=autophagy associated PX/BAR domain sorting nexin Atg24;extra_copy_number=0
+I	Liftoff	CDS	2767496	2767631	.	+	0	ID=SPAC6F6.12.1:CDS:2;Parent=SPAC6F6.12.1;product=autophagy associated PX/BAR domain sorting nexin Atg24;extra_copy_number=0
+I	Liftoff	CDS	2767720	2768657	.	+	2	ID=SPAC6F6.12.1:CDS:3;Parent=SPAC6F6.12.1;product=autophagy associated PX/BAR domain sorting nexin Atg24;extra_copy_number=0
+I	Liftoff	gene	2769026	2771362	.	-	.	ID=SPAC6F6.13c;characterisation_status=biological role inferred;uniprot=O14244;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC6F6.13c_0
+I	Liftoff	mRNA	2769026	2771362	.	-	.	ID=SPAC6F6.13c.1;Parent=SPAC6F6.13c;product=Golgi localized AP-1 adaptor complex binding protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2769026	2771362	.	-	.	ID=SPAC6F6.13c.1:exon:1;Parent=SPAC6F6.13c.1;product=Golgi localized AP-1 adaptor complex binding protein;extra_copy_number=0
+I	Liftoff	CDS	2769026	2771362	.	-	0	ID=SPAC6F6.13c.1:CDS:1;Parent=SPAC6F6.13c.1;product=Golgi localized AP-1 adaptor complex binding protein;extra_copy_number=0
+I	TBtools	gene	2771683	2772885	.	-	.	ID=SPAC6F6.19;characterisation_status=conserved unknown;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC6F6.19_0
+I	GSAman	mRNA	2771683	2772885	.	-	.	ID=SPAC6F6.19.1;Parent=SPAC6F6.19;product=RNA-binding protein, G-patch type, human GPATCH11 ortholog;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+I	GSAman	exon	2771683	2771820	.	-	.	ID=SPAC6F6.19.1:exon:3;Parent=SPAC6F6.19.1;product=RNA-binding protein, G-patch type, human GPATCH11 ortholog;extra_copy_number=0
+I	GSAman	exon	2772007	2772496	.	-	.	ID=SPAC6F6.19.1:exon:2;Parent=SPAC6F6.19.1;product=RNA-binding protein, G-patch type, human GPATCH11 ortholog;extra_copy_number=0
+I	GSAman	exon	2772647	2772885	.	-	.	ID=SPAC6F6.19.1:exon:1;Parent=SPAC6F6.19.1;product=RNA-binding protein, G-patch type, human GPATCH11 ortholog;extra_copy_number=0
+I	GSAman	CDS	2771683	2771820	.	-	0	ID=SPAC6F6.19.1:CDS:3;Parent=SPAC6F6.19.1;product=RNA-binding protein, G-patch type, human GPATCH11 ortholog;extra_copy_number=0
+I	GSAman	CDS	2772007	2772496	.	-	1	ID=SPAC6F6.19.1:CDS:2;Parent=SPAC6F6.19.1;product=RNA-binding protein, G-patch type, human GPATCH11 ortholog;extra_copy_number=0
+I	GSAman	CDS	2772647	2772885	.	-	0	ID=SPAC6F6.19.1:CDS:1;Parent=SPAC6F6.19.1;product=RNA-binding protein, G-patch type, human GPATCH11 ortholog;extra_copy_number=0
+I	Liftoff	gene	2774831	2775919	.	+	.	ID=SPAC6F6.15;Name=ypt5;characterisation_status=biological role published;uniprot=P36586;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC6F6.15_0
+I	Liftoff	mRNA	2774831	2775919	.	+	.	ID=SPAC6F6.15.1;Parent=SPAC6F6.15;product=GTPase Ypt5;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2774831	2774911	.	+	.	ID=SPAC6F6.15.1:exon:1;Parent=SPAC6F6.15.1;product=GTPase Ypt5;extra_copy_number=0
+I	Liftoff	exon	2774983	2775022	.	+	.	ID=SPAC6F6.15.1:exon:2;Parent=SPAC6F6.15.1;product=GTPase Ypt5;extra_copy_number=0
+I	Liftoff	exon	2775091	2775114	.	+	.	ID=SPAC6F6.15.1:exon:3;Parent=SPAC6F6.15.1;product=GTPase Ypt5;extra_copy_number=0
+I	Liftoff	exon	2775191	2775251	.	+	.	ID=SPAC6F6.15.1:exon:4;Parent=SPAC6F6.15.1;product=GTPase Ypt5;extra_copy_number=0
+I	Liftoff	exon	2775316	2775362	.	+	.	ID=SPAC6F6.15.1:exon:5;Parent=SPAC6F6.15.1;product=GTPase Ypt5;extra_copy_number=0
+I	Liftoff	exon	2775404	2775450	.	+	.	ID=SPAC6F6.15.1:exon:6;Parent=SPAC6F6.15.1;product=GTPase Ypt5;extra_copy_number=0
+I	Liftoff	exon	2775530	2775655	.	+	.	ID=SPAC6F6.15.1:exon:7;Parent=SPAC6F6.15.1;product=GTPase Ypt5;extra_copy_number=0
+I	Liftoff	exon	2775710	2775919	.	+	.	ID=SPAC6F6.15.1:exon:8;Parent=SPAC6F6.15.1;product=GTPase Ypt5;extra_copy_number=0
+I	Liftoff	CDS	2774831	2774911	.	+	0	ID=SPAC6F6.15.1:CDS:1;Parent=SPAC6F6.15.1;product=GTPase Ypt5;extra_copy_number=0
+I	Liftoff	CDS	2774983	2775022	.	+	0	ID=SPAC6F6.15.1:CDS:2;Parent=SPAC6F6.15.1;product=GTPase Ypt5;extra_copy_number=0
+I	Liftoff	CDS	2775091	2775114	.	+	2	ID=SPAC6F6.15.1:CDS:3;Parent=SPAC6F6.15.1;product=GTPase Ypt5;extra_copy_number=0
+I	Liftoff	CDS	2775191	2775251	.	+	2	ID=SPAC6F6.15.1:CDS:4;Parent=SPAC6F6.15.1;product=GTPase Ypt5;extra_copy_number=0
+I	Liftoff	CDS	2775316	2775362	.	+	1	ID=SPAC6F6.15.1:CDS:5;Parent=SPAC6F6.15.1;product=GTPase Ypt5;extra_copy_number=0
+I	Liftoff	CDS	2775404	2775450	.	+	2	ID=SPAC6F6.15.1:CDS:6;Parent=SPAC6F6.15.1;product=GTPase Ypt5;extra_copy_number=0
+I	Liftoff	CDS	2775530	2775655	.	+	0	ID=SPAC6F6.15.1:CDS:7;Parent=SPAC6F6.15.1;product=GTPase Ypt5;extra_copy_number=0
+I	Liftoff	CDS	2775710	2775919	.	+	0	ID=SPAC6F6.15.1:CDS:8;Parent=SPAC6F6.15.1;product=GTPase Ypt5;extra_copy_number=0
+I	Liftoff	gene	2776215	2777962	.	-	.	ID=SPAC6F6.16c;Name=tpz1;characterisation_status=biological role published;uniprot=O14246;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC6F6.16c_0
+I	Liftoff	mRNA	2776215	2777962	.	-	.	ID=SPAC6F6.16c.1;Parent=SPAC6F6.16c;product=shelterin complex subunit Tpz1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2776215	2777101	.	-	.	ID=SPAC6F6.16c.1:exon:6;Parent=SPAC6F6.16c.1;product=shelterin complex subunit Tpz1;extra_copy_number=0
+I	Liftoff	exon	2777140	2777281	.	-	.	ID=SPAC6F6.16c.1:exon:5;Parent=SPAC6F6.16c.1;product=shelterin complex subunit Tpz1;extra_copy_number=0
+I	Liftoff	exon	2777320	2777354	.	-	.	ID=SPAC6F6.16c.1:exon:4;Parent=SPAC6F6.16c.1;product=shelterin complex subunit Tpz1;extra_copy_number=0
+I	Liftoff	exon	2777401	2777651	.	-	.	ID=SPAC6F6.16c.1:exon:3;Parent=SPAC6F6.16c.1;product=shelterin complex subunit Tpz1;extra_copy_number=0
+I	Liftoff	exon	2777695	2777792	.	-	.	ID=SPAC6F6.16c.1:exon:2;Parent=SPAC6F6.16c.1;product=shelterin complex subunit Tpz1;extra_copy_number=0
+I	Liftoff	exon	2777849	2777962	.	-	.	ID=SPAC6F6.16c.1:exon:1;Parent=SPAC6F6.16c.1;product=shelterin complex subunit Tpz1;extra_copy_number=0
+I	Liftoff	CDS	2776215	2777101	.	-	2	ID=SPAC6F6.16c.1:CDS:6;Parent=SPAC6F6.16c.1;product=shelterin complex subunit Tpz1;extra_copy_number=0
+I	Liftoff	CDS	2777140	2777281	.	-	0	ID=SPAC6F6.16c.1:CDS:5;Parent=SPAC6F6.16c.1;product=shelterin complex subunit Tpz1;extra_copy_number=0
+I	Liftoff	CDS	2777320	2777354	.	-	2	ID=SPAC6F6.16c.1:CDS:4;Parent=SPAC6F6.16c.1;product=shelterin complex subunit Tpz1;extra_copy_number=0
+I	Liftoff	CDS	2777401	2777651	.	-	1	ID=SPAC6F6.16c.1:CDS:3;Parent=SPAC6F6.16c.1;product=shelterin complex subunit Tpz1;extra_copy_number=0
+I	Liftoff	CDS	2777695	2777792	.	-	0	ID=SPAC6F6.16c.1:CDS:2;Parent=SPAC6F6.16c.1;product=shelterin complex subunit Tpz1;extra_copy_number=0
+I	Liftoff	CDS	2777849	2777962	.	-	0	ID=SPAC6F6.16c.1:CDS:1;Parent=SPAC6F6.16c.1;product=shelterin complex subunit Tpz1;extra_copy_number=0
+I	Liftoff	gene	2778899	2783101	.	+	.	ID=SPAC6F6.17;Name=rif1;characterisation_status=biological role published;uniprot=Q96UP3;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC6F6.17_0
+I	Liftoff	mRNA	2778899	2783101	.	+	.	ID=SPAC6F6.17.1;Parent=SPAC6F6.17;product=telomere length regulator protein Rif1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2778899	2783101	.	+	.	ID=SPAC6F6.17.1:exon:1;Parent=SPAC6F6.17.1;product=telomere length regulator protein Rif1;extra_copy_number=0
+I	Liftoff	CDS	2778899	2783101	.	+	0	ID=SPAC6F6.17.1:CDS:1;Parent=SPAC6F6.17.1;product=telomere length regulator protein Rif1;extra_copy_number=0

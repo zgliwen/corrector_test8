@@ -1,0 +1,28 @@
+III	Liftoff	gene	2363629	2364635	.	+	.	ID=SPCC1494.01;characterisation_status=conserved unknown;uniprot=Q7LL04;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC1494.01_0;Name=SPCC1494.01
+III	Liftoff	mRNA	2363629	2364635	.	+	.	ID=SPCC1494.01.1;Parent=SPCC1494.01;product=2-OG-Fe(II) oxygenase superfamily protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPCC1494.01
+III	Liftoff	exon	2363629	2364308	.	+	.	ID=SPCC1494.01.1:exon:1;Parent=SPCC1494.01.1;product=2-OG-Fe(II) oxygenase superfamily protein;extra_copy_number=0;Name=SPCC1494.01
+III	Liftoff	exon	2364350	2364635	.	+	.	ID=SPCC1494.01.1:exon:2;Parent=SPCC1494.01.1;product=2-OG-Fe(II) oxygenase superfamily protein;extra_copy_number=0;Name=SPCC1494.01
+III	Liftoff	CDS	2363629	2364308	.	+	0	ID=SPCC1494.01.1:CDS:1;Parent=SPCC1494.01.1;product=2-OG-Fe(II) oxygenase superfamily protein;extra_copy_number=0;Name=SPCC1494.01
+III	Liftoff	CDS	2364350	2364635	.	+	1	ID=SPCC1494.01.1:CDS:2;Parent=SPCC1494.01.1;product=2-OG-Fe(II) oxygenase superfamily protein;extra_copy_number=0;Name=SPCC1494.01
+III	Liftoff	gene	2365522	2366153	.	-	.	ID=SPCC1494.02c;Name=taf13;characterisation_status=biological role published;uniprot=O60076;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC1494.02c_0
+III	Liftoff	mRNA	2365522	2366153	.	-	.	ID=SPCC1494.02c.1;Parent=SPCC1494.02c;product=transcription factor TFIID complex subunit Taf13;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=taf13
+III	Liftoff	exon	2365522	2365695	.	-	.	ID=SPCC1494.02c.1:exon:3;Parent=SPCC1494.02c.1;product=transcription factor TFIID complex subunit Taf13;extra_copy_number=0;Name=taf13
+III	Liftoff	exon	2365766	2365863	.	-	.	ID=SPCC1494.02c.1:exon:2;Parent=SPCC1494.02c.1;product=transcription factor TFIID complex subunit Taf13;extra_copy_number=0;Name=taf13
+III	Liftoff	exon	2366090	2366153	.	-	.	ID=SPCC1494.02c.1:exon:1;Parent=SPCC1494.02c.1;product=transcription factor TFIID complex subunit Taf13;extra_copy_number=0;Name=taf13
+III	Liftoff	CDS	2365522	2365695	.	-	0	ID=SPCC1494.02c.1:CDS:3;Parent=SPCC1494.02c.1;product=transcription factor TFIID complex subunit Taf13;extra_copy_number=0;Name=taf13
+III	Liftoff	CDS	2365766	2365863	.	-	2	ID=SPCC1494.02c.1:CDS:2;Parent=SPCC1494.02c.1;product=transcription factor TFIID complex subunit Taf13;extra_copy_number=0;Name=taf13
+III	Liftoff	CDS	2366090	2366153	.	-	0	ID=SPCC1494.02c.1:CDS:1;Parent=SPCC1494.02c.1;product=transcription factor TFIID complex subunit Taf13;extra_copy_number=0;Name=taf13
+III	Liftoff	gene	2367507	2371507	.	-	.	ID=SPCC1494.11c;Name=Tf2-13;characterisation_status=transposon;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPCC1494.11c_0
+III	Liftoff	pseudogenic_transcript	2367507	2371507	.	-	.	ID=SPCC1494.11c.1;Parent=SPCC1494.11c;product=retrotransposable element/transposon Tf2-type;matches_ref_protein=True;valid_ORF=False;missing_stop_codon=True;extra_copy_number=0;Name=Tf2-13
+III	Liftoff	exon	2367507	2371507	.	-	.	ID=SPCC1494.11c.1:exon:1;Parent=SPCC1494.11c.1;product=retrotransposable element/transposon Tf2-type;extra_copy_number=0;Name=Tf2-13
+III	Liftoff	CDS	2367507	2371507	.	-	0	ID=SPCC1494.11c.1:CDS:1;Parent=SPCC1494.11c.1;product=retrotransposable element/transposon Tf2-type;extra_copy_number=0;Name=Tf2-13
+III	Liftoff	gene	2372359	2373837	.	+	.	ID=SPCC1494.03;Name=arz1;characterisation_status=biological role inferred;uniprot=O60077;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC1494.03_0
+III	Liftoff	mRNA	2372359	2373837	.	+	.	ID=SPCC1494.03.1;Parent=SPCC1494.03;product=human RAP1 ortholog, GTPase exchange factor, Zfs1 target number 1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=arz1
+III	Liftoff	exon	2372359	2373837	.	+	.	ID=SPCC1494.03.1:exon:1;Parent=SPCC1494.03.1;product=human RAP1 ortholog, GTPase exchange factor, Zfs1 target number 1;extra_copy_number=0;Name=arz1
+III	Liftoff	CDS	2372359	2373837	.	+	0	ID=SPCC1494.03.1:CDS:1;Parent=SPCC1494.03.1;product=human RAP1 ortholog, GTPase exchange factor, Zfs1 target number 1;extra_copy_number=0;Name=arz1
+III	TBtools	gene	2374341	2375756	.	-	.	ID=SPCC1494.04c;Name=tyr1;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC1494.04c_0
+III	GSAman	mRNA	2374341	2375756	.	-	.	ID=SPCC1494.04c.1;Parent=SPCC1494.04c;product=prephenate dehydrogenase Tyr1;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=tyr1
+III	GSAman	exon	2374341	2375550	.	-	.	ID=SPCC1494.04c.1:exon:2;Parent=SPCC1494.04c.1;product=prephenate dehydrogenase Tyr1;extra_copy_number=0;Name=tyr1
+III	GSAman	exon	2375650	2375756	.	-	.	ID=SPCC1494.04c.1:exon:1;Parent=SPCC1494.04c.1;product=prephenate dehydrogenase Tyr1;extra_copy_number=0;Name=tyr1
+III	GSAman	CDS	2374341	2375550	.	-	1	ID=SPCC1494.04c.1:CDS:2;Parent=SPCC1494.04c.1;product=prephenate dehydrogenase Tyr1;extra_copy_number=0;Name=tyr1
+III	GSAman	CDS	2375650	2375756	.	-	0	ID=SPCC1494.04c.1:CDS:1;Parent=SPCC1494.04c.1;product=prephenate dehydrogenase Tyr1;extra_copy_number=0;Name=tyr1

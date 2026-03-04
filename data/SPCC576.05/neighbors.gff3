@@ -1,0 +1,30 @@
+III	Liftoff	gene	2132225	2132803	.	-	.	ID=SPCC576.03c;Name=tpx1;characterisation_status=biological role published;uniprot=O74887;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC576.03c_0
+III	Liftoff	mRNA	2132225	2132803	.	-	.	ID=SPCC576.03c.1;Parent=SPCC576.03c;product=thioredoxin peroxidase Tpx1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=tpx1
+III	Liftoff	exon	2132225	2132803	.	-	.	ID=SPCC576.03c.1:exon:1;Parent=SPCC576.03c.1;product=thioredoxin peroxidase Tpx1;extra_copy_number=0;Name=tpx1
+III	Liftoff	CDS	2132225	2132803	.	-	0	ID=SPCC576.03c.1:CDS:1;Parent=SPCC576.03c.1;product=thioredoxin peroxidase Tpx1;extra_copy_number=0;Name=tpx1
+III	Liftoff	gene	2134066	2134866	.	+	.	ID=SPCC576.04;Name=bxi1;characterisation_status=biological role inferred;uniprot=O74888;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC576.04_0
+III	Liftoff	mRNA	2134066	2134866	.	+	.	ID=SPCC576.04.1;Parent=SPCC576.04;product=ER calcium leak/channel activity, BAX inhibitor family protein Bxi1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=bxi1
+III	Liftoff	exon	2134066	2134866	.	+	.	ID=SPCC576.04.1:exon:1;Parent=SPCC576.04.1;product=ER calcium leak/channel activity, BAX inhibitor family protein Bxi1;extra_copy_number=0;Name=bxi1
+III	Liftoff	CDS	2134066	2134866	.	+	0	ID=SPCC576.04.1:CDS:1;Parent=SPCC576.04.1;product=ER calcium leak/channel activity, BAX inhibitor family protein Bxi1;extra_copy_number=0;Name=bxi1
+III	TBtools	gene	2135735	2139167	.	+	.	ID=SPCC576.05;Name=sac3;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC576.05_0
+III	GSAman	mRNA	2135735	2139167	.	+	.	ID=SPCC576.05.1;Parent=SPCC576.05;product=TREX2 complex subunit Sac3;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=sac3
+III	GSAman	exon	2135735	2136241	.	+	.	ID=SPCC576.05.1:exon:1;Parent=SPCC576.05.1;product=TREX2 complex subunit Sac3;extra_copy_number=0;Name=sac3
+III	GSAman	exon	2136463	2136703	.	+	.	ID=SPCC576.05.1:exon:2;Parent=SPCC576.05.1;product=TREX2 complex subunit Sac3;extra_copy_number=0;Name=sac3
+III	GSAman	exon	2136808	2137347	.	+	.	ID=SPCC576.05.1:exon:3;Parent=SPCC576.05.1;product=TREX2 complex subunit Sac3;extra_copy_number=0;Name=sac3
+III	GSAman	exon	2137384	2139167	.	+	.	ID=SPCC576.05.1:exon:4;Parent=SPCC576.05.1;product=TREX2 complex subunit Sac3;extra_copy_number=0;Name=sac3
+III	GSAman	CDS	2135735	2136241	.	+	0	ID=SPCC576.05.1:CDS:1;Parent=SPCC576.05.1;product=TREX2 complex subunit Sac3;extra_copy_number=0;Name=sac3
+III	GSAman	CDS	2136463	2136703	.	+	0	ID=SPCC576.05.1:CDS:2;Parent=SPCC576.05.1;product=TREX2 complex subunit Sac3;extra_copy_number=0;Name=sac3
+III	GSAman	CDS	2136808	2137347	.	+	2	ID=SPCC576.05.1:CDS:3;Parent=SPCC576.05.1;product=TREX2 complex subunit Sac3;extra_copy_number=0;Name=sac3
+III	GSAman	CDS	2137384	2139167	.	+	2	ID=SPCC576.05.1:CDS:4;Parent=SPCC576.05.1;product=TREX2 complex subunit Sac3;extra_copy_number=0;Name=sac3
+III	Liftoff	gene	2139391	2140826	.	-	.	ID=SPCC576.06c;characterisation_status=biological role inferred;uniprot=O74890;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC576.06c_0;Name=SPCC576.06c
+III	Liftoff	mRNA	2139391	2140826	.	-	.	ID=SPCC576.06c.1;Parent=SPCC576.06c;product=mitochondrial tyrosine-tRNA ligase;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPCC576.06c
+III	Liftoff	exon	2139391	2139924	.	-	.	ID=SPCC576.06c.1:exon:3;Parent=SPCC576.06c.1;product=mitochondrial tyrosine-tRNA ligase;extra_copy_number=0;Name=SPCC576.06c
+III	Liftoff	exon	2139975	2140713	.	-	.	ID=SPCC576.06c.1:exon:2;Parent=SPCC576.06c.1;product=mitochondrial tyrosine-tRNA ligase;extra_copy_number=0;Name=SPCC576.06c
+III	Liftoff	exon	2140762	2140826	.	-	.	ID=SPCC576.06c.1:exon:1;Parent=SPCC576.06c.1;product=mitochondrial tyrosine-tRNA ligase;extra_copy_number=0;Name=SPCC576.06c
+III	Liftoff	CDS	2139391	2139924	.	-	0	ID=SPCC576.06c.1:CDS:3;Parent=SPCC576.06c.1;product=mitochondrial tyrosine-tRNA ligase;extra_copy_number=0;Name=SPCC576.06c
+III	Liftoff	CDS	2139975	2140713	.	-	1	ID=SPCC576.06c.1:CDS:2;Parent=SPCC576.06c.1;product=mitochondrial tyrosine-tRNA ligase;extra_copy_number=0;Name=SPCC576.06c
+III	Liftoff	CDS	2140762	2140826	.	-	0	ID=SPCC576.06c.1:CDS:1;Parent=SPCC576.06c.1;product=mitochondrial tyrosine-tRNA ligase;extra_copy_number=0;Name=SPCC576.06c
+III	Liftoff	gene	2141030	2141602	.	+	.	ID=SPCC576.07;Name=ret3;characterisation_status=biological role inferred;uniprot=O74891;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC576.07_0
+III	Liftoff	mRNA	2141030	2141602	.	+	.	ID=SPCC576.07.1;Parent=SPCC576.07;product=coatomer zeta subunit;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=ret3
+III	Liftoff	exon	2141030	2141602	.	+	.	ID=SPCC576.07.1:exon:1;Parent=SPCC576.07.1;product=coatomer zeta subunit;extra_copy_number=0;Name=ret3
+III	Liftoff	CDS	2141030	2141602	.	+	0	ID=SPCC576.07.1:CDS:1;Parent=SPCC576.07.1;product=coatomer zeta subunit;extra_copy_number=0;Name=ret3

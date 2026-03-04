@@ -1,0 +1,36 @@
+I	Liftoff	gene	1803994	1804755	.	-	.	ID=SPAC1610.02c;Name=mrpl1;characterisation_status=biological role inferred;uniprot=Q9P6M9;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1610.02c_0
+I	Liftoff	mRNA	1803994	1804755	.	-	.	ID=SPAC1610.02c.1;Parent=SPAC1610.02c;product=mitochondrial ribosomal protein subunit L1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1803994	1804755	.	-	.	ID=SPAC1610.02c.1:exon:1;Parent=SPAC1610.02c.1;product=mitochondrial ribosomal protein subunit L1;extra_copy_number=0
+I	Liftoff	CDS	1803994	1804755	.	-	0	ID=SPAC1610.02c.1:CDS:1;Parent=SPAC1610.02c.1;product=mitochondrial ribosomal protein subunit L1;extra_copy_number=0
+I	Liftoff	gene	1805105	1807484	.	-	.	ID=SPAC1610.03c;Name=crp79;characterisation_status=biological role published;uniprot=Q9P6M8;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1610.03c_0
+I	Liftoff	mRNA	1805105	1807484	.	-	.	ID=SPAC1610.03c.1;Parent=SPAC1610.03c;product=poly(A) binding protein Crp79;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1805105	1806463	.	-	.	ID=SPAC1610.03c.1:exon:4;Parent=SPAC1610.03c.1;product=poly(A) binding protein Crp79;extra_copy_number=0
+I	Liftoff	exon	1806535	1807009	.	-	.	ID=SPAC1610.03c.1:exon:3;Parent=SPAC1610.03c.1;product=poly(A) binding protein Crp79;extra_copy_number=0
+I	Liftoff	exon	1807101	1807278	.	-	.	ID=SPAC1610.03c.1:exon:2;Parent=SPAC1610.03c.1;product=poly(A) binding protein Crp79;extra_copy_number=0
+I	Liftoff	exon	1807364	1807484	.	-	.	ID=SPAC1610.03c.1:exon:1;Parent=SPAC1610.03c.1;product=poly(A) binding protein Crp79;extra_copy_number=0
+I	Liftoff	CDS	1805105	1806463	.	-	0	ID=SPAC1610.03c.1:CDS:4;Parent=SPAC1610.03c.1;product=poly(A) binding protein Crp79;extra_copy_number=0
+I	Liftoff	CDS	1806535	1807009	.	-	1	ID=SPAC1610.03c.1:CDS:3;Parent=SPAC1610.03c.1;product=poly(A) binding protein Crp79;extra_copy_number=0
+I	Liftoff	CDS	1807101	1807278	.	-	2	ID=SPAC1610.03c.1:CDS:2;Parent=SPAC1610.03c.1;product=poly(A) binding protein Crp79;extra_copy_number=0
+I	Liftoff	CDS	1807364	1807484	.	-	0	ID=SPAC1610.03c.1:CDS:1;Parent=SPAC1610.03c.1;product=poly(A) binding protein Crp79;extra_copy_number=0
+I	Liftoff	gene	1808812	1810392	.	+	.	ID=SPAC1610.04;Name=mmc1;characterisation_status=biological role published;uniprot=Q9P6M7;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1610.04_0
+I	Liftoff	mRNA	1808812	1810392	.	+	.	ID=SPAC1610.04.1;Parent=SPAC1610.04;product=mitochondrial MICOS interactor required for cristae morphology Mmc1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1808812	1810392	.	+	.	ID=SPAC1610.04.1:exon:1;Parent=SPAC1610.04.1;product=mitochondrial MICOS interactor required for cristae morphology Mmc1;extra_copy_number=0
+I	Liftoff	CDS	1808812	1810392	.	+	0	ID=SPAC1610.04.1:CDS:1;Parent=SPAC1610.04.1;product=mitochondrial MICOS interactor required for cristae morphology Mmc1;extra_copy_number=0
+I	TBtools	gene	1810859	1811640	.	+	.	ID=SPAC1002.01;Name=mrx11;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1002.01_0
+I	GSAman	mRNA	1810859	1811640	.	+	.	ID=SPAC1002.01.1;Parent=SPAC1002.01;product=mitochondrial expression network (MIOREX) component Mrx11;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+I	GSAman	exon	1810859	1811338	.	+	.	ID=SPAC1002.01.1:exon:1;Parent=SPAC1002.01.1;product=mitochondrial expression network (MIOREX) component Mrx11;extra_copy_number=0
+I	GSAman	exon	1811539	1811640	.	+	.	ID=SPAC1002.01.1:exon:2;Parent=SPAC1002.01.1;product=mitochondrial expression network (MIOREX) component Mrx11;extra_copy_number=0
+I	GSAman	CDS	1810859	1811338	.	+	0	ID=SPAC1002.01.1:CDS:1;Parent=SPAC1002.01.1;product=mitochondrial expression network (MIOREX) component Mrx11;extra_copy_number=0
+I	GSAman	CDS	1811539	1811640	.	+	0	ID=SPAC1002.01.1:CDS:2;Parent=SPAC1002.01.1;product=mitochondrial expression network (MIOREX) component Mrx11;extra_copy_number=0
+I	Liftoff	gene	1811640	1812329	.	+	.	ID=SPAC1002.02;Name=pom34;characterisation_status=biological role published;uniprot=Q9US56;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1002.02_0
+I	Liftoff	mRNA	1811640	1812329	.	+	.	ID=SPAC1002.02.1;Parent=SPAC1002.02;product=nucleoporin Pom34;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1811640	1812329	.	+	.	ID=SPAC1002.02.1:exon:1;Parent=SPAC1002.02.1;product=nucleoporin Pom34;extra_copy_number=0
+I	Liftoff	CDS	1811640	1812329	.	+	0	ID=SPAC1002.02.1:CDS:1;Parent=SPAC1002.02.1;product=nucleoporin Pom34;extra_copy_number=0
+I	Liftoff	gene	1812724	1815495	.	-	.	ID=SPAC1002.03c;Name=gls2;characterisation_status=biological role published;uniprot=Q9US55;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1002.03c_0
+I	Liftoff	mRNA	1812724	1815495	.	-	.	ID=SPAC1002.03c.1;Parent=SPAC1002.03c;product=glucosidase II alpha subunit Gls2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1812724	1815495	.	-	.	ID=SPAC1002.03c.1:exon:1;Parent=SPAC1002.03c.1;product=glucosidase II alpha subunit Gls2;extra_copy_number=0
+I	Liftoff	CDS	1812724	1815495	.	-	0	ID=SPAC1002.03c.1:CDS:1;Parent=SPAC1002.03c.1;product=glucosidase II alpha subunit Gls2;extra_copy_number=0
+I	Liftoff	gene	1816285	1816884	.	-	.	ID=SPAC1002.04c;Name=taf11;characterisation_status=biological role published;uniprot=Q9US54;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1002.04c_0
+I	Liftoff	mRNA	1816285	1816884	.	-	.	ID=SPAC1002.04c.1;Parent=SPAC1002.04c;product=transcription factor TFIID complex subunit Taf11;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1816285	1816884	.	-	.	ID=SPAC1002.04c.1:exon:1;Parent=SPAC1002.04c.1;product=transcription factor TFIID complex subunit Taf11;extra_copy_number=0
+I	Liftoff	CDS	1816285	1816884	.	-	0	ID=SPAC1002.04c.1:CDS:1;Parent=SPAC1002.04c.1;product=transcription factor TFIID complex subunit Taf11;extra_copy_number=0

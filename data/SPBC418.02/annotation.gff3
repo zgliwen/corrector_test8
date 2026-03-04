@@ -1,0 +1,40 @@
+II	Liftoff	gene	3678303	3679533	.	-	.	ID=SPBC887.18c;Name=hfi1;characterisation_status=biological role published;uniprot=O94301;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC887.18c_0
+II	Liftoff	mRNA	3678303	3679533	.	-	.	ID=SPBC887.18c.1;Parent=SPBC887.18c;product=SAGA complex subunit Hfi1/Ada1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3679317	3679533	.	-	.	ID=SPBC887.18c.1:exon:1;Parent=SPBC887.18c.1;product=SAGA complex subunit Hfi1/Ada1;extra_copy_number=0
+II	Liftoff	CDS	3679317	3679533	.	-	0	ID=SPBC887.18c.1:CDS:1;Parent=SPBC887.18c.1;product=SAGA complex subunit Hfi1/Ada1;extra_copy_number=0
+II	Liftoff	gene	3680413	3681996	.	+	.	ID=SPBC887.19;Name=rft1;characterisation_status=biological role inferred;uniprot=O94302;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC887.19_0
+II	Liftoff	mRNA	3680413	3681996	.	+	.	ID=SPBC887.19.1;Parent=SPBC887.19;product=ER membrane protein required for translocation of Man5GlcNac2-PP-Dol from the cytoplasmic side to the lumenal side of the ER Rft1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3680413	3681996	.	+	.	ID=SPBC887.19.1:exon:1;Parent=SPBC887.19.1;product=ER membrane protein required for translocation of Man5GlcNac2-PP-Dol from the cytoplasmic side to the lumenal side of the ER Rft1;extra_copy_number=0
+II	Liftoff	CDS	3680413	3681996	.	+	0	ID=SPBC887.19.1:CDS:1;Parent=SPBC887.19.1;product=ER membrane protein required for translocation of Man5GlcNac2-PP-Dol from the cytoplasmic side to the lumenal side of the ER Rft1;extra_copy_number=0
+II	Liftoff	gene	3682173	3683904	.	-	.	ID=SPBC418.01c;Name=his4;characterisation_status=biological role published;uniprot=O94303;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC418.01c_0
+II	Liftoff	mRNA	3682173	3683904	.	-	.	ID=SPBC418.01c.1;Parent=SPBC418.01c;product=imidazoleglycerol-phosphate synthase His4;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3682173	3683678	.	-	.	ID=SPBC418.01c.1:exon:2;Parent=SPBC418.01c.1;product=imidazoleglycerol-phosphate synthase His4;extra_copy_number=0
+II	Liftoff	exon	3683785	3683904	.	-	.	ID=SPBC418.01c.1:exon:1;Parent=SPBC418.01c.1;product=imidazoleglycerol-phosphate synthase His4;extra_copy_number=0
+II	Liftoff	CDS	3682173	3683678	.	-	0	ID=SPBC418.01c.1:CDS:2;Parent=SPBC418.01c.1;product=imidazoleglycerol-phosphate synthase His4;extra_copy_number=0
+II	Liftoff	CDS	3683785	3683904	.	-	0	ID=SPBC418.01c.1:CDS:1;Parent=SPBC418.01c.1;product=imidazoleglycerol-phosphate synthase His4;extra_copy_number=0
+II	TBtools	gene	3685337	3687424	.	+	.	ID=SPBC418.02;Name=nat1;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC418.02_0
+II	GSAman	mRNA	3685337	3687424	.	+	.	ID=SPBC418.02.1;Parent=SPBC418.02;product=NatA N-acetyltransferase complex regulatory subunit Nat1;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+II	GSAman	exon	3685337	3687338	.	+	.	ID=SPBC418.02.1:exon:1;Parent=SPBC418.02.1;product=NatA N-acetyltransferase complex regulatory subunit Nat1;extra_copy_number=0
+II	GSAman	exon	3687381	3687424	.	+	.	ID=SPBC418.02.1:exon:2;Parent=SPBC418.02.1;product=NatA N-acetyltransferase complex regulatory subunit Nat1;extra_copy_number=0
+II	GSAman	CDS	3685337	3687338	.	+	0	ID=SPBC418.02.1:CDS:1;Parent=SPBC418.02.1;product=NatA N-acetyltransferase complex regulatory subunit Nat1;extra_copy_number=0
+II	GSAman	CDS	3687381	3687424	.	+	2	ID=SPBC418.02.1:CDS:2;Parent=SPBC418.02.1;product=NatA N-acetyltransferase complex regulatory subunit Nat1;extra_copy_number=0
+II	Liftoff	gene	3687556	3688566	.	-	.	ID=SPBC16D10.01c;Name=acl4;characterisation_status=biological role inferred;uniprot=Q1MTN8;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC16D10.01c_0
+II	Liftoff	mRNA	3687556	3688566	.	-	.	ID=SPBC16D10.01c.1;Parent=SPBC16D10.01c;product=assembly chaperone for ribosomal protein Rpl4, TPR repeat protein Acl4;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3687556	3688566	.	-	.	ID=SPBC16D10.01c.1:exon:1;Parent=SPBC16D10.01c.1;product=assembly chaperone for ribosomal protein Rpl4, TPR repeat protein Acl4;extra_copy_number=0
+II	Liftoff	CDS	3687556	3688566	.	-	0	ID=SPBC16D10.01c.1:CDS:1;Parent=SPBC16D10.01c.1;product=assembly chaperone for ribosomal protein Rpl4, TPR repeat protein Acl4;extra_copy_number=0
+II	Liftoff	gene	3688884	3690464	.	+	.	ID=SPBC16D10.02;Name=trm11;characterisation_status=biological role inferred;uniprot=O94636;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC16D10.02_0
+II	Liftoff	mRNA	3688884	3690464	.	+	.	ID=SPBC16D10.02.1;Parent=SPBC16D10.02;product=tRNA (guanine(10)-N2)-methyltransferase catalytic subunit Trm11;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3688884	3689673	.	+	.	ID=SPBC16D10.02.1:exon:1;Parent=SPBC16D10.02.1;product=tRNA (guanine(10)-N2)-methyltransferase catalytic subunit Trm11;extra_copy_number=0
+II	Liftoff	exon	3689717	3689881	.	+	.	ID=SPBC16D10.02.1:exon:2;Parent=SPBC16D10.02.1;product=tRNA (guanine(10)-N2)-methyltransferase catalytic subunit Trm11;extra_copy_number=0
+II	Liftoff	exon	3689923	3690201	.	+	.	ID=SPBC16D10.02.1:exon:3;Parent=SPBC16D10.02.1;product=tRNA (guanine(10)-N2)-methyltransferase catalytic subunit Trm11;extra_copy_number=0
+II	Liftoff	exon	3690241	3690356	.	+	.	ID=SPBC16D10.02.1:exon:4;Parent=SPBC16D10.02.1;product=tRNA (guanine(10)-N2)-methyltransferase catalytic subunit Trm11;extra_copy_number=0
+II	Liftoff	exon	3690405	3690464	.	+	.	ID=SPBC16D10.02.1:exon:5;Parent=SPBC16D10.02.1;product=tRNA (guanine(10)-N2)-methyltransferase catalytic subunit Trm11;extra_copy_number=0
+II	Liftoff	CDS	3688884	3689673	.	+	0	ID=SPBC16D10.02.1:CDS:1;Parent=SPBC16D10.02.1;product=tRNA (guanine(10)-N2)-methyltransferase catalytic subunit Trm11;extra_copy_number=0
+II	Liftoff	CDS	3689717	3689881	.	+	2	ID=SPBC16D10.02.1:CDS:2;Parent=SPBC16D10.02.1;product=tRNA (guanine(10)-N2)-methyltransferase catalytic subunit Trm11;extra_copy_number=0
+II	Liftoff	CDS	3689923	3690201	.	+	2	ID=SPBC16D10.02.1:CDS:3;Parent=SPBC16D10.02.1;product=tRNA (guanine(10)-N2)-methyltransferase catalytic subunit Trm11;extra_copy_number=0
+II	Liftoff	CDS	3690241	3690356	.	+	2	ID=SPBC16D10.02.1:CDS:4;Parent=SPBC16D10.02.1;product=tRNA (guanine(10)-N2)-methyltransferase catalytic subunit Trm11;extra_copy_number=0
+II	Liftoff	CDS	3690405	3690464	.	+	0	ID=SPBC16D10.02.1:CDS:5;Parent=SPBC16D10.02.1;product=tRNA (guanine(10)-N2)-methyltransferase catalytic subunit Trm11;extra_copy_number=0
+II	Liftoff	gene	3691244	3692324	.	+	.	ID=SPBC16D10.03;Name=kae1;characterisation_status=biological role inferred;uniprot=O94637;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC16D10.03_0
+II	Liftoff	mRNA	3691244	3692324	.	+	.	ID=SPBC16D10.03.1;Parent=SPBC16D10.03;product=EKC/KEOPS complex N(6)-L-threonylcarbamoyladenine synthase subunit;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3691244	3691824	.	+	.	ID=SPBC16D10.03.1:exon:1;Parent=SPBC16D10.03.1;product=EKC/KEOPS complex N(6)-L-threonylcarbamoyladenine synthase subunit;extra_copy_number=0
+II	Liftoff	CDS	3691244	3691824	.	+	0	ID=SPBC16D10.03.1:CDS:1;Parent=SPBC16D10.03.1;product=EKC/KEOPS complex N(6)-L-threonylcarbamoyladenine synthase subunit;extra_copy_number=0

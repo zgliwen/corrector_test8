@@ -1,0 +1,36 @@
+I	Liftoff	gene	3876107	3876450	.	+	.	ID=SPAC4H3.13;Name=pcc1;characterisation_status=biological role inferred;uniprot=Q10220;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC4H3.13_0
+I	Liftoff	mRNA	3876107	3876450	.	+	.	ID=SPAC4H3.13.1;Parent=SPAC4H3.13;product=EKC/KEOPS complex subunit Pcc1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3876107	3876138	.	+	.	ID=SPAC4H3.13.1:exon:1;Parent=SPAC4H3.13.1;product=EKC/KEOPS complex subunit Pcc1;extra_copy_number=0
+I	Liftoff	exon	3876216	3876450	.	+	.	ID=SPAC4H3.13.1:exon:2;Parent=SPAC4H3.13.1;product=EKC/KEOPS complex subunit Pcc1;extra_copy_number=0
+I	Liftoff	CDS	3876107	3876138	.	+	0	ID=SPAC4H3.13.1:CDS:1;Parent=SPAC4H3.13.1;product=EKC/KEOPS complex subunit Pcc1;extra_copy_number=0
+I	Liftoff	CDS	3876216	3876450	.	+	1	ID=SPAC4H3.13.1:CDS:2;Parent=SPAC4H3.13.1;product=EKC/KEOPS complex subunit Pcc1;extra_copy_number=0
+I	Liftoff	gene	3876795	3877886	.	-	.	ID=SPAC4H3.14c;Name=rng8;characterisation_status=biological role published;uniprot=Q10221;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC4H3.14c_0
+I	Liftoff	mRNA	3876795	3877886	.	-	.	ID=SPAC4H3.14c.1;Parent=SPAC4H3.14c;product=contractile ring myosin V regulator Rng8;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3876795	3877771	.	-	.	ID=SPAC4H3.14c.1:exon:2;Parent=SPAC4H3.14c.1;product=contractile ring myosin V regulator Rng8;extra_copy_number=0
+I	Liftoff	exon	3877826	3877886	.	-	.	ID=SPAC4H3.14c.1:exon:1;Parent=SPAC4H3.14c.1;product=contractile ring myosin V regulator Rng8;extra_copy_number=0
+I	Liftoff	CDS	3876795	3877771	.	-	2	ID=SPAC4H3.14c.1:CDS:2;Parent=SPAC4H3.14c.1;product=contractile ring myosin V regulator Rng8;extra_copy_number=0
+I	Liftoff	CDS	3877826	3877886	.	-	0	ID=SPAC4H3.14c.1:CDS:1;Parent=SPAC4H3.14c.1;product=contractile ring myosin V regulator Rng8;extra_copy_number=0
+I	Liftoff	gene	3878652	3880817	.	-	.	ID=SPAC1071.01c;Name=pta1;characterisation_status=biological role published;uniprot=A0AAN2H7U2;so_term_name=protein_coding_gene;coverage=0.999;sequence_ID=0.999;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1071.01c_0
+I	Liftoff	mRNA	3878652	3880817	.	-	.	ID=SPAC1071.01c.1;Parent=SPAC1071.01c;product=mRNA cleavage and polyadenylation specificity factor complex, symplekin scaffold subunit Pta1;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3878652	3880817	.	-	.	ID=SPAC1071.01c.1:exon:1;Parent=SPAC1071.01c.1;product=mRNA cleavage and polyadenylation specificity factor complex, symplekin scaffold subunit Pta1;extra_copy_number=0
+I	Liftoff	CDS	3878652	3880817	.	-	0	ID=SPAC1071.01c.1:CDS:1;Parent=SPAC1071.01c.1;product=mRNA cleavage and polyadenylation specificity factor complex, symplekin scaffold subunit Pta1;extra_copy_number=0
+I	Liftoff	gene	3881448	3884704	.	+	.	ID=SPAC1071.02;Name=mms19;characterisation_status=biological role published;uniprot=Q9UTR1;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1071.02_0
+I	Liftoff	mRNA	3881448	3884704	.	+	.	ID=SPAC1071.02.1;Parent=SPAC1071.02;product=CIA machinery iron sulphur cluster to apoprotein adaptor Mms19;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3881448	3881916	.	+	.	ID=SPAC1071.02.1:exon:1;Parent=SPAC1071.02.1;product=CIA machinery iron sulphur cluster to apoprotein adaptor Mms19;extra_copy_number=0
+I	Liftoff	exon	3881960	3882102	.	+	.	ID=SPAC1071.02.1:exon:2;Parent=SPAC1071.02.1;product=CIA machinery iron sulphur cluster to apoprotein adaptor Mms19;extra_copy_number=0
+I	Liftoff	exon	3882149	3882252	.	+	.	ID=SPAC1071.02.1:exon:3;Parent=SPAC1071.02.1;product=CIA machinery iron sulphur cluster to apoprotein adaptor Mms19;extra_copy_number=0
+I	Liftoff	exon	3882298	3884589	.	+	.	ID=SPAC1071.02.1:exon:4;Parent=SPAC1071.02.1;product=CIA machinery iron sulphur cluster to apoprotein adaptor Mms19;extra_copy_number=0
+I	Liftoff	exon	3884656	3884704	.	+	.	ID=SPAC1071.02.1:exon:5;Parent=SPAC1071.02.1;product=CIA machinery iron sulphur cluster to apoprotein adaptor Mms19;extra_copy_number=0
+I	Liftoff	CDS	3881448	3881916	.	+	0	ID=SPAC1071.02.1:CDS:1;Parent=SPAC1071.02.1;product=CIA machinery iron sulphur cluster to apoprotein adaptor Mms19;extra_copy_number=0
+I	Liftoff	CDS	3881960	3882102	.	+	2	ID=SPAC1071.02.1:CDS:2;Parent=SPAC1071.02.1;product=CIA machinery iron sulphur cluster to apoprotein adaptor Mms19;extra_copy_number=0
+I	Liftoff	CDS	3882149	3882252	.	+	0	ID=SPAC1071.02.1:CDS:3;Parent=SPAC1071.02.1;product=CIA machinery iron sulphur cluster to apoprotein adaptor Mms19;extra_copy_number=0
+I	Liftoff	CDS	3882298	3884589	.	+	1	ID=SPAC1071.02.1:CDS:4;Parent=SPAC1071.02.1;product=CIA machinery iron sulphur cluster to apoprotein adaptor Mms19;extra_copy_number=0
+I	Liftoff	CDS	3884656	3884704	.	+	1	ID=SPAC1071.02.1:CDS:5;Parent=SPAC1071.02.1;product=CIA machinery iron sulphur cluster to apoprotein adaptor Mms19;extra_copy_number=0
+I	Liftoff	gene	3884744	3885760	.	-	.	ID=SPAC1071.03c;Name=sil1;characterisation_status=biological role inferred;uniprot=Q9UTR0;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1071.03c_0
+I	Liftoff	mRNA	3884744	3885760	.	-	.	ID=SPAC1071.03c.1;Parent=SPAC1071.03c;product=nucleotide exchange factor for the ER lumenal Hsp70 chaperone, Sil1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3884744	3885760	.	-	.	ID=SPAC1071.03c.1:exon:1;Parent=SPAC1071.03c.1;product=nucleotide exchange factor for the ER lumenal Hsp70 chaperone, Sil1;extra_copy_number=0
+I	Liftoff	CDS	3884744	3885760	.	-	0	ID=SPAC1071.03c.1:CDS:1;Parent=SPAC1071.03c.1;product=nucleotide exchange factor for the ER lumenal Hsp70 chaperone, Sil1;extra_copy_number=0
+I	Liftoff	gene	3886026	3886529	.	-	.	ID=SPAC1071.04c;Name=spc2;characterisation_status=biological role inferred;uniprot=Q9UTQ9;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1071.04c_0
+I	Liftoff	mRNA	3886026	3886529	.	-	.	ID=SPAC1071.04c.1;Parent=SPAC1071.04c;product=signal peptidase subunit Spc2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3886026	3886529	.	-	.	ID=SPAC1071.04c.1:exon:1;Parent=SPAC1071.04c.1;product=signal peptidase subunit Spc2;extra_copy_number=0
+I	Liftoff	CDS	3886026	3886529	.	-	0	ID=SPAC1071.04c.1:CDS:1;Parent=SPAC1071.04c.1;product=signal peptidase subunit Spc2;extra_copy_number=0

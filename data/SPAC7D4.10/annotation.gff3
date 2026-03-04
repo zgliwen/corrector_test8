@@ -1,0 +1,34 @@
+I	Liftoff	gene	2625824	2626834	.	+	.	ID=SPAC7D4.13c;characterisation_status=Schizosaccharomyces specific protein, uncharacterized;uniprot=O14268;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC7D4.13c_0
+I	Liftoff	mRNA	2625824	2626834	.	+	.	ID=SPAC7D4.13c.1;Parent=SPAC7D4.13c;product=Schizosaccharomyces specific protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2625911	2626834	.	+	.	ID=SPAC7D4.13c.1:exon:2;Parent=SPAC7D4.13c.1;product=Schizosaccharomyces specific protein;extra_copy_number=0
+I	Liftoff	CDS	2625911	2626834	.	+	0	ID=SPAC7D4.13c.1:CDS:2;Parent=SPAC7D4.13c.1;product=Schizosaccharomyces specific protein;extra_copy_number=0
+I	Liftoff	gene	2627570	2629849	.	+	.	ID=SPAC7D4.12c;characterisation_status=biological role inferred;uniprot=O14267;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC7D4.12c_0
+I	Liftoff	mRNA	2627570	2629849	.	+	.	ID=SPAC7D4.12c.1;Parent=SPAC7D4.12c;product=plasma membrane ThrE amino acid transmembrane transporter family protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2627570	2629849	.	+	.	ID=SPAC7D4.12c.1:exon:1;Parent=SPAC7D4.12c.1;product=plasma membrane ThrE amino acid transmembrane transporter family protein;extra_copy_number=0
+I	Liftoff	CDS	2627570	2629849	.	+	0	ID=SPAC7D4.12c.1:CDS:1;Parent=SPAC7D4.12c.1;product=plasma membrane ThrE amino acid transmembrane transporter family protein;extra_copy_number=0
+I	Liftoff	gene	2630503	2632812	.	+	.	ID=SPAC7D4.11c;Name=sec39;characterisation_status=biological role inferred;uniprot=O14266;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC7D4.11c_0
+I	Liftoff	mRNA	2630503	2632812	.	+	.	ID=SPAC7D4.11c.1;Parent=SPAC7D4.11c;product=Dsl1/NZR complex secretory pathway protein Sec39;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2630503	2632812	.	+	.	ID=SPAC7D4.11c.1:exon:1;Parent=SPAC7D4.11c.1;product=Dsl1/NZR complex secretory pathway protein Sec39;extra_copy_number=0
+I	Liftoff	CDS	2630503	2632812	.	+	0	ID=SPAC7D4.11c.1:CDS:1;Parent=SPAC7D4.11c.1;product=Dsl1/NZR complex secretory pathway protein Sec39;extra_copy_number=0
+I	TBtools	gene	2633039	2634723	.	-	.	ID=SPAC7D4.10;Name=vma13;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC7D4.10_0
+I	GSAman	mRNA	2633039	2634723	.	-	.	ID=SPAC7D4.10.1;Parent=SPAC7D4.10;product=V-type ATPase V1 subunit H;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+I	GSAman	exon	2633039	2633048	.	-	.	ID=SPAC7D4.10.1:exon:6;Parent=SPAC7D4.10.1;product=V-type ATPase V1 subunit H;extra_copy_number=0
+I	GSAman	exon	2633103	2634047	.	-	.	ID=SPAC7D4.10.1:exon:5;Parent=SPAC7D4.10.1;product=V-type ATPase V1 subunit H;extra_copy_number=0
+I	GSAman	exon	2634190	2634253	.	-	.	ID=SPAC7D4.10.1:exon:4;Parent=SPAC7D4.10.1;product=V-type ATPase V1 subunit H;extra_copy_number=0
+I	GSAman	exon	2634304	2634406	.	-	.	ID=SPAC7D4.10.1:exon:3;Parent=SPAC7D4.10.1;product=V-type ATPase V1 subunit H;extra_copy_number=0
+I	GSAman	exon	2634460	2634648	.	-	.	ID=SPAC7D4.10.1:exon:2;Parent=SPAC7D4.10.1;product=V-type ATPase V1 subunit H;extra_copy_number=0
+I	GSAman	exon	2634697	2634723	.	-	.	ID=SPAC7D4.10.1:exon:1;Parent=SPAC7D4.10.1;product=V-type ATPase V1 subunit H;extra_copy_number=0
+I	GSAman	CDS	2633039	2633048	.	-	1	ID=SPAC7D4.10.1:CDS:6;Parent=SPAC7D4.10.1;product=V-type ATPase V1 subunit H;extra_copy_number=0
+I	GSAman	CDS	2633103	2634047	.	-	1	ID=SPAC7D4.10.1:CDS:5;Parent=SPAC7D4.10.1;product=V-type ATPase V1 subunit H;extra_copy_number=0
+I	GSAman	CDS	2634190	2634253	.	-	2	ID=SPAC7D4.10.1:CDS:4;Parent=SPAC7D4.10.1;product=V-type ATPase V1 subunit H;extra_copy_number=0
+I	GSAman	CDS	2634304	2634406	.	-	0	ID=SPAC7D4.10.1:CDS:3;Parent=SPAC7D4.10.1;product=V-type ATPase V1 subunit H;extra_copy_number=0
+I	GSAman	CDS	2634460	2634648	.	-	0	ID=SPAC7D4.10.1:CDS:2;Parent=SPAC7D4.10.1;product=V-type ATPase V1 subunit H;extra_copy_number=0
+I	GSAman	CDS	2634697	2634723	.	-	0	ID=SPAC7D4.10.1:CDS:1;Parent=SPAC7D4.10.1;product=V-type ATPase V1 subunit H;extra_copy_number=0
+I	Liftoff	gene	2635194	2636018	.	+	.	ID=SPAC7D4.09c;Name=dfg10;characterisation_status=biological role inferred;uniprot=O14264;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC7D4.09c_0
+I	Liftoff	mRNA	2635194	2636018	.	+	.	ID=SPAC7D4.09c.1;Parent=SPAC7D4.09c;product=ER polyprenol reductase Dfg10;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2635194	2636018	.	+	.	ID=SPAC7D4.09c.1:exon:1;Parent=SPAC7D4.09c.1;product=ER polyprenol reductase Dfg10;extra_copy_number=0
+I	Liftoff	CDS	2635194	2636018	.	+	0	ID=SPAC7D4.09c.1:CDS:1;Parent=SPAC7D4.09c.1;product=ER polyprenol reductase Dfg10;extra_copy_number=0
+I	Liftoff	gene	2636468	2636566	.	-	.	ID=SPAC7D4.15c;Name=ost4;characterisation_status=biological role inferred;uniprot=Q96VG2;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC7D4.15c_0
+I	Liftoff	mRNA	2636468	2636566	.	-	.	ID=SPAC7D4.15c.1;Parent=SPAC7D4.15c;product=oligosaccharyltransferase complex subunit, Ost4;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2636468	2636566	.	-	.	ID=SPAC7D4.15c.1:exon:1;Parent=SPAC7D4.15c.1;product=oligosaccharyltransferase complex subunit, Ost4;extra_copy_number=0
+I	Liftoff	CDS	2636468	2636566	.	-	0	ID=SPAC7D4.15c.1:CDS:1;Parent=SPAC7D4.15c.1;product=oligosaccharyltransferase complex subunit, Ost4;extra_copy_number=0

@@ -1,0 +1,24 @@
+I	Liftoff	gene	1271868	1272575	.	+	.	ID=SPAC56E4.07;characterisation_status=conserved unknown;uniprot=O14195;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC56E4.07_0;Name=SPAC56E4.07
+I	Liftoff	mRNA	1271868	1272575	.	+	.	ID=SPAC56E4.07.1;Parent=SPAC56E4.07;product=N-acetyltransferase;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPAC56E4.07
+I	Liftoff	exon	1271868	1272575	.	+	.	ID=SPAC56E4.07.1:exon:1;Parent=SPAC56E4.07.1;product=N-acetyltransferase;extra_copy_number=0;Name=SPAC56E4.07
+I	Liftoff	CDS	1271868	1272575	.	+	0	ID=SPAC56E4.07.1:CDS:1;Parent=SPAC56E4.07.1;product=N-acetyltransferase;extra_copy_number=0;Name=SPAC56E4.07
+I	Liftoff	gene	1273476	1275263	.	-	.	ID=SPAC1420.01c;Name=mks1;characterisation_status=biological role inferred;uniprot=Q9UTM5;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1420.01c_0
+I	Liftoff	mRNA	1273476	1275263	.	-	.	ID=SPAC1420.01c.1;Parent=SPAC1420.01c;product=GATA-like domain protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=mks1
+I	Liftoff	exon	1273476	1275112	.	-	.	ID=SPAC1420.01c.1:exon:2;Parent=SPAC1420.01c.1;product=GATA-like domain protein;extra_copy_number=0;Name=mks1
+I	Liftoff	exon	1275158	1275263	.	-	.	ID=SPAC1420.01c.1:exon:1;Parent=SPAC1420.01c.1;product=GATA-like domain protein;extra_copy_number=0;Name=mks1
+I	Liftoff	CDS	1273476	1275112	.	-	2	ID=SPAC1420.01c.1:CDS:2;Parent=SPAC1420.01c.1;product=GATA-like domain protein;extra_copy_number=0;Name=mks1
+I	Liftoff	CDS	1275158	1275263	.	-	0	ID=SPAC1420.01c.1:CDS:1;Parent=SPAC1420.01c.1;product=GATA-like domain protein;extra_copy_number=0;Name=mks1
+I	TBtools	gene	1276405	1278054	.	-	.	ID=SPAC1420.02c;Name=cct5;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1420.02c_0
+I	GSAman	mRNA	1276405	1278054	.	-	.	ID=SPAC1420.02c.1;Parent=SPAC1420.02c;product=chaperonin-containing T-complex epsilon subunit Cct5;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=cct5
+I	GSAman	exon	1276405	1278054	.	-	.	ID=SPAC1420.02c.1:exon:1;Parent=SPAC1420.02c.1;product=chaperonin-containing T-complex epsilon subunit Cct5;extra_copy_number=0;Name=cct5
+I	GSAman	CDS	1276405	1278054	.	-	0	ID=SPAC1420.02c.1:CDS:1;Parent=SPAC1420.02c.1;product=chaperonin-containing T-complex epsilon subunit Cct5;extra_copy_number=0;Name=cct5
+I	Liftoff	gene	1278772	1280150	.	+	.	ID=SPAC1420.03;Name=rpn501;characterisation_status=biological role published;uniprot=P0CU17;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1420.03_0
+I	Liftoff	mRNA	1278772	1280150	.	+	.	ID=SPAC1420.03.1;Parent=SPAC1420.03;product=19S proteasome regulatory subunit Rpn501;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=rpn501
+I	Liftoff	exon	1278772	1278855	.	+	.	ID=SPAC1420.03.1:exon:1;Parent=SPAC1420.03.1;product=19S proteasome regulatory subunit Rpn501;extra_copy_number=0;Name=rpn501
+I	Liftoff	exon	1278903	1280150	.	+	.	ID=SPAC1420.03.1:exon:2;Parent=SPAC1420.03.1;product=19S proteasome regulatory subunit Rpn501;extra_copy_number=0;Name=rpn501
+I	Liftoff	CDS	1278772	1278855	.	+	0	ID=SPAC1420.03.1:CDS:1;Parent=SPAC1420.03.1;product=19S proteasome regulatory subunit Rpn501;extra_copy_number=0;Name=rpn501
+I	Liftoff	CDS	1278903	1280150	.	+	0	ID=SPAC1420.03.1:CDS:2;Parent=SPAC1420.03.1;product=19S proteasome regulatory subunit Rpn501;extra_copy_number=0;Name=rpn501
+I	Liftoff	gene	1280408	1282669	.	-	.	ID=SPAC1420.04c;Name=cox1101;characterisation_status=biological role published;uniprot=Q9UTM2;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1420.04c_0
+I	Liftoff	mRNA	1280408	1282669	.	-	.	ID=SPAC1420.04c.1;Parent=SPAC1420.04c;product=cytochrome c oxidase copper chaperone Cox1101/ mitochondrial ribosome assembly protein Rsm22 fusion protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=cox1101
+I	Liftoff	exon	1280408	1282669	.	-	.	ID=SPAC1420.04c.1:exon:1;Parent=SPAC1420.04c.1;product=cytochrome c oxidase copper chaperone Cox1101/ mitochondrial ribosome assembly protein Rsm22 fusion protein;extra_copy_number=0;Name=cox1101
+I	Liftoff	CDS	1280408	1282669	.	-	0	ID=SPAC1420.04c.1:CDS:1;Parent=SPAC1420.04c.1;product=cytochrome c oxidase copper chaperone Cox1101/ mitochondrial ribosome assembly protein Rsm22 fusion protein;extra_copy_number=0;Name=cox1101

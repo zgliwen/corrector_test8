@@ -1,0 +1,20 @@
+II	Liftoff	gene	62999	64548	.	+	.	ID=SPBC1348.11;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPBC1348.11_0;Name=SPBC1348.11
+II	Liftoff	pseudogenic_transcript	62999	64548	.	+	.	ID=SPBC1348.11.1;Parent=SPBC1348.11;product=membrane transporter, pseudogene;matches_ref_protein=True;valid_ORF=False;missing_stop_codon=True;extra_copy_number=0;Name=SPBC1348.11
+II	Liftoff	exon	62999	64548	.	+	.	ID=SPBC1348.11.1:exon:1;Parent=SPBC1348.11.1;product=membrane transporter, pseudogene;extra_copy_number=0;Name=SPBC1348.11
+II	Liftoff	CDS	62999	64548	.	+	0	ID=SPBC1348.11.1:CDS:1;Parent=SPBC1348.11.1;product=membrane transporter, pseudogene;extra_copy_number=0;Name=SPBC1348.11
+II	TBtools	gene	64995	66669	.	+	.	ID=SPBC1348.12;characterisation_status=biological role inferred;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1348.12_0;Name=SPBC1348.12
+II	GSAman	pseudogenic_transcript	64995	66669	.	+	.	ID=SPBC1348.12.1;Parent=SPBC1348.12;product=DNA-binding transcription factor;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=SPBC1348.12
+II	GSAman	exon	64995	66669	.	+	.	ID=SPBC1348.12.1:exon:1;Parent=SPBC1348.12.1;product=DNA-binding transcription factor;extra_copy_number=0;Name=SPBC1348.12
+II	GSAman	CDS	64995	66669	.	+	0	ID=SPBC1348.12.1:CDS:1;Parent=SPBC1348.12.1;product=DNA-binding transcription factor;extra_copy_number=0;Name=SPBC1348.12
+II	TBtools	gene	68355	70007	.	-	.	ID=SPBC1348.14c;Name=ght7;characterisation_status=biological role published;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1348.14c_0
+II	GSAman	pseudogenic_transcript	68355	70007	.	-	.	ID=SPBC1348.14c.1;Parent=SPBC1348.14c;product=plasma membrane hexose transmembrane transporter Ght7;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=ght7
+II	GSAman	exon	68355	70007	.	-	.	ID=SPBC1348.14c.1:exon:1;Parent=SPBC1348.14c.1;product=plasma membrane hexose transmembrane transporter Ght7;extra_copy_number=0;Name=ght7
+II	GSAman	CDS	68355	70007	.	-	0	ID=SPBC1348.14c.1:CDS:1;Parent=SPBC1348.14c.1;product=plasma membrane hexose transmembrane transporter Ght7;extra_copy_number=0;Name=ght7
+II	Liftoff	gene	74578	76599	.	-	.	ID=SPBPB8B6.02c;characterisation_status=biological role inferred;uniprot=Q8TFG0;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB8B6.02c_0;Name=SPBPB8B6.02c
+II	Liftoff	mRNA	74578	76599	.	-	.	ID=SPBPB8B6.02c.1;Parent=SPBPB8B6.02c;product=plasma membrane urea transmembrane transporter;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPBPB8B6.02c
+II	Liftoff	exon	74578	76599	.	-	.	ID=SPBPB8B6.02c.1:exon:1;Parent=SPBPB8B6.02c.1;product=plasma membrane urea transmembrane transporter;extra_copy_number=0;Name=SPBPB8B6.02c
+II	Liftoff	CDS	74578	76599	.	-	0	ID=SPBPB8B6.02c.1:CDS:1;Parent=SPBPB8B6.02c.1;product=plasma membrane urea transmembrane transporter;extra_copy_number=0;Name=SPBPB8B6.02c
+II	Liftoff	gene	77196	78839	.	+	.	ID=SPBPB8B6.03;Name=fah1;characterisation_status=biological role inferred;uniprot=Q8TFF9;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB8B6.03_0
+II	Liftoff	mRNA	77196	78839	.	+	.	ID=SPBPB8B6.03.1;Parent=SPBPB8B6.03;product=fatty acid amide hydrolase Fah1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=fah1
+II	Liftoff	exon	77196	78839	.	+	.	ID=SPBPB8B6.03.1:exon:1;Parent=SPBPB8B6.03.1;product=fatty acid amide hydrolase Fah1;extra_copy_number=0;Name=fah1
+II	Liftoff	CDS	77196	78839	.	+	0	ID=SPBPB8B6.03.1:CDS:1;Parent=SPBPB8B6.03.1;product=fatty acid amide hydrolase Fah1;extra_copy_number=0;Name=fah1

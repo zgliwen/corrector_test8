@@ -1,0 +1,42 @@
+I	Liftoff	gene	4628143	4631928	.	+	.	ID=SPAC1093.01;Name=ppr5;characterisation_status=biological role published;uniprot=Q10451;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1093.01_0
+I	Liftoff	mRNA	4628143	4631928	.	+	.	ID=SPAC1093.01.1;Parent=SPAC1093.01;product=mitochondrial PPR repeat protein Ppr5;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	4628143	4631928	.	+	.	ID=SPAC1093.01.1:exon:1;Parent=SPAC1093.01.1;product=mitochondrial PPR repeat protein Ppr5;extra_copy_number=0
+I	Liftoff	CDS	4628143	4631928	.	+	0	ID=SPAC1093.01.1:CDS:1;Parent=SPAC1093.01.1;product=mitochondrial PPR repeat protein Ppr5;extra_copy_number=0
+I	Liftoff	gene	4632642	4633337	.	+	.	ID=SPAC1093.02;Name=pdx3;characterisation_status=biological role inferred;uniprot=Q9UTQ1;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1093.02_0
+I	Liftoff	mRNA	4632642	4633337	.	+	.	ID=SPAC1093.02.1;Parent=SPAC1093.02;product=pyridoxamine 5'-phosphate oxidase Pdx3;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	4632642	4633337	.	+	.	ID=SPAC1093.02.1:exon:1;Parent=SPAC1093.02.1;product=pyridoxamine 5'-phosphate oxidase Pdx3;extra_copy_number=0
+I	Liftoff	CDS	4632642	4633337	.	+	0	ID=SPAC1093.02.1:CDS:1;Parent=SPAC1093.02.1;product=pyridoxamine 5'-phosphate oxidase Pdx3;extra_copy_number=0
+I	Liftoff	gene	4634138	4636842	.	+	.	ID=SPAC1093.03;Name=fig4;characterisation_status=biological role inferred;uniprot=Q7Z9H9;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1093.03_0
+I	Liftoff	mRNA	4634138	4636842	.	+	.	ID=SPAC1093.03.1;Parent=SPAC1093.03;product=inositol polyphosphate phosphatase Fig4;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	4634138	4634197	.	+	.	ID=SPAC1093.03.1:exon:1;Parent=SPAC1093.03.1;product=inositol polyphosphate phosphatase Fig4;extra_copy_number=0
+I	Liftoff	exon	4634234	4634592	.	+	.	ID=SPAC1093.03.1:exon:2;Parent=SPAC1093.03.1;product=inositol polyphosphate phosphatase Fig4;extra_copy_number=0
+I	Liftoff	exon	4634663	4634889	.	+	.	ID=SPAC1093.03.1:exon:3;Parent=SPAC1093.03.1;product=inositol polyphosphate phosphatase Fig4;extra_copy_number=0
+I	Liftoff	exon	4634949	4635465	.	+	.	ID=SPAC1093.03.1:exon:4;Parent=SPAC1093.03.1;product=inositol polyphosphate phosphatase Fig4;extra_copy_number=0
+I	Liftoff	exon	4635507	4636842	.	+	.	ID=SPAC1093.03.1:exon:5;Parent=SPAC1093.03.1;product=inositol polyphosphate phosphatase Fig4;extra_copy_number=0
+I	Liftoff	CDS	4634138	4634197	.	+	0	ID=SPAC1093.03.1:CDS:1;Parent=SPAC1093.03.1;product=inositol polyphosphate phosphatase Fig4;extra_copy_number=0
+I	Liftoff	CDS	4634234	4634592	.	+	0	ID=SPAC1093.03.1:CDS:2;Parent=SPAC1093.03.1;product=inositol polyphosphate phosphatase Fig4;extra_copy_number=0
+I	Liftoff	CDS	4634663	4634889	.	+	1	ID=SPAC1093.03.1:CDS:3;Parent=SPAC1093.03.1;product=inositol polyphosphate phosphatase Fig4;extra_copy_number=0
+I	Liftoff	CDS	4634949	4635465	.	+	2	ID=SPAC1093.03.1:CDS:4;Parent=SPAC1093.03.1;product=inositol polyphosphate phosphatase Fig4;extra_copy_number=0
+I	Liftoff	CDS	4635507	4636842	.	+	1	ID=SPAC1093.03.1:CDS:5;Parent=SPAC1093.03.1;product=inositol polyphosphate phosphatase Fig4;extra_copy_number=0
+I	TBtools	gene	4636973	4638753	.	-	.	ID=SPAC1093.04c;Name=cca1;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1093.04c_0
+I	GSAman	mRNA	4636973	4638753	.	-	.	ID=SPAC1093.04c.1;Parent=SPAC1093.04c;product=CTP 3'-tRNA nucleotidyltransferase Cca1;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+I	GSAman	exon	4636973	4637134	.	-	.	ID=SPAC1093.04c.1:exon:4;Parent=SPAC1093.04c.1;product=CTP 3'-tRNA nucleotidyltransferase Cca1;extra_copy_number=0
+I	GSAman	exon	4637179	4637792	.	-	.	ID=SPAC1093.04c.1:exon:3;Parent=SPAC1093.04c.1;product=CTP 3'-tRNA nucleotidyltransferase Cca1;extra_copy_number=0
+I	GSAman	exon	4637864	4638446	.	-	.	ID=SPAC1093.04c.1:exon:2;Parent=SPAC1093.04c.1;product=CTP 3'-tRNA nucleotidyltransferase Cca1;extra_copy_number=0
+I	GSAman	exon	4638508	4638753	.	-	.	ID=SPAC1093.04c.1:exon:1;Parent=SPAC1093.04c.1;product=CTP 3'-tRNA nucleotidyltransferase Cca1;extra_copy_number=0
+I	GSAman	CDS	4636973	4637134	.	-	0	ID=SPAC1093.04c.1:CDS:4;Parent=SPAC1093.04c.1;product=CTP 3'-tRNA nucleotidyltransferase Cca1;extra_copy_number=0
+I	GSAman	CDS	4637179	4637792	.	-	2	ID=SPAC1093.04c.1:CDS:3;Parent=SPAC1093.04c.1;product=CTP 3'-tRNA nucleotidyltransferase Cca1;extra_copy_number=0
+I	GSAman	CDS	4637864	4638446	.	-	0	ID=SPAC1093.04c.1:CDS:2;Parent=SPAC1093.04c.1;product=CTP 3'-tRNA nucleotidyltransferase Cca1;extra_copy_number=0
+I	GSAman	CDS	4638508	4638753	.	-	0	ID=SPAC1093.04c.1:CDS:1;Parent=SPAC1093.04c.1;product=CTP 3'-tRNA nucleotidyltransferase Cca1;extra_copy_number=0
+I	Liftoff	gene	4640204	4642411	.	+	.	ID=SPAC1093.05;Name=hca4;characterisation_status=biological role inferred;uniprot=Q9UTP9;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1093.05_0
+I	Liftoff	mRNA	4640204	4642411	.	+	.	ID=SPAC1093.05.1;Parent=SPAC1093.05;product=ATP-dependent RNA helicase Hca4;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	4640204	4642411	.	+	.	ID=SPAC1093.05.1:exon:1;Parent=SPAC1093.05.1;product=ATP-dependent RNA helicase Hca4;extra_copy_number=0
+I	Liftoff	CDS	4640204	4642411	.	+	0	ID=SPAC1093.05.1:CDS:1;Parent=SPAC1093.05.1;product=ATP-dependent RNA helicase Hca4;extra_copy_number=0
+I	Liftoff	gene	4642677	4655267	.	-	.	ID=SPAC1093.06c;Name=dhc1;characterisation_status=biological role published;uniprot=O13290;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1093.06c_0
+I	Liftoff	mRNA	4642677	4655267	.	-	.	ID=SPAC1093.06c.1;Parent=SPAC1093.06c;product=dynein heavy chain, minus-end directed microtubule motor Dhc1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	4642677	4655267	.	-	.	ID=SPAC1093.06c.1:exon:1;Parent=SPAC1093.06c.1;product=dynein heavy chain, minus-end directed microtubule motor Dhc1;extra_copy_number=0
+I	Liftoff	CDS	4642677	4655267	.	-	0	ID=SPAC1093.06c.1:CDS:1;Parent=SPAC1093.06c.1;product=dynein heavy chain, minus-end directed microtubule motor Dhc1;extra_copy_number=0
+I	Liftoff	gene	4656258	4657214	.	+	.	ID=SPAC30C2.02;Name=mmd1;characterisation_status=biological role published;uniprot=Q9P6K9;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC30C2.02_0
+I	Liftoff	mRNA	4656258	4657214	.	+	.	ID=SPAC30C2.02.1;Parent=SPAC30C2.02;product=eIF-5A-deoxyhypusine hydroxylase;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	4656258	4657214	.	+	.	ID=SPAC30C2.02.1:exon:1;Parent=SPAC30C2.02.1;product=eIF-5A-deoxyhypusine hydroxylase;extra_copy_number=0
+I	Liftoff	CDS	4656258	4657214	.	+	0	ID=SPAC30C2.02.1:CDS:1;Parent=SPAC30C2.02.1;product=eIF-5A-deoxyhypusine hydroxylase;extra_copy_number=0

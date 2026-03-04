@@ -1,0 +1,21 @@
+III	Liftoff	gene	2367507	2371507	.	-	.	ID=SPCC1494.11c;Name=Tf2-13;characterisation_status=transposon;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPCC1494.11c_0
+III	Liftoff	exon	2367507	2371507	.	-	.	ID=SPCC1494.11c.1:exon:1;Parent=SPCC1494.11c.1;product=retrotransposable element/transposon Tf2-type;extra_copy_number=0
+III	Liftoff	CDS	2367507	2371507	.	-	0	ID=SPCC1494.11c.1:CDS:1;Parent=SPCC1494.11c.1;product=retrotransposable element/transposon Tf2-type;extra_copy_number=0
+III	Liftoff	gene	2372359	2373837	.	+	.	ID=SPCC1494.03;Name=arz1;characterisation_status=biological role inferred;uniprot=O60077;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC1494.03_0
+III	Liftoff	mRNA	2372359	2373837	.	+	.	ID=SPCC1494.03.1;Parent=SPCC1494.03;product=human RAP1 ortholog, GTPase exchange factor, Zfs1 target number 1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+III	Liftoff	exon	2372359	2373837	.	+	.	ID=SPCC1494.03.1:exon:1;Parent=SPCC1494.03.1;product=human RAP1 ortholog, GTPase exchange factor, Zfs1 target number 1;extra_copy_number=0
+III	Liftoff	CDS	2372359	2373837	.	+	0	ID=SPCC1494.03.1:CDS:1;Parent=SPCC1494.03.1;product=human RAP1 ortholog, GTPase exchange factor, Zfs1 target number 1;extra_copy_number=0
+III	TBtools	gene	2374341	2375756	.	-	.	ID=SPCC1494.04c;Name=tyr1;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC1494.04c_0
+III	GSAman	mRNA	2374341	2375756	.	-	.	ID=SPCC1494.04c.1;Parent=SPCC1494.04c;product=prephenate dehydrogenase Tyr1;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+III	GSAman	exon	2374341	2375550	.	-	.	ID=SPCC1494.04c.1:exon:2;Parent=SPCC1494.04c.1;product=prephenate dehydrogenase Tyr1;extra_copy_number=0
+III	GSAman	exon	2375650	2375756	.	-	.	ID=SPCC1494.04c.1:exon:1;Parent=SPCC1494.04c.1;product=prephenate dehydrogenase Tyr1;extra_copy_number=0
+III	GSAman	CDS	2374341	2375550	.	-	1	ID=SPCC1494.04c.1:CDS:2;Parent=SPCC1494.04c.1;product=prephenate dehydrogenase Tyr1;extra_copy_number=0
+III	GSAman	CDS	2375650	2375756	.	-	0	ID=SPCC1494.04c.1:CDS:1;Parent=SPCC1494.04c.1;product=prephenate dehydrogenase Tyr1;extra_copy_number=0
+III	Liftoff	gene	2376655	2379594	.	-	.	ID=SPCC1494.05c;Name=ubp12;characterisation_status=biological role published;uniprot=O60079;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC1494.05c_0
+III	Liftoff	mRNA	2376655	2379594	.	-	.	ID=SPCC1494.05c.1;Parent=SPCC1494.05c;product=CSN-associated deubiquitinating enzyme Ubp12;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+III	Liftoff	exon	2376655	2379594	.	-	.	ID=SPCC1494.05c.1:exon:1;Parent=SPCC1494.05c.1;product=CSN-associated deubiquitinating enzyme Ubp12;extra_copy_number=0
+III	Liftoff	CDS	2376655	2379594	.	-	0	ID=SPCC1494.05c.1:CDS:1;Parent=SPCC1494.05c.1;product=CSN-associated deubiquitinating enzyme Ubp12;extra_copy_number=0
+III	Liftoff	gene	2380116	2381903	.	-	.	ID=SPCC1494.06c;Name=dbp9;characterisation_status=biological role inferred;uniprot=O60080;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC1494.06c_0
+III	Liftoff	mRNA	2380116	2381903	.	-	.	ID=SPCC1494.06c.1;Parent=SPCC1494.06c;product=ATP-dependent RNA helicase Dbp9;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+III	Liftoff	exon	2380116	2381903	.	-	.	ID=SPCC1494.06c.1:exon:1;Parent=SPCC1494.06c.1;product=ATP-dependent RNA helicase Dbp9;extra_copy_number=0
+III	Liftoff	CDS	2380116	2381903	.	-	0	ID=SPCC1494.06c.1:CDS:1;Parent=SPCC1494.06c.1;product=ATP-dependent RNA helicase Dbp9;extra_copy_number=0

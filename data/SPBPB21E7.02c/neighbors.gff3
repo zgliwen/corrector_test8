@@ -1,0 +1,26 @@
+II	Liftoff	gene	85618	86553	.	-	.	ID=SPBPB8B6.06c;Name=fex2;characterisation_status=biological role published;uniprot=P0CU20;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB8B6.06c_0
+II	Liftoff	mRNA	85618	86553	.	-	.	ID=SPBPB8B6.06c.1;Parent=SPBPB8B6.06c;product=plasma membrane fluoride export channel Fex2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=fex2
+II	Liftoff	exon	85618	86553	.	-	.	ID=SPBPB8B6.06c.1:exon:1;Parent=SPBPB8B6.06c.1;product=plasma membrane fluoride export channel Fex2;extra_copy_number=0;Name=fex2
+II	Liftoff	CDS	85618	86553	.	-	0	ID=SPBPB8B6.06c.1:CDS:1;Parent=SPBPB8B6.06c.1;product=plasma membrane fluoride export channel Fex2;extra_copy_number=0;Name=fex2
+II	Liftoff	gene	88092	89414	.	-	.	ID=SPBPB21E7.01c;Name=eno102;characterisation_status=biological role inferred;uniprot=Q8NKC2;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB21E7.01c_0
+II	Liftoff	mRNA	88092	89414	.	-	.	ID=SPBPB21E7.01c.1;Parent=SPBPB21E7.01c;product=enolase;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=eno102
+II	Liftoff	exon	88092	89414	.	-	.	ID=SPBPB21E7.01c.1:exon:1;Parent=SPBPB21E7.01c.1;product=enolase;extra_copy_number=0;Name=eno102
+II	Liftoff	CDS	88092	89414	.	-	0	ID=SPBPB21E7.01c.1:CDS:1;Parent=SPBPB21E7.01c.1;product=enolase;extra_copy_number=0;Name=eno102
+II	Liftoff	gene	90321	90973	.	-	.	ID=SPBPB21E7.02c;characterisation_status=conserved unknown;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPBPB21E7.02c_0;Name=SPBPB21E7.02c
+II	Liftoff	pseudogenic_transcript	90321	90973	.	-	.	ID=SPBPB21E7.02c.1;Parent=SPBPB21E7.02c;product=phosphoglycerate mutase/6-phosphofructo-2-kinase family;matches_ref_protein=True;valid_ORF=False;missing_stop_codon=True;extra_copy_number=0;Name=SPBPB21E7.02c
+II	Liftoff	exon	90321	90973	.	-	.	ID=SPBPB21E7.02c.1:exon:1;Parent=SPBPB21E7.02c.1;product=phosphoglycerate mutase/6-phosphofructo-2-kinase family;extra_copy_number=0;Name=SPBPB21E7.02c
+II	Liftoff	CDS	90321	90973	.	-	0	ID=SPBPB21E7.02c.1:CDS:1;Parent=SPBPB21E7.02c.1;product=phosphoglycerate mutase/6-phosphofructo-2-kinase family;extra_copy_number=0;Name=SPBPB21E7.02c
+II	Liftoff	gene	91264	91623	.	+	.	ID=SPBPB21E7.10;characterisation_status=Schizosaccharomyces specific protein, uncharacterized;uniprot=G2TRR8;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB21E7.10_0;Name=SPBPB21E7.10
+II	Liftoff	mRNA	91264	91623	.	+	.	ID=SPBPB21E7.10.1;Parent=SPBPB21E7.10;product=Schizosaccharomyces specific protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPBPB21E7.10
+II	Liftoff	exon	91264	91294	.	+	.	ID=SPBPB21E7.10.1:exon:1;Parent=SPBPB21E7.10.1;product=Schizosaccharomyces specific protein;extra_copy_number=0;Name=SPBPB21E7.10
+II	Liftoff	exon	91400	91623	.	+	.	ID=SPBPB21E7.10.1:exon:2;Parent=SPBPB21E7.10.1;product=Schizosaccharomyces specific protein;extra_copy_number=0;Name=SPBPB21E7.10
+II	Liftoff	CDS	91264	91294	.	+	0	ID=SPBPB21E7.10.1:CDS:1;Parent=SPBPB21E7.10.1;product=Schizosaccharomyces specific protein;extra_copy_number=0;Name=SPBPB21E7.10
+II	Liftoff	CDS	91400	91623	.	+	2	ID=SPBPB21E7.10.1:CDS:2;Parent=SPBPB21E7.10.1;product=Schizosaccharomyces specific protein;extra_copy_number=0;Name=SPBPB21E7.10
+II	TBtools	gene	92024	92719	.	-	.	ID=SPBPB21E7.11;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB21E7.11_0;Name=SPBPB21E7.11
+II	GSAman	mRNA	92024	92719	.	-	.	ID=SPBPB21E7.11.1;Parent=SPBPB21E7.11;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=SPBPB21E7.11
+II	GSAman	exon	92024	92217	.	-	.	ID=SPBPB21E7.11.1:exon:3;Parent=SPBPB21E7.11.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPBPB21E7.11
+II	GSAman	exon	92366	92653	.	-	.	ID=SPBPB21E7.11.1:exon:2;Parent=SPBPB21E7.11.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPBPB21E7.11
+II	GSAman	exon	92716	92724	.	-	.	ID=SPBPB21E7.11.1:exon:1;Parent=SPBPB21E7.11.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPBPB21E7.11
+II	GSAman	CDS	92024	92217	.	-	2	ID=SPBPB21E7.11.1:CDS:3;Parent=SPBPB21E7.11.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPBPB21E7.11
+II	GSAman	CDS	92366	92653	.	-	2	ID=SPBPB21E7.11.1:CDS:2;Parent=SPBPB21E7.11.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPBPB21E7.11
+II	GSAman	CDS	92716	92719	.	-	0	ID=SPBPB21E7.11.1:CDS:1;Parent=SPBPB21E7.11.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPBPB21E7.11

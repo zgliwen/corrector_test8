@@ -1,0 +1,22 @@
+II	Liftoff	gene	43339	44796	.	+	.	ID=SPBC1348.05;characterisation_status=biological role inferred;uniprot=Q9P3V5;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1348.05_0;Name=SPBC1348.05
+II	Liftoff	mRNA	43339	44796	.	+	.	ID=SPBC1348.05.1;Parent=SPBC1348.05;product=transmembrane transporter;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPBC1348.05
+II	Liftoff	exon	43339	44796	.	+	.	ID=SPBC1348.05.1:exon:1;Parent=SPBC1348.05.1;product=transmembrane transporter;extra_copy_number=0;Name=SPBC1348.05
+II	Liftoff	CDS	43339	44796	.	+	0	ID=SPBC1348.05.1:CDS:1;Parent=SPBC1348.05.1;product=transmembrane transporter;extra_copy_number=0;Name=SPBC1348.05
+II	Liftoff	gene	45749	46360	.	-	.	ID=SPBC1348.06c;characterisation_status=conserved unknown;uniprot=P0CU13;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1348.06c_0;Name=SPBC1348.06c
+II	Liftoff	mRNA	45749	46360	.	-	.	ID=SPBC1348.06c.1;Parent=SPBC1348.06c;product=Velum formation protein 1-like conserved fungal family;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPBC1348.06c
+II	Liftoff	exon	45749	46360	.	-	.	ID=SPBC1348.06c.1:exon:1;Parent=SPBC1348.06c.1;product=Velum formation protein 1-like conserved fungal family;extra_copy_number=0;Name=SPBC1348.06c
+II	Liftoff	CDS	45749	46360	.	-	0	ID=SPBC1348.06c.1:CDS:1;Parent=SPBC1348.06c.1;product=Velum formation protein 1-like conserved fungal family;extra_copy_number=0;Name=SPBC1348.06c
+II	TBtools	gene	49348	50151	.	+	.	ID=SPBC1348.07;Name=wdk7;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1348.07_0
+II	GSAman	pseudogenic_transcript	49348	50151	.	+	.	ID=SPBC1348.07.1;Parent=SPBC1348.07;product=S. pombe specific DUF999 family protein 6;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=wdk7
+II	GSAman	exon	49348	49826	.	+	.	ID=SPBC1348.07.1:exon:1;Parent=SPBC1348.07.1;product=S. pombe specific DUF999 family protein 6;extra_copy_number=0;Name=wdk7
+II	GSAman	exon	49877	50151	.	+	.	ID=SPBC1348.07.1:exon:2;Parent=SPBC1348.07.1;product=S. pombe specific DUF999 family protein 6;extra_copy_number=0;Name=wdk7
+II	GSAman	CDS	49348	49826	.	+	0	ID=SPBC1348.07.1:CDS:1;Parent=SPBC1348.07.1;product=S. pombe specific DUF999 family protein 6;extra_copy_number=0;Name=wdk7
+II	GSAman	CDS	49877	50151	.	+	1	ID=SPBC1348.07.1:CDS:2;Parent=SPBC1348.07.1;product=S. pombe specific DUF999 family protein 6;extra_copy_number=0;Name=wdk7
+II	Liftoff	gene	52047	53297	.	-	.	ID=SPBC1348.08c;Name=pfl11;characterisation_status=biological role inferred;uniprot=P0CU04;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1348.08c_0
+II	Liftoff	mRNA	52047	53297	.	-	.	ID=SPBC1348.08c.1;Parent=SPBC1348.08c;product=cell surface glycoprotein, adhesion molecule Pfl11;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=pfl11
+II	Liftoff	exon	52047	53297	.	-	.	ID=SPBC1348.08c.1:exon:1;Parent=SPBC1348.08c.1;product=cell surface glycoprotein, adhesion molecule Pfl11;extra_copy_number=0;Name=pfl11
+II	Liftoff	CDS	52047	53297	.	-	0	ID=SPBC1348.08c.1:CDS:1;Parent=SPBC1348.08c.1;product=cell surface glycoprotein, adhesion molecule Pfl11;extra_copy_number=0;Name=pfl11
+II	Liftoff	gene	54684	55394	.	+	.	ID=SPBC1348.09;characterisation_status=conserved unknown;uniprot=P0CU01;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1348.09_0;Name=SPBC1348.09
+II	Liftoff	mRNA	54684	55394	.	+	.	ID=SPBC1348.09.1;Parent=SPBC1348.09;product=short chain dehydrogenase, implicated in cellular detoxification;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPBC1348.09
+II	Liftoff	exon	54684	55394	.	+	.	ID=SPBC1348.09.1:exon:1;Parent=SPBC1348.09.1;product=short chain dehydrogenase, implicated in cellular detoxification;extra_copy_number=0;Name=SPBC1348.09
+II	Liftoff	CDS	54684	55394	.	+	0	ID=SPBC1348.09.1:CDS:1;Parent=SPBC1348.09.1;product=short chain dehydrogenase, implicated in cellular detoxification;extra_copy_number=0;Name=SPBC1348.09

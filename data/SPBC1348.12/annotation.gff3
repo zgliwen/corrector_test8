@@ -1,0 +1,27 @@
+II	Liftoff	gene	54684	55394	.	+	.	ID=SPBC1348.09;characterisation_status=conserved unknown;uniprot=P0CU01;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1348.09_0
+II	Liftoff	mRNA	54684	55394	.	+	.	ID=SPBC1348.09.1;Parent=SPBC1348.09;product=short chain dehydrogenase, implicated in cellular detoxification;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	54684	55394	.	+	.	ID=SPBC1348.09.1:exon:1;Parent=SPBC1348.09.1;product=short chain dehydrogenase, implicated in cellular detoxification;extra_copy_number=0
+II	Liftoff	CDS	54684	55394	.	+	0	ID=SPBC1348.09.1:CDS:1;Parent=SPBC1348.09.1;product=short chain dehydrogenase, implicated in cellular detoxification;extra_copy_number=0
+II	Liftoff	gene	56055	58140	.	-	.	ID=SPBC1348.10c;characterisation_status=biological role inferred;uniprot=P0CU03;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1348.10c_0
+II	Liftoff	mRNA	56055	58140	.	-	.	ID=SPBC1348.10c.1;Parent=SPBC1348.10c;product=extracellular phospholipase;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	56055	56123	.	-	.	ID=SPBC1348.10c.1:exon:2;Parent=SPBC1348.10c.1;product=extracellular phospholipase;extra_copy_number=0
+II	Liftoff	exon	56188	58140	.	-	.	ID=SPBC1348.10c.1:exon:1;Parent=SPBC1348.10c.1;product=extracellular phospholipase;extra_copy_number=0
+II	Liftoff	CDS	56055	56123	.	-	0	ID=SPBC1348.10c.1:CDS:2;Parent=SPBC1348.10c.1;product=extracellular phospholipase;extra_copy_number=0
+II	Liftoff	CDS	56188	58140	.	-	0	ID=SPBC1348.10c.1:CDS:1;Parent=SPBC1348.10c.1;product=extracellular phospholipase;extra_copy_number=0
+II	Liftoff	gene	62999	64548	.	+	.	ID=SPBC1348.11;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPBC1348.11_0
+II	Liftoff	exon	62999	64548	.	+	.	ID=SPBC1348.11.1:exon:1;Parent=SPBC1348.11.1;product=membrane transporter, pseudogene;extra_copy_number=0
+II	Liftoff	CDS	62999	64548	.	+	0	ID=SPBC1348.11.1:CDS:1;Parent=SPBC1348.11.1;product=membrane transporter, pseudogene;extra_copy_number=0
+II	TBtools	gene	64995	66669	.	+	.	ID=SPBC1348.12;characterisation_status=biological role inferred;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1348.12_0
+II	GSAman	exon	64995	66669	.	+	.	ID=SPBC1348.12.1:exon:1;Parent=SPBC1348.12.1;product=DNA-binding transcription factor;extra_copy_number=0
+II	GSAman	CDS	64995	66669	.	+	0	ID=SPBC1348.12.1:CDS:1;Parent=SPBC1348.12.1;product=DNA-binding transcription factor;extra_copy_number=0
+II	TBtools	gene	68355	70007	.	-	.	ID=SPBC1348.14c;Name=ght7;characterisation_status=biological role published;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1348.14c_0
+II	GSAman	exon	68355	70007	.	-	.	ID=SPBC1348.14c.1:exon:1;Parent=SPBC1348.14c.1;product=plasma membrane hexose transmembrane transporter Ght7;extra_copy_number=0
+II	GSAman	CDS	68355	70007	.	-	0	ID=SPBC1348.14c.1:CDS:1;Parent=SPBC1348.14c.1;product=plasma membrane hexose transmembrane transporter Ght7;extra_copy_number=0
+II	Liftoff	gene	74578	76599	.	-	.	ID=SPBPB8B6.02c;characterisation_status=biological role inferred;uniprot=Q8TFG0;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB8B6.02c_0
+II	Liftoff	mRNA	74578	76599	.	-	.	ID=SPBPB8B6.02c.1;Parent=SPBPB8B6.02c;product=plasma membrane urea transmembrane transporter;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	74578	76599	.	-	.	ID=SPBPB8B6.02c.1:exon:1;Parent=SPBPB8B6.02c.1;product=plasma membrane urea transmembrane transporter;extra_copy_number=0
+II	Liftoff	CDS	74578	76599	.	-	0	ID=SPBPB8B6.02c.1:CDS:1;Parent=SPBPB8B6.02c.1;product=plasma membrane urea transmembrane transporter;extra_copy_number=0
+II	Liftoff	gene	77196	78839	.	+	.	ID=SPBPB8B6.03;Name=fah1;characterisation_status=biological role inferred;uniprot=Q8TFF9;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB8B6.03_0
+II	Liftoff	mRNA	77196	78839	.	+	.	ID=SPBPB8B6.03.1;Parent=SPBPB8B6.03;product=fatty acid amide hydrolase Fah1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	77196	78839	.	+	.	ID=SPBPB8B6.03.1:exon:1;Parent=SPBPB8B6.03.1;product=fatty acid amide hydrolase Fah1;extra_copy_number=0
+II	Liftoff	CDS	77196	78839	.	+	0	ID=SPBPB8B6.03.1:CDS:1;Parent=SPBPB8B6.03.1;product=fatty acid amide hydrolase Fah1;extra_copy_number=0

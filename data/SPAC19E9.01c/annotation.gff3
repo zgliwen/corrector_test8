@@ -1,0 +1,32 @@
+I	Liftoff	gene	1355136	1357260	.	-	.	ID=SPAC6F12.15c;Name=cut9;characterisation_status=biological role published;uniprot=P41889;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC6F12.15c_0
+I	Liftoff	mRNA	1355136	1357260	.	-	.	ID=SPAC6F12.15c.1;Parent=SPAC6F12.15c;product=anaphase-promoting complex TPR lobe subcomplex subunit Cut9/Apc6;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1355672	1357260	.	-	.	ID=SPAC6F12.15c.1:exon:1;Parent=SPAC6F12.15c.1;product=anaphase-promoting complex TPR lobe subcomplex subunit Cut9/Apc6;extra_copy_number=0
+I	Liftoff	CDS	1355672	1357260	.	-	0	ID=SPAC6F12.15c.1:CDS:1;Parent=SPAC6F12.15c.1;product=anaphase-promoting complex TPR lobe subcomplex subunit Cut9/Apc6;extra_copy_number=0
+I	Liftoff	gene	1357593	1360946	.	-	.	ID=SPAC6F12.16c;Name=mtr4;characterisation_status=biological role published;uniprot=O14232;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC6F12.16c_0
+I	Liftoff	mRNA	1357593	1360946	.	-	.	ID=SPAC6F12.16c.1;Parent=SPAC6F12.16c;product=TRAMP complex ATP-dependent RNA helicase subunit Mtr4;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1357593	1360946	.	-	.	ID=SPAC6F12.16c.1:exon:1;Parent=SPAC6F12.16c.1;product=TRAMP complex ATP-dependent RNA helicase subunit Mtr4;extra_copy_number=0
+I	Liftoff	CDS	1357593	1360946	.	-	0	ID=SPAC6F12.16c.1:CDS:1;Parent=SPAC6F12.16c.1;product=TRAMP complex ATP-dependent RNA helicase subunit Mtr4;extra_copy_number=0
+I	Liftoff	gene	1361284	1363528	.	+	.	ID=SPAC6F12.17;Name=rna14;characterisation_status=biological role published;uniprot=O14233;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC6F12.17_0
+I	Liftoff	mRNA	1361284	1363528	.	+	.	ID=SPAC6F12.17.1;Parent=SPAC6F12.17;product=mRNA cleavage and polyadenylation specificity factor complex subunit Rna14;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1361284	1363375	.	+	.	ID=SPAC6F12.17.1:exon:1;Parent=SPAC6F12.17.1;product=mRNA cleavage and polyadenylation specificity factor complex subunit Rna14;extra_copy_number=0
+I	Liftoff	exon	1363419	1363528	.	+	.	ID=SPAC6F12.17.1:exon:2;Parent=SPAC6F12.17.1;product=mRNA cleavage and polyadenylation specificity factor complex subunit Rna14;extra_copy_number=0
+I	Liftoff	CDS	1361284	1363375	.	+	0	ID=SPAC6F12.17.1:CDS:1;Parent=SPAC6F12.17.1;product=mRNA cleavage and polyadenylation specificity factor complex subunit Rna14;extra_copy_number=0
+I	Liftoff	CDS	1363419	1363528	.	+	2	ID=SPAC6F12.17.1:CDS:2;Parent=SPAC6F12.17.1;product=mRNA cleavage and polyadenylation specificity factor complex subunit Rna14;extra_copy_number=0
+I	TBtools	gene	1364861	1366211	.	-	.	ID=SPAC19E9.01c;Name=nup40;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC19E9.01c_0
+I	GSAman	mRNA	1364861	1366211	.	-	.	ID=SPAC19E9.01c.1;Parent=SPAC19E9.01c;product=nucleoporin Nup40;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+I	GSAman	exon	1364861	1365740	.	-	.	ID=SPAC19E9.01c.1:exon:2;Parent=SPAC19E9.01c.1;product=nucleoporin Nup40;extra_copy_number=0
+I	GSAman	exon	1365928	1366211	.	-	.	ID=SPAC19E9.01c.1:exon:1;Parent=SPAC19E9.01c.1;product=nucleoporin Nup40;extra_copy_number=0
+I	GSAman	CDS	1364861	1365740	.	-	1	ID=SPAC19E9.01c.1:CDS:2;Parent=SPAC19E9.01c.1;product=nucleoporin Nup40;extra_copy_number=0
+I	GSAman	CDS	1365928	1366211	.	-	0	ID=SPAC19E9.01c.1:CDS:1;Parent=SPAC19E9.01c.1;product=nucleoporin Nup40;extra_copy_number=0
+I	Liftoff	gene	1366864	1369346	.	+	.	ID=SPAC19E9.02;Name=fin1;characterisation_status=biological role published;uniprot=O13839;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC19E9.02_0
+I	Liftoff	mRNA	1366864	1369346	.	+	.	ID=SPAC19E9.02.1;Parent=SPAC19E9.02;product=serine/threonine protein kinase, NIMA related Fin1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1366864	1366923	.	+	.	ID=SPAC19E9.02.1:exon:1;Parent=SPAC19E9.02.1;product=serine/threonine protein kinase, NIMA related Fin1;extra_copy_number=0
+I	Liftoff	exon	1367192	1367215	.	+	.	ID=SPAC19E9.02.1:exon:2;Parent=SPAC19E9.02.1;product=serine/threonine protein kinase, NIMA related Fin1;extra_copy_number=0
+I	Liftoff	exon	1367262	1369346	.	+	.	ID=SPAC19E9.02.1:exon:3;Parent=SPAC19E9.02.1;product=serine/threonine protein kinase, NIMA related Fin1;extra_copy_number=0
+I	Liftoff	CDS	1366864	1366923	.	+	0	ID=SPAC19E9.02.1:CDS:1;Parent=SPAC19E9.02.1;product=serine/threonine protein kinase, NIMA related Fin1;extra_copy_number=0
+I	Liftoff	CDS	1367192	1367215	.	+	0	ID=SPAC19E9.02.1:CDS:2;Parent=SPAC19E9.02.1;product=serine/threonine protein kinase, NIMA related Fin1;extra_copy_number=0
+I	Liftoff	CDS	1367262	1369346	.	+	0	ID=SPAC19E9.02.1:CDS:3;Parent=SPAC19E9.02.1;product=serine/threonine protein kinase, NIMA related Fin1;extra_copy_number=0
+I	Liftoff	gene	1375076	1376311	.	+	.	ID=SPAC19E9.03;Name=pas1;characterisation_status=biological role published;uniprot=P87049;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC19E9.03_0
+I	Liftoff	mRNA	1375076	1376311	.	+	.	ID=SPAC19E9.03.1;Parent=SPAC19E9.03;product=cyclin Pas1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1375076	1376311	.	+	.	ID=SPAC19E9.03.1:exon:1;Parent=SPAC19E9.03.1;product=cyclin Pas1;extra_copy_number=0
+I	Liftoff	CDS	1375076	1376311	.	+	0	ID=SPAC19E9.03.1:CDS:1;Parent=SPAC19E9.03.1;product=cyclin Pas1;extra_copy_number=0

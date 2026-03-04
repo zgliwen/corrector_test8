@@ -1,0 +1,34 @@
+I	Liftoff	gene	1522882	1523784	.	+	.	ID=SPAC5D6.02c;Name=mug165;characterisation_status=biological role published;uniprot=O14196;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC5D6.02c_0
+I	Liftoff	mRNA	1522882	1523784	.	+	.	ID=SPAC5D6.02c.1;Parent=SPAC5D6.02c;product=Clr6 histone deacetylase complex subunit Mug165;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1522882	1523784	.	+	.	ID=SPAC5D6.02c.1:exon:1;Parent=SPAC5D6.02c.1;product=Clr6 histone deacetylase complex subunit Mug165;extra_copy_number=0
+I	Liftoff	CDS	1522882	1523784	.	+	0	ID=SPAC5D6.02c.1:CDS:1;Parent=SPAC5D6.02c.1;product=Clr6 histone deacetylase complex subunit Mug165;extra_copy_number=0
+I	Liftoff	gene	1524303	1524695	.	-	.	ID=SPAC5D6.01;Name=rps2202;characterisation_status=biological role inferred;uniprot=P0CT59;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC5D6.01_0
+I	Liftoff	mRNA	1524303	1524695	.	-	.	ID=SPAC5D6.01.1;Parent=SPAC5D6.01;product=40S ribosomal protein S15a;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1524303	1524695	.	-	.	ID=SPAC5D6.01.1:exon:1;Parent=SPAC5D6.01.1;product=40S ribosomal protein S15a;extra_copy_number=0
+I	Liftoff	CDS	1524303	1524695	.	-	0	ID=SPAC5D6.01.1:CDS:1;Parent=SPAC5D6.01.1;product=40S ribosomal protein S15a;extra_copy_number=0
+I	TBtools	gene	1525270	1527137	.	-	.	ID=SPAC57A7.13;Name=rbm10;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC57A7.13_0
+I	GSAman	mRNA	1525270	1527137	.	-	.	ID=SPAC57A7.13.1;Parent=SPAC57A7.13;product=RNA-binding protein Rbm10;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+I	GSAman	exon	1525270	1525872	.	-	.	ID=SPAC57A7.13.1:exon:4;Parent=SPAC57A7.13.1;product=RNA-binding protein Rbm10;extra_copy_number=0
+I	GSAman	exon	1525915	1526520	.	-	.	ID=SPAC57A7.13.1:exon:3;Parent=SPAC57A7.13.1;product=RNA-binding protein Rbm10;extra_copy_number=0
+I	GSAman	exon	1526592	1526822	.	-	.	ID=SPAC57A7.13.1:exon:2;Parent=SPAC57A7.13.1;product=RNA-binding protein Rbm10;extra_copy_number=0
+I	GSAman	exon	1526877	1527137	.	-	.	ID=SPAC57A7.13.1:exon:1;Parent=SPAC57A7.13.1;product=RNA-binding protein Rbm10;extra_copy_number=0
+I	GSAman	CDS	1525270	1525872	.	-	0	ID=SPAC57A7.13.1:CDS:4;Parent=SPAC57A7.13.1;product=RNA-binding protein Rbm10;extra_copy_number=0
+I	GSAman	CDS	1525915	1526520	.	-	0	ID=SPAC57A7.13.1:CDS:3;Parent=SPAC57A7.13.1;product=RNA-binding protein Rbm10;extra_copy_number=0
+I	GSAman	CDS	1526592	1526822	.	-	0	ID=SPAC57A7.13.1:CDS:2;Parent=SPAC57A7.13.1;product=RNA-binding protein Rbm10;extra_copy_number=0
+I	GSAman	CDS	1526877	1527137	.	-	0	ID=SPAC57A7.13.1:CDS:1;Parent=SPAC57A7.13.1;product=RNA-binding protein Rbm10;extra_copy_number=0
+I	Liftoff	gene	1527595	1529372	.	-	.	ID=SPAC57A7.12;Name=ssz1;characterisation_status=biological role inferred;uniprot=A0AAN2H813;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC57A7.12_0
+I	Liftoff	mRNA	1527595	1529372	.	-	.	ID=SPAC57A7.12.1;Parent=SPAC57A7.12;product=heat shock protein Ssz1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1527595	1529169	.	-	.	ID=SPAC57A7.12.1:exon:2;Parent=SPAC57A7.12.1;product=heat shock protein Ssz1;extra_copy_number=0
+I	Liftoff	exon	1529295	1529372	.	-	.	ID=SPAC57A7.12.1:exon:1;Parent=SPAC57A7.12.1;product=heat shock protein Ssz1;extra_copy_number=0
+I	Liftoff	CDS	1527595	1529169	.	-	0	ID=SPAC57A7.12.1:CDS:2;Parent=SPAC57A7.12.1;product=heat shock protein Ssz1;extra_copy_number=0
+I	Liftoff	CDS	1529295	1529372	.	-	0	ID=SPAC57A7.12.1:CDS:1;Parent=SPAC57A7.12.1;product=heat shock protein Ssz1;extra_copy_number=0
+I	Liftoff	gene	1529855	1533796	.	-	.	ID=SPAC57A7.11;Name=mip1;characterisation_status=biological role published;uniprot=P87141;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC57A7.11_0
+I	Liftoff	mRNA	1529855	1533796	.	-	.	ID=SPAC57A7.11.1;Parent=SPAC57A7.11;product=TORC1 substrate adaptor, WD repeat protein, Raptor homolog Mip1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1529855	1533796	.	-	.	ID=SPAC57A7.11.1:exon:1;Parent=SPAC57A7.11.1;product=TORC1 substrate adaptor, WD repeat protein, Raptor homolog Mip1;extra_copy_number=0
+I	Liftoff	CDS	1529855	1533796	.	-	0	ID=SPAC57A7.11.1:CDS:1;Parent=SPAC57A7.11.1;product=TORC1 substrate adaptor, WD repeat protein, Raptor homolog Mip1;extra_copy_number=0
+I	Liftoff	gene	1534218	1537038	.	+	.	ID=SPAC57A7.10c;Name=sec21;characterisation_status=biological role inferred;uniprot=P87140;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC57A7.10c_0
+I	Liftoff	mRNA	1534218	1537038	.	+	.	ID=SPAC57A7.10c.1;Parent=SPAC57A7.10c;product=coatomer gamma subunit Sec21;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1534218	1534248	.	+	.	ID=SPAC57A7.10c.1:exon:1;Parent=SPAC57A7.10c.1;product=coatomer gamma subunit Sec21;extra_copy_number=0
+I	Liftoff	exon	1534293	1536343	.	+	.	ID=SPAC57A7.10c.1:exon:2;Parent=SPAC57A7.10c.1;product=coatomer gamma subunit Sec21;extra_copy_number=0
+I	Liftoff	CDS	1534218	1534248	.	+	0	ID=SPAC57A7.10c.1:CDS:1;Parent=SPAC57A7.10c.1;product=coatomer gamma subunit Sec21;extra_copy_number=0
+I	Liftoff	CDS	1534293	1536343	.	+	2	ID=SPAC57A7.10c.1:CDS:2;Parent=SPAC57A7.10c.1;product=coatomer gamma subunit Sec21;extra_copy_number=0

@@ -1,0 +1,22 @@
+I	Liftoff	gene	3211368	3213761	.	-	.	ID=SPAC1486.03c;Name=ntr1;characterisation_status=biological role published;uniprot=Q9UTK6;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1486.03c_0
+I	Liftoff	mRNA	3211368	3213761	.	-	.	ID=SPAC1486.03c.1;Parent=SPAC1486.03c;product=RNA-binding splicing factor Ntr1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=ntr1
+I	Liftoff	exon	3211368	3213761	.	-	.	ID=SPAC1486.03c.1:exon:1;Parent=SPAC1486.03c.1;product=RNA-binding splicing factor Ntr1;extra_copy_number=0;Name=ntr1
+I	Liftoff	CDS	3211368	3213761	.	-	0	ID=SPAC1486.03c.1:CDS:1;Parent=SPAC1486.03c.1;product=RNA-binding splicing factor Ntr1;extra_copy_number=0;Name=ntr1
+I	Liftoff	gene	3214502	3219685	.	-	.	ID=SPAC1486.04c;Name=alm1;characterisation_status=biological role published;uniprot=Q9UTK5;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1486.04c_0
+I	Liftoff	mRNA	3214502	3219685	.	-	.	ID=SPAC1486.04c.1;Parent=SPAC1486.04c;product=nucleoporin Alm1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=alm1
+I	Liftoff	exon	3214502	3219685	.	-	.	ID=SPAC1486.04c.1:exon:1;Parent=SPAC1486.04c.1;product=nucleoporin Alm1;extra_copy_number=0;Name=alm1
+I	Liftoff	CDS	3214502	3219685	.	-	0	ID=SPAC1486.04c.1:CDS:1;Parent=SPAC1486.04c.1;product=nucleoporin Alm1;extra_copy_number=0;Name=alm1
+I	Liftoff	gene	3219998	3225421	.	+	.	ID=SPAC1486.05;Name=nup189;characterisation_status=biological role published;uniprot=Q9UTK4;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=0.999;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1486.05_0
+I	Liftoff	mRNA	3219998	3225421	.	+	.	ID=SPAC1486.05.1;Parent=SPAC1486.05;product=nucleoporin Nup98 and Nup96;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0;Name=nup189
+I	Liftoff	exon	3219998	3225421	.	+	.	ID=SPAC1486.05.1:exon:1;Parent=SPAC1486.05.1;product=nucleoporin Nup98 and Nup96;extra_copy_number=0;Name=nup189
+I	Liftoff	CDS	3219998	3225421	.	+	0	ID=SPAC1486.05.1:CDS:1;Parent=SPAC1486.05.1;product=nucleoporin Nup98 and Nup96;extra_copy_number=0;Name=nup189
+I	Liftoff	gene	3225751	3226108	.	+	.	ID=SPAC1486.11;Name=fmc1;characterisation_status=biological role inferred;uniprot=G2TRM0;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1486.11_0
+I	Liftoff	mRNA	3225751	3226108	.	+	.	ID=SPAC1486.11.1;Parent=SPAC1486.11;product=mitochondrial proton-transporting ATP synthase complex assembly factor, LYR family, Fmc1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=fmc1
+I	Liftoff	exon	3225751	3225804	.	+	.	ID=SPAC1486.11.1:exon:1;Parent=SPAC1486.11.1;product=mitochondrial proton-transporting ATP synthase complex assembly factor, LYR family, Fmc1;extra_copy_number=0;Name=fmc1
+I	Liftoff	exon	3225848	3226108	.	+	.	ID=SPAC1486.11.1:exon:2;Parent=SPAC1486.11.1;product=mitochondrial proton-transporting ATP synthase complex assembly factor, LYR family, Fmc1;extra_copy_number=0;Name=fmc1
+I	Liftoff	CDS	3225751	3225804	.	+	0	ID=SPAC1486.11.1:CDS:1;Parent=SPAC1486.11.1;product=mitochondrial proton-transporting ATP synthase complex assembly factor, LYR family, Fmc1;extra_copy_number=0;Name=fmc1
+I	Liftoff	CDS	3225848	3226108	.	+	0	ID=SPAC1486.11.1:CDS:2;Parent=SPAC1486.11.1;product=mitochondrial proton-transporting ATP synthase complex assembly factor, LYR family, Fmc1;extra_copy_number=0;Name=fmc1
+I	Liftoff	gene	3227332	3228564	.	+	.	ID=SPAC1486.06;Name=npt1;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=0.999;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1486.06_0
+I	Liftoff	mRNA	3227332	3228564	.	+	.	ID=SPAC1486.06.1;Parent=SPAC1486.06;product=nicotinate phosphoribosyltransferase Npt1;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0;Name=npt1
+I	Liftoff	exon	3227332	3228564	.	+	.	ID=SPAC1486.06.1:exon:1;Parent=SPAC1486.06.1;product=nicotinate phosphoribosyltransferase Npt1;extra_copy_number=0;Name=npt1
+I	Liftoff	CDS	3227332	3228564	.	+	0	ID=SPAC1486.06.1:CDS:1;Parent=SPAC1486.06.1;product=nicotinate phosphoribosyltransferase Npt1;extra_copy_number=0;Name=npt1

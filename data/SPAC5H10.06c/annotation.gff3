@@ -1,0 +1,28 @@
+I	Liftoff	gene	164399	165058	.	+	.	ID=SPAC5H10.03;characterisation_status=conserved unknown;uniprot=Q09676;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC5H10.03_0
+I	Liftoff	mRNA	164399	165058	.	+	.	ID=SPAC5H10.03.1;Parent=SPAC5H10.03;product=phosphoglycerate mutase/6-phosphofructo-2-kinase family;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	164399	165058	.	+	.	ID=SPAC5H10.03.1:exon:1;Parent=SPAC5H10.03.1;product=phosphoglycerate mutase/6-phosphofructo-2-kinase family;extra_copy_number=0
+I	Liftoff	CDS	164399	165058	.	+	0	ID=SPAC5H10.03.1:CDS:1;Parent=SPAC5H10.03.1;product=phosphoglycerate mutase/6-phosphofructo-2-kinase family;extra_copy_number=0
+I	Liftoff	gene	165873	167021	.	+	.	ID=SPAC5H10.04;characterisation_status=biological role inferred;uniprot=Q09670;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC5H10.04_0
+I	Liftoff	mRNA	165873	167021	.	+	.	ID=SPAC5H10.04.1;Parent=SPAC5H10.04;product=NADPH dehydrogenase, (Old yellow enzyme) involved in small alpha,beta-unsaturated carbonyl compounds;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	165873	167021	.	+	.	ID=SPAC5H10.04.1:exon:1;Parent=SPAC5H10.04.1;product=NADPH dehydrogenase, (Old yellow enzyme) involved in small alpha,beta-unsaturated carbonyl compounds;extra_copy_number=0
+I	Liftoff	CDS	165873	167021	.	+	0	ID=SPAC5H10.04.1:CDS:1;Parent=SPAC5H10.04.1;product=NADPH dehydrogenase, (Old yellow enzyme) involved in small alpha,beta-unsaturated carbonyl compounds;extra_copy_number=0
+I	Liftoff	gene	167293	167883	.	-	.	ID=SPAC5H10.05c;characterisation_status=conserved unknown;uniprot=Q09677;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC5H10.05c_0
+I	Liftoff	mRNA	167293	167883	.	-	.	ID=SPAC5H10.05c.1;Parent=SPAC5H10.05c;product=FAD binding oxidoreductase, implicated in cellular detoxification;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	167293	167883	.	-	.	ID=SPAC5H10.05c.1:exon:1;Parent=SPAC5H10.05c.1;product=FAD binding oxidoreductase, implicated in cellular detoxification;extra_copy_number=0
+I	Liftoff	CDS	167293	167883	.	-	0	ID=SPAC5H10.05c.1:CDS:1;Parent=SPAC5H10.05c.1;product=FAD binding oxidoreductase, implicated in cellular detoxification;extra_copy_number=0
+I	TBtools	gene	169034	170302	.	-	.	ID=SPAC5H10.06c;Name=adh4;characterisation_status=biological role published;uniprot=Q09669;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC5H10.06c_0
+I	GSAman	mRNA	169034	170302	.	-	.	ID=SPAC5H10.06c.1;Parent=SPAC5H10.06c;product=mitochondrial alcohol dehydrogenase/NADH dehydrogenase Adh4;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+I	GSAman	exon	169034	170302	.	-	.	ID=SPAC5H10.06c.1:exon:1;Parent=SPAC5H10.06c.1;product=mitochondrial alcohol dehydrogenase/NADH dehydrogenase Adh4;extra_copy_number=0
+I	GSAman	CDS	169034	170302	.	-	0	ID=SPAC5H10.06c.1:CDS:1;Parent=SPAC5H10.06c.1;product=mitochondrial alcohol dehydrogenase/NADH dehydrogenase Adh4;extra_copy_number=0
+I	Liftoff	gene	171689	171958	.	+	.	ID=SPAC5H10.07;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;uniprot=Q09678;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC5H10.07_0
+I	Liftoff	mRNA	171689	171958	.	+	.	ID=SPAC5H10.07.1;Parent=SPAC5H10.07;product=Schizosaccharomyces pombe specific protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	171689	171958	.	+	.	ID=SPAC5H10.07.1:exon:1;Parent=SPAC5H10.07.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0
+I	Liftoff	CDS	171689	171958	.	+	0	ID=SPAC5H10.07.1:CDS:1;Parent=SPAC5H10.07.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0
+I	Liftoff	gene	172580	173431	.	-	.	ID=SPAC5H10.08c;Name=pan6;characterisation_status=biological role published;uniprot=Q09673;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC5H10.08c_0
+I	Liftoff	mRNA	172580	173431	.	-	.	ID=SPAC5H10.08c.1;Parent=SPAC5H10.08c;product=pantoate-beta-alanine ligase;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	172580	173431	.	-	.	ID=SPAC5H10.08c.1:exon:1;Parent=SPAC5H10.08c.1;product=pantoate-beta-alanine ligase;extra_copy_number=0
+I	Liftoff	CDS	172580	173431	.	-	0	ID=SPAC5H10.08c.1:CDS:1;Parent=SPAC5H10.08c.1;product=pantoate-beta-alanine ligase;extra_copy_number=0
+I	Liftoff	gene	173463	174266	.	-	.	ID=SPAC5H10.09c;Name=ecm31;characterisation_status=biological role inferred;uniprot=Q09672;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC5H10.09c_0
+I	Liftoff	mRNA	173463	174266	.	-	.	ID=SPAC5H10.09c.1;Parent=SPAC5H10.09c;product=3-methyl-2-oxobutanoatehydroxymethyltransferase Ecm31;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	173463	174266	.	-	.	ID=SPAC5H10.09c.1:exon:1;Parent=SPAC5H10.09c.1;product=3-methyl-2-oxobutanoatehydroxymethyltransferase Ecm31;extra_copy_number=0
+I	Liftoff	CDS	173463	174266	.	-	0	ID=SPAC5H10.09c.1:CDS:1;Parent=SPAC5H10.09c.1;product=3-methyl-2-oxobutanoatehydroxymethyltransferase Ecm31;extra_copy_number=0

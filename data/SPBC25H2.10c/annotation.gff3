@@ -1,0 +1,58 @@
+II	Liftoff	gene	3353958	3360557	.	+	.	ID=SPBC25H2.13c;Name=cdc20;characterisation_status=biological role published;uniprot=P87154;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC25H2.13c_0
+II	Liftoff	mRNA	3353958	3360557	.	+	.	ID=SPBC25H2.13c.1;Parent=SPBC25H2.13c;product=DNA polymerase epsilon catalytic subunit Pol2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3353958	3360557	.	+	.	ID=SPBC25H2.13c.1:exon:1;Parent=SPBC25H2.13c.1;product=DNA polymerase epsilon catalytic subunit Pol2;extra_copy_number=0
+II	Liftoff	CDS	3353958	3360557	.	+	0	ID=SPBC25H2.13c.1:CDS:1;Parent=SPBC25H2.13c.1;product=DNA polymerase epsilon catalytic subunit Pol2;extra_copy_number=0
+II	Liftoff	gene	3360988	3362873	.	+	.	ID=SPBC25H2.12c;Name=cct7;characterisation_status=biological role published;uniprot=P87153;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC25H2.12c_0
+II	Liftoff	mRNA	3360988	3362873	.	+	.	ID=SPBC25H2.12c.1;Parent=SPBC25H2.12c;product=chaperonin-containing T-complex eta subunit Cct7;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3360988	3361021	.	+	.	ID=SPBC25H2.12c.1:exon:1;Parent=SPBC25H2.12c.1;product=chaperonin-containing T-complex eta subunit Cct7;extra_copy_number=0
+II	Liftoff	exon	3361064	3361487	.	+	.	ID=SPBC25H2.12c.1:exon:2;Parent=SPBC25H2.12c.1;product=chaperonin-containing T-complex eta subunit Cct7;extra_copy_number=0
+II	Liftoff	exon	3361655	3362873	.	+	.	ID=SPBC25H2.12c.1:exon:3;Parent=SPBC25H2.12c.1;product=chaperonin-containing T-complex eta subunit Cct7;extra_copy_number=0
+II	Liftoff	CDS	3360988	3361021	.	+	0	ID=SPBC25H2.12c.1:CDS:1;Parent=SPBC25H2.12c.1;product=chaperonin-containing T-complex eta subunit Cct7;extra_copy_number=0
+II	Liftoff	CDS	3361064	3361487	.	+	2	ID=SPBC25H2.12c.1:CDS:2;Parent=SPBC25H2.12c.1;product=chaperonin-containing T-complex eta subunit Cct7;extra_copy_number=0
+II	Liftoff	CDS	3361655	3362873	.	+	1	ID=SPBC25H2.12c.1:CDS:3;Parent=SPBC25H2.12c.1;product=chaperonin-containing T-complex eta subunit Cct7;extra_copy_number=0
+II	Liftoff	gene	3363446	3366787	.	+	.	ID=SPBC25H2.11c;Name=spt7;characterisation_status=biological role published;uniprot=P87152;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC25H2.11c_0
+II	Liftoff	mRNA	3363446	3366787	.	+	.	ID=SPBC25H2.11c.1;Parent=SPBC25H2.11c;product=SAGA complex bromodomain subunit Spt7;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3363446	3364019	.	+	.	ID=SPBC25H2.11c.1:exon:1;Parent=SPBC25H2.11c.1;product=SAGA complex bromodomain subunit Spt7;extra_copy_number=0
+II	Liftoff	exon	3364061	3364260	.	+	.	ID=SPBC25H2.11c.1:exon:2;Parent=SPBC25H2.11c.1;product=SAGA complex bromodomain subunit Spt7;extra_copy_number=0
+II	Liftoff	exon	3364315	3364353	.	+	.	ID=SPBC25H2.11c.1:exon:3;Parent=SPBC25H2.11c.1;product=SAGA complex bromodomain subunit Spt7;extra_copy_number=0
+II	Liftoff	exon	3364406	3364507	.	+	.	ID=SPBC25H2.11c.1:exon:4;Parent=SPBC25H2.11c.1;product=SAGA complex bromodomain subunit Spt7;extra_copy_number=0
+II	Liftoff	exon	3364550	3364688	.	+	.	ID=SPBC25H2.11c.1:exon:5;Parent=SPBC25H2.11c.1;product=SAGA complex bromodomain subunit Spt7;extra_copy_number=0
+II	Liftoff	exon	3364736	3365979	.	+	.	ID=SPBC25H2.11c.1:exon:6;Parent=SPBC25H2.11c.1;product=SAGA complex bromodomain subunit Spt7;extra_copy_number=0
+II	Liftoff	exon	3366019	3366162	.	+	.	ID=SPBC25H2.11c.1:exon:7;Parent=SPBC25H2.11c.1;product=SAGA complex bromodomain subunit Spt7;extra_copy_number=0
+II	Liftoff	exon	3366206	3366420	.	+	.	ID=SPBC25H2.11c.1:exon:8;Parent=SPBC25H2.11c.1;product=SAGA complex bromodomain subunit Spt7;extra_copy_number=0
+II	Liftoff	exon	3366466	3366787	.	+	.	ID=SPBC25H2.11c.1:exon:9;Parent=SPBC25H2.11c.1;product=SAGA complex bromodomain subunit Spt7;extra_copy_number=0
+II	Liftoff	CDS	3363446	3364019	.	+	0	ID=SPBC25H2.11c.1:CDS:1;Parent=SPBC25H2.11c.1;product=SAGA complex bromodomain subunit Spt7;extra_copy_number=0
+II	Liftoff	CDS	3364061	3364260	.	+	2	ID=SPBC25H2.11c.1:CDS:2;Parent=SPBC25H2.11c.1;product=SAGA complex bromodomain subunit Spt7;extra_copy_number=0
+II	Liftoff	CDS	3364315	3364353	.	+	0	ID=SPBC25H2.11c.1:CDS:3;Parent=SPBC25H2.11c.1;product=SAGA complex bromodomain subunit Spt7;extra_copy_number=0
+II	Liftoff	CDS	3364406	3364507	.	+	0	ID=SPBC25H2.11c.1:CDS:4;Parent=SPBC25H2.11c.1;product=SAGA complex bromodomain subunit Spt7;extra_copy_number=0
+II	Liftoff	CDS	3364550	3364688	.	+	0	ID=SPBC25H2.11c.1:CDS:5;Parent=SPBC25H2.11c.1;product=SAGA complex bromodomain subunit Spt7;extra_copy_number=0
+II	Liftoff	CDS	3364736	3365979	.	+	2	ID=SPBC25H2.11c.1:CDS:6;Parent=SPBC25H2.11c.1;product=SAGA complex bromodomain subunit Spt7;extra_copy_number=0
+II	Liftoff	CDS	3366019	3366162	.	+	0	ID=SPBC25H2.11c.1:CDS:7;Parent=SPBC25H2.11c.1;product=SAGA complex bromodomain subunit Spt7;extra_copy_number=0
+II	Liftoff	CDS	3366206	3366420	.	+	0	ID=SPBC25H2.11c.1:CDS:8;Parent=SPBC25H2.11c.1;product=SAGA complex bromodomain subunit Spt7;extra_copy_number=0
+II	Liftoff	CDS	3366466	3366787	.	+	1	ID=SPBC25H2.11c.1:CDS:9;Parent=SPBC25H2.11c.1;product=SAGA complex bromodomain subunit Spt7;extra_copy_number=0
+II	TBtools	gene	3367171	3368290	.	+	.	ID=SPBC25H2.10c;Name=tan1;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC25H2.10c_0
+II	GSAman	mRNA	3367171	3368290	.	+	.	ID=SPBC25H2.10c.1;Parent=SPBC25H2.10c;product=tRNA/tRNA cytidine N-acetyltransferase adaptor Tan1;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+II	GSAman	exon	3367171	3367221	.	+	.	ID=SPBC25H2.10c.1:exon:1;Parent=SPBC25H2.10c.1;product=tRNA/tRNA cytidine N-acetyltransferase adaptor Tan1;extra_copy_number=0
+II	GSAman	exon	3367263	3367373	.	+	.	ID=SPBC25H2.10c.1:exon:2;Parent=SPBC25H2.10c.1;product=tRNA/tRNA cytidine N-acetyltransferase adaptor Tan1;extra_copy_number=0
+II	GSAman	exon	3367424	3367580	.	+	.	ID=SPBC25H2.10c.1:exon:3;Parent=SPBC25H2.10c.1;product=tRNA/tRNA cytidine N-acetyltransferase adaptor Tan1;extra_copy_number=0
+II	GSAman	exon	3367666	3367871	.	+	.	ID=SPBC25H2.10c.1:exon:4;Parent=SPBC25H2.10c.1;product=tRNA/tRNA cytidine N-acetyltransferase adaptor Tan1;extra_copy_number=0
+II	GSAman	exon	3367921	3368064	.	+	.	ID=SPBC25H2.10c.1:exon:5;Parent=SPBC25H2.10c.1;product=tRNA/tRNA cytidine N-acetyltransferase adaptor Tan1;extra_copy_number=0
+II	GSAman	exon	3368117	3368290	.	+	.	ID=SPBC25H2.10c.1:exon:6;Parent=SPBC25H2.10c.1;product=tRNA/tRNA cytidine N-acetyltransferase adaptor Tan1;extra_copy_number=0
+II	GSAman	CDS	3367171	3367221	.	+	0	ID=SPBC25H2.10c.1:CDS:1;Parent=SPBC25H2.10c.1;product=tRNA/tRNA cytidine N-acetyltransferase adaptor Tan1;extra_copy_number=0
+II	GSAman	CDS	3367263	3367373	.	+	0	ID=SPBC25H2.10c.1:CDS:2;Parent=SPBC25H2.10c.1;product=tRNA/tRNA cytidine N-acetyltransferase adaptor Tan1;extra_copy_number=0
+II	GSAman	CDS	3367424	3367580	.	+	0	ID=SPBC25H2.10c.1:CDS:3;Parent=SPBC25H2.10c.1;product=tRNA/tRNA cytidine N-acetyltransferase adaptor Tan1;extra_copy_number=0
+II	GSAman	CDS	3367666	3367871	.	+	2	ID=SPBC25H2.10c.1:CDS:4;Parent=SPBC25H2.10c.1;product=tRNA/tRNA cytidine N-acetyltransferase adaptor Tan1;extra_copy_number=0
+II	GSAman	CDS	3367921	3368064	.	+	0	ID=SPBC25H2.10c.1:CDS:5;Parent=SPBC25H2.10c.1;product=tRNA/tRNA cytidine N-acetyltransferase adaptor Tan1;extra_copy_number=0
+II	GSAman	CDS	3368117	3368290	.	+	0	ID=SPBC25H2.10c.1:CDS:6;Parent=SPBC25H2.10c.1;product=tRNA/tRNA cytidine N-acetyltransferase adaptor Tan1;extra_copy_number=0
+II	Liftoff	gene	3368960	3369448	.	-	.	ID=SPBC25H2.09;Name=mic19;characterisation_status=biological role published;uniprot=P87150;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC25H2.09_0
+II	Liftoff	mRNA	3368960	3369448	.	-	.	ID=SPBC25H2.09.1;Parent=SPBC25H2.09;product=MICOS complex subunit Mic19/25;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3368960	3369448	.	-	.	ID=SPBC25H2.09.1:exon:1;Parent=SPBC25H2.09.1;product=MICOS complex subunit Mic19/25;extra_copy_number=0
+II	Liftoff	CDS	3368960	3369448	.	-	0	ID=SPBC25H2.09.1:CDS:1;Parent=SPBC25H2.09.1;product=MICOS complex subunit Mic19/25;extra_copy_number=0
+II	Liftoff	gene	3370301	3371569	.	+	.	ID=SPBC25H2.08c;Name=mrs2;characterisation_status=biological role inferred;uniprot=P87149;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC25H2.08c_0
+II	Liftoff	mRNA	3370301	3371569	.	+	.	ID=SPBC25H2.08c.1;Parent=SPBC25H2.08c;product=mitochondrial inner membrane magnesium ion transmembrane transporter Mrs2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3370301	3371569	.	+	.	ID=SPBC25H2.08c.1:exon:1;Parent=SPBC25H2.08c.1;product=mitochondrial inner membrane magnesium ion transmembrane transporter Mrs2;extra_copy_number=0
+II	Liftoff	CDS	3370301	3371569	.	+	0	ID=SPBC25H2.08c.1:CDS:1;Parent=SPBC25H2.08c.1;product=mitochondrial inner membrane magnesium ion transmembrane transporter Mrs2;extra_copy_number=0
+II	Liftoff	gene	3372356	3372772	.	-	.	ID=SPBC25H2.07;Name=tif11;characterisation_status=biological role published;uniprot=P55877;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC25H2.07_0
+II	Liftoff	mRNA	3372356	3372772	.	-	.	ID=SPBC25H2.07.1;Parent=SPBC25H2.07;product=translation initiation factor eIF1A;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3372356	3372772	.	-	.	ID=SPBC25H2.07.1:exon:1;Parent=SPBC25H2.07.1;product=translation initiation factor eIF1A;extra_copy_number=0
+II	Liftoff	CDS	3372356	3372772	.	-	0	ID=SPBC25H2.07.1:CDS:1;Parent=SPBC25H2.07.1;product=translation initiation factor eIF1A;extra_copy_number=0

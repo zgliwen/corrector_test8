@@ -1,0 +1,32 @@
+II	Liftoff	gene	4160110	4161079	.	+	.	ID=SPBC215.15;Name=sec13;characterisation_status=biological role published;uniprot=O94319;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC215.15_0
+II	Liftoff	mRNA	4160110	4161079	.	+	.	ID=SPBC215.15.1;Parent=SPBC215.15;product=GATOR2-SEACAT complex/COPII-coated vesicle component/nuclear pore outer ring WD repeat protein Sec13;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	4160222	4161079	.	+	.	ID=SPBC215.15.1:exon:2;Parent=SPBC215.15.1;product=GATOR2-SEACAT complex/COPII-coated vesicle component/nuclear pore outer ring WD repeat protein Sec13;extra_copy_number=0
+II	Liftoff	CDS	4160222	4161079	.	+	0	ID=SPBC215.15.1:CDS:2;Parent=SPBC215.15.1;product=GATOR2-SEACAT complex/COPII-coated vesicle component/nuclear pore outer ring WD repeat protein Sec13;extra_copy_number=0
+II	Liftoff	gene	4161428	4164235	.	-	.	ID=SPBC1347.01c;Name=rev1;characterisation_status=biological role published;uniprot=O94623;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1347.01c_0
+II	Liftoff	mRNA	4161428	4164235	.	-	.	ID=SPBC1347.01c.1;Parent=SPBC1347.01c;product=deoxycytidyl transferase Rev1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	4161428	4164235	.	-	.	ID=SPBC1347.01c.1:exon:1;Parent=SPBC1347.01c.1;product=deoxycytidyl transferase Rev1;extra_copy_number=0
+II	Liftoff	CDS	4161428	4164235	.	-	0	ID=SPBC1347.01c.1:CDS:1;Parent=SPBC1347.01c.1;product=deoxycytidyl transferase Rev1;extra_copy_number=0
+II	Liftoff	gene	4164634	4165719	.	+	.	ID=SPBC1347.02;Name=ani1;characterisation_status=biological role published;uniprot=O74191;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1347.02_0
+II	Liftoff	mRNA	4164634	4165719	.	+	.	ID=SPBC1347.02.1;Parent=SPBC1347.02;product=nucleophosmin-like histone chaperone/CENP-A amino terminus domain (NTD) isomerase Ani1/Fkbp39;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	4164634	4165719	.	+	.	ID=SPBC1347.02.1:exon:1;Parent=SPBC1347.02.1;product=nucleophosmin-like histone chaperone/CENP-A amino terminus domain (NTD) isomerase Ani1/Fkbp39;extra_copy_number=0
+II	Liftoff	CDS	4164634	4165719	.	+	0	ID=SPBC1347.02.1:CDS:1;Parent=SPBC1347.02.1;product=nucleophosmin-like histone chaperone/CENP-A amino terminus domain (NTD) isomerase Ani1/Fkbp39;extra_copy_number=0
+II	TBtools	gene	4166395	4167419	.	+	.	ID=SPBC1347.03;Name=meu14;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1347.03_0
+II	GSAman	mRNA	4166395	4167419	.	+	.	ID=SPBC1347.03.1;Parent=SPBC1347.03;product=sporulation specific PIL domain protein Meu14;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+II	GSAman	exon	4166395	4166452	.	+	.	ID=SPBC1347.03.1:exon:1;Parent=SPBC1347.03.1;product=sporulation specific PIL domain protein Meu14;extra_copy_number=0
+II	GSAman	exon	4166494	4167419	.	+	.	ID=SPBC1347.03.1:exon:2;Parent=SPBC1347.03.1;product=sporulation specific PIL domain protein Meu14;extra_copy_number=0
+II	GSAman	CDS	4166395	4166452	.	+	0	ID=SPBC1347.03.1:CDS:1;Parent=SPBC1347.03.1;product=sporulation specific PIL domain protein Meu14;extra_copy_number=0
+II	GSAman	CDS	4166494	4167419	.	+	2	ID=SPBC1347.03.1:CDS:2;Parent=SPBC1347.03.1;product=sporulation specific PIL domain protein Meu14;extra_copy_number=0
+II	Liftoff	gene	4168107	4169150	.	+	.	ID=SPBC1347.04;Name=tim54;characterisation_status=biological role inferred;uniprot=O94624;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1347.04_0
+II	Liftoff	mRNA	4168107	4169150	.	+	.	ID=SPBC1347.04.1;Parent=SPBC1347.04;product=TIM22 inner membrane protein insertion complex subunit Tim54;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	4168107	4169150	.	+	.	ID=SPBC1347.04.1:exon:1;Parent=SPBC1347.04.1;product=TIM22 inner membrane protein insertion complex subunit Tim54;extra_copy_number=0
+II	Liftoff	CDS	4168107	4169150	.	+	0	ID=SPBC1347.04.1:CDS:1;Parent=SPBC1347.04.1;product=TIM22 inner membrane protein insertion complex subunit Tim54;extra_copy_number=0
+II	Liftoff	gene	4169362	4170742	.	-	.	ID=SPBC1347.05c;Name=scj1;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1347.05c_0
+II	Liftoff	mRNA	4169362	4170742	.	-	.	ID=SPBC1347.05c.1;Parent=SPBC1347.05c;product=Hsp40 family ER-associated DNAJ domain protein Scj1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	4169362	4169411	.	-	.	ID=SPBC1347.05c.1:exon:4;Parent=SPBC1347.05c.1;product=Hsp40 family ER-associated DNAJ domain protein Scj1;extra_copy_number=0
+II	Liftoff	exon	4169467	4170443	.	-	.	ID=SPBC1347.05c.1:exon:3;Parent=SPBC1347.05c.1;product=Hsp40 family ER-associated DNAJ domain protein Scj1;extra_copy_number=0
+II	Liftoff	exon	4170499	4170587	.	-	.	ID=SPBC1347.05c.1:exon:2;Parent=SPBC1347.05c.1;product=Hsp40 family ER-associated DNAJ domain protein Scj1;extra_copy_number=0
+II	Liftoff	exon	4170662	4170742	.	-	.	ID=SPBC1347.05c.1:exon:1;Parent=SPBC1347.05c.1;product=Hsp40 family ER-associated DNAJ domain protein Scj1;extra_copy_number=0
+II	Liftoff	CDS	4169362	4169411	.	-	2	ID=SPBC1347.05c.1:CDS:4;Parent=SPBC1347.05c.1;product=Hsp40 family ER-associated DNAJ domain protein Scj1;extra_copy_number=0
+II	Liftoff	CDS	4169467	4170443	.	-	1	ID=SPBC1347.05c.1:CDS:3;Parent=SPBC1347.05c.1;product=Hsp40 family ER-associated DNAJ domain protein Scj1;extra_copy_number=0
+II	Liftoff	CDS	4170499	4170587	.	-	0	ID=SPBC1347.05c.1:CDS:2;Parent=SPBC1347.05c.1;product=Hsp40 family ER-associated DNAJ domain protein Scj1;extra_copy_number=0
+II	Liftoff	CDS	4170662	4170742	.	-	0	ID=SPBC1347.05c.1:CDS:1;Parent=SPBC1347.05c.1;product=Hsp40 family ER-associated DNAJ domain protein Scj1;extra_copy_number=0

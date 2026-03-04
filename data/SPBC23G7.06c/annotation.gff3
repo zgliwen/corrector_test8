@@ -1,0 +1,34 @@
+II	Liftoff	gene	2188294	2189082	.	+	.	ID=SPBC23G7.16;Name=ctr6;characterisation_status=biological role published;uniprot=Q9USV7;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC23G7.16_0
+II	Liftoff	mRNA	2188294	2189082	.	+	.	ID=SPBC23G7.16.1;Parent=SPBC23G7.16;product=vacuolar copper exporter Ctr6;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2188541	2188801	.	+	.	ID=SPBC23G7.16.1:exon:3;Parent=SPBC23G7.16.1;product=vacuolar copper exporter Ctr6;extra_copy_number=0
+II	Liftoff	exon	2188896	2188917	.	+	.	ID=SPBC23G7.16.1:exon:4;Parent=SPBC23G7.16.1;product=vacuolar copper exporter Ctr6;extra_copy_number=0
+II	Liftoff	exon	2188990	2189082	.	+	.	ID=SPBC23G7.16.1:exon:5;Parent=SPBC23G7.16.1;product=vacuolar copper exporter Ctr6;extra_copy_number=0
+II	Liftoff	CDS	2188541	2188801	.	+	1	ID=SPBC23G7.16.1:CDS:3;Parent=SPBC23G7.16.1;product=vacuolar copper exporter Ctr6;extra_copy_number=0
+II	Liftoff	CDS	2188896	2188917	.	+	1	ID=SPBC23G7.16.1:CDS:4;Parent=SPBC23G7.16.1;product=vacuolar copper exporter Ctr6;extra_copy_number=0
+II	Liftoff	CDS	2188990	2189082	.	+	0	ID=SPBC23G7.16.1:CDS:5;Parent=SPBC23G7.16.1;product=vacuolar copper exporter Ctr6;extra_copy_number=0
+II	Liftoff	gene	2189467	2191512	.	-	.	ID=SPBC23G7.04c;Name=nif1;characterisation_status=biological role published;uniprot=P87159;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC23G7.04c_0
+II	Liftoff	mRNA	2189467	2191512	.	-	.	ID=SPBC23G7.04c.1;Parent=SPBC23G7.04c;product=SEL1/TPR repeat protein, protein kinase inhibitor Nif1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2189467	2191512	.	-	.	ID=SPBC23G7.04c.1:exon:1;Parent=SPBC23G7.04c.1;product=SEL1/TPR repeat protein, protein kinase inhibitor Nif1;extra_copy_number=0
+II	Liftoff	CDS	2189467	2191512	.	-	0	ID=SPBC23G7.04c.1:CDS:1;Parent=SPBC23G7.04c.1;product=SEL1/TPR repeat protein, protein kinase inhibitor Nif1;extra_copy_number=0
+II	Liftoff	gene	2193647	2194191	.	+	.	ID=SPBC23G7.05;Name=sui1;characterisation_status=biological role published;uniprot=P79060;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC23G7.05_0
+II	Liftoff	mRNA	2193647	2194191	.	+	.	ID=SPBC23G7.05.1;Parent=SPBC23G7.05;product=translation initiation factor eIF1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2193647	2193677	.	+	.	ID=SPBC23G7.05.1:exon:1;Parent=SPBC23G7.05.1;product=translation initiation factor eIF1;extra_copy_number=0
+II	Liftoff	exon	2193893	2194191	.	+	.	ID=SPBC23G7.05.1:exon:2;Parent=SPBC23G7.05.1;product=translation initiation factor eIF1;extra_copy_number=0
+II	Liftoff	CDS	2193647	2193677	.	+	0	ID=SPBC23G7.05.1:CDS:1;Parent=SPBC23G7.05.1;product=translation initiation factor eIF1;extra_copy_number=0
+II	Liftoff	CDS	2193893	2194191	.	+	2	ID=SPBC23G7.05.1:CDS:2;Parent=SPBC23G7.05.1;product=translation initiation factor eIF1;extra_copy_number=0
+II	Liftoff	gene	2194469	2196808	.	-	.	ID=SPBC23G7.06c;Name=nvj2;characterisation_status=biological role inferred;uniprot=O94464;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=0.999;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC23G7.06c_0
+II	Liftoff	mRNA	2194469	2196808	.	-	.	ID=SPBC23G7.06c.1;Parent=SPBC23G7.06c;product=nucleus-vacuole junction protein Nvj2;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2194469	2196808	.	-	.	ID=SPBC23G7.06c.1:exon:1;Parent=SPBC23G7.06c.1;product=nucleus-vacuole junction protein Nvj2;extra_copy_number=0
+II	Liftoff	CDS	2194469	2196808	.	-	0	ID=SPBC23G7.06c.1:CDS:1;Parent=SPBC23G7.06c.1;product=nucleus-vacuole junction protein Nvj2;extra_copy_number=0
+II	Liftoff	gene	2197431	2198379	.	-	.	ID=SPBC23G7.07c;Name=cms1;characterisation_status=biological role inferred;uniprot=O94465;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC23G7.07c_0
+II	Liftoff	mRNA	2197431	2198379	.	-	.	ID=SPBC23G7.07c.1;Parent=SPBC23G7.07c;product=U3-containing 90S preribosome complex subunit Cms1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2197431	2197606	.	-	.	ID=SPBC23G7.07c.1:exon:3;Parent=SPBC23G7.07c.1;product=U3-containing 90S preribosome complex subunit Cms1;extra_copy_number=0
+II	Liftoff	exon	2197666	2197980	.	-	.	ID=SPBC23G7.07c.1:exon:2;Parent=SPBC23G7.07c.1;product=U3-containing 90S preribosome complex subunit Cms1;extra_copy_number=0
+II	Liftoff	exon	2198037	2198379	.	-	.	ID=SPBC23G7.07c.1:exon:1;Parent=SPBC23G7.07c.1;product=U3-containing 90S preribosome complex subunit Cms1;extra_copy_number=0
+II	Liftoff	CDS	2197431	2197606	.	-	2	ID=SPBC23G7.07c.1:CDS:3;Parent=SPBC23G7.07c.1;product=U3-containing 90S preribosome complex subunit Cms1;extra_copy_number=0
+II	Liftoff	CDS	2197666	2197980	.	-	2	ID=SPBC23G7.07c.1:CDS:2;Parent=SPBC23G7.07c.1;product=U3-containing 90S preribosome complex subunit Cms1;extra_copy_number=0
+II	Liftoff	CDS	2198037	2198379	.	-	0	ID=SPBC23G7.07c.1:CDS:1;Parent=SPBC23G7.07c.1;product=U3-containing 90S preribosome complex subunit Cms1;extra_copy_number=0
+II	Liftoff	gene	2198829	2200916	.	-	.	ID=SPBC23G7.08c;Name=rga7;characterisation_status=biological role published;uniprot=O94466;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC23G7.08c_0
+II	Liftoff	mRNA	2198829	2200916	.	-	.	ID=SPBC23G7.08c.1;Parent=SPBC23G7.08c;product=RhoGAP Rga7;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2198829	2200916	.	-	.	ID=SPBC23G7.08c.1:exon:1;Parent=SPBC23G7.08c.1;product=RhoGAP Rga7;extra_copy_number=0
+II	Liftoff	CDS	2198829	2200916	.	-	0	ID=SPBC23G7.08c.1:CDS:1;Parent=SPBC23G7.08c.1;product=RhoGAP Rga7;extra_copy_number=0

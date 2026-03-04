@@ -1,0 +1,34 @@
+I	Liftoff	gene	1044675	1046660	.	+	.	ID=SPAC23C4.02;Name=crn1;characterisation_status=biological role published;uniprot=O13923;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC23C4.02_0
+I	Liftoff	mRNA	1044675	1046660	.	+	.	ID=SPAC23C4.02.1;Parent=SPAC23C4.02;product=actin binding WD repeat protein, coronin Crn1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=crn1
+I	Liftoff	exon	1044675	1044708	.	+	.	ID=SPAC23C4.02.1:exon:1;Parent=SPAC23C4.02.1;product=actin binding WD repeat protein, coronin Crn1;extra_copy_number=0;Name=crn1
+I	Liftoff	exon	1044751	1044803	.	+	.	ID=SPAC23C4.02.1:exon:2;Parent=SPAC23C4.02.1;product=actin binding WD repeat protein, coronin Crn1;extra_copy_number=0;Name=crn1
+I	Liftoff	exon	1044852	1045079	.	+	.	ID=SPAC23C4.02.1:exon:3;Parent=SPAC23C4.02.1;product=actin binding WD repeat protein, coronin Crn1;extra_copy_number=0;Name=crn1
+I	Liftoff	exon	1045121	1045209	.	+	.	ID=SPAC23C4.02.1:exon:4;Parent=SPAC23C4.02.1;product=actin binding WD repeat protein, coronin Crn1;extra_copy_number=0;Name=crn1
+I	Liftoff	exon	1045259	1046660	.	+	.	ID=SPAC23C4.02.1:exon:5;Parent=SPAC23C4.02.1;product=actin binding WD repeat protein, coronin Crn1;extra_copy_number=0;Name=crn1
+I	Liftoff	CDS	1044675	1044708	.	+	0	ID=SPAC23C4.02.1:CDS:1;Parent=SPAC23C4.02.1;product=actin binding WD repeat protein, coronin Crn1;extra_copy_number=0;Name=crn1
+I	Liftoff	CDS	1044751	1044803	.	+	2	ID=SPAC23C4.02.1:CDS:2;Parent=SPAC23C4.02.1;product=actin binding WD repeat protein, coronin Crn1;extra_copy_number=0;Name=crn1
+I	Liftoff	CDS	1044852	1045079	.	+	0	ID=SPAC23C4.02.1:CDS:3;Parent=SPAC23C4.02.1;product=actin binding WD repeat protein, coronin Crn1;extra_copy_number=0;Name=crn1
+I	Liftoff	CDS	1045121	1045209	.	+	0	ID=SPAC23C4.02.1:CDS:4;Parent=SPAC23C4.02.1;product=actin binding WD repeat protein, coronin Crn1;extra_copy_number=0;Name=crn1
+I	Liftoff	CDS	1045259	1046660	.	+	1	ID=SPAC23C4.02.1:CDS:5;Parent=SPAC23C4.02.1;product=actin binding WD repeat protein, coronin Crn1;extra_copy_number=0;Name=crn1
+I	Liftoff	gene	1046789	1048255	.	+	.	ID=SPAC23C4.03;Name=hrk1;characterisation_status=biological role published;uniprot=O13924;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC23C4.03_0
+I	Liftoff	mRNA	1046789	1048255	.	+	.	ID=SPAC23C4.03.1;Parent=SPAC23C4.03;product=haspin related kinase Hrk1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=hrk1
+I	Liftoff	exon	1046789	1048255	.	+	.	ID=SPAC23C4.03.1:exon:1;Parent=SPAC23C4.03.1;product=haspin related kinase Hrk1;extra_copy_number=0;Name=hrk1
+I	Liftoff	CDS	1046789	1048255	.	+	0	ID=SPAC23C4.03.1:CDS:1;Parent=SPAC23C4.03.1;product=haspin related kinase Hrk1;extra_copy_number=0;Name=hrk1
+I	TBtools	gene	1048641	1049001	.	+	.	ID=SPAC23C4.04c;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC23C4.04c_0;Name=SPAC23C4.04c
+I	GSAman	mRNA	1048641	1049001	.	+	.	ID=SPAC23C4.04c.1;Parent=SPAC23C4.04c;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=SPAC23C4.04c
+I	GSAman	exon	1048641	1048712	.	+	.	ID=SPAC23C4.04c.1:exon:1;Parent=SPAC23C4.04c.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPAC23C4.04c
+I	GSAman	exon	1048802	1048836	.	+	.	ID=SPAC23C4.04c.1:exon:2;Parent=SPAC23C4.04c.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPAC23C4.04c
+I	GSAman	exon	1048890	1049001	.	+	.	ID=SPAC23C4.04c.1:exon:3;Parent=SPAC23C4.04c.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPAC23C4.04c
+I	GSAman	CDS	1048641	1048712	.	+	0	ID=SPAC23C4.04c.1:CDS:1;Parent=SPAC23C4.04c.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPAC23C4.04c
+I	GSAman	CDS	1048802	1048836	.	+	0	ID=SPAC23C4.04c.1:CDS:2;Parent=SPAC23C4.04c.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPAC23C4.04c
+I	GSAman	CDS	1048890	1049001	.	+	1	ID=SPAC23C4.04c.1:CDS:3;Parent=SPAC23C4.04c.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPAC23C4.04c
+I	Liftoff	gene	1049326	1050675	.	-	.	ID=SPAC23C4.05c;Name=les1;characterisation_status=biological role published;uniprot=O94559;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC23C4.05c_0
+I	Liftoff	mRNA	1049326	1050675	.	-	.	ID=SPAC23C4.05c.1;Parent=SPAC23C4.05c;product=nuclear bridge Ish domain protein Les1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=les1
+I	Liftoff	exon	1049326	1050554	.	-	.	ID=SPAC23C4.05c.1:exon:2;Parent=SPAC23C4.05c.1;product=nuclear bridge Ish domain protein Les1;extra_copy_number=0;Name=les1
+I	Liftoff	exon	1050609	1050675	.	-	.	ID=SPAC23C4.05c.1:exon:1;Parent=SPAC23C4.05c.1;product=nuclear bridge Ish domain protein Les1;extra_copy_number=0;Name=les1
+I	Liftoff	CDS	1049326	1050554	.	-	2	ID=SPAC23C4.05c.1:CDS:2;Parent=SPAC23C4.05c.1;product=nuclear bridge Ish domain protein Les1;extra_copy_number=0;Name=les1
+I	Liftoff	CDS	1050609	1050675	.	-	0	ID=SPAC23C4.05c.1:CDS:1;Parent=SPAC23C4.05c.1;product=nuclear bridge Ish domain protein Les1;extra_copy_number=0;Name=les1
+I	Liftoff	gene	1051159	1052142	.	-	.	ID=SPAC23C4.06c;Name=efm6;characterisation_status=biological role inferred;uniprot=O13926;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC23C4.06c_0
+I	Liftoff	mRNA	1051159	1052142	.	-	.	ID=SPAC23C4.06c.1;Parent=SPAC23C4.06c;product=translation elongation factor EF-1 alpha (eEF1A) lysine 390 methyltransferase Efm6;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=efm6
+I	Liftoff	exon	1051159	1052142	.	-	.	ID=SPAC23C4.06c.1:exon:1;Parent=SPAC23C4.06c.1;product=translation elongation factor EF-1 alpha (eEF1A) lysine 390 methyltransferase Efm6;extra_copy_number=0;Name=efm6
+I	Liftoff	CDS	1051159	1052142	.	-	0	ID=SPAC23C4.06c.1:CDS:1;Parent=SPAC23C4.06c.1;product=translation elongation factor EF-1 alpha (eEF1A) lysine 390 methyltransferase Efm6;extra_copy_number=0;Name=efm6

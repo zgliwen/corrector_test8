@@ -1,0 +1,30 @@
+II	TBtools	gene	3132558	3133288	.	-	.	ID=SPBC15D4.13c;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC15D4.13c_0
+II	GSAman	mRNA	3132558	3133288	.	-	.	ID=SPBC15D4.13c.1;Parent=SPBC15D4.13c;product=activating signal cointegrator 1 complex subunit, human ASCC1 ortholog;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+II	GSAman	exon	3132931	3133288	.	-	.	ID=SPBC15D4.13c.1:exon:1;Parent=SPBC15D4.13c.1;product=activating signal cointegrator 1 complex subunit, human ASCC1 ortholog;extra_copy_number=0
+II	GSAman	CDS	3132931	3133288	.	-	0	ID=SPBC15D4.13c.1:CDS:1;Parent=SPBC15D4.13c.1;product=activating signal cointegrator 1 complex subunit, human ASCC1 ortholog;extra_copy_number=0
+II	Liftoff	gene	3133947	3135931	.	+	.	ID=SPBC15D4.14;Name=taf51;characterisation_status=biological role published;uniprot=O74319;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC15D4.14_0
+II	Liftoff	mRNA	3133947	3135931	.	+	.	ID=SPBC15D4.14.1;Parent=SPBC15D4.14;product=transcription factor TFIID complex subunit Taf5-like;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3133947	3135419	.	+	.	ID=SPBC15D4.14.1:exon:1;Parent=SPBC15D4.14.1;product=transcription factor TFIID complex subunit Taf5-like;extra_copy_number=0
+II	Liftoff	exon	3135476	3135931	.	+	.	ID=SPBC15D4.14.1:exon:2;Parent=SPBC15D4.14.1;product=transcription factor TFIID complex subunit Taf5-like;extra_copy_number=0
+II	Liftoff	CDS	3133947	3135419	.	+	0	ID=SPBC15D4.14.1:CDS:1;Parent=SPBC15D4.14.1;product=transcription factor TFIID complex subunit Taf5-like;extra_copy_number=0
+II	Liftoff	CDS	3135476	3135931	.	+	0	ID=SPBC15D4.14.1:CDS:2;Parent=SPBC15D4.14.1;product=transcription factor TFIID complex subunit Taf5-like;extra_copy_number=0
+II	Liftoff	gene	3136194	3137176	.	+	.	ID=SPBC15D4.15;Name=pho2;characterisation_status=biological role published;uniprot=Q00472;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC15D4.15_0
+II	Liftoff	mRNA	3136194	3137176	.	+	.	ID=SPBC15D4.15.1;Parent=SPBC15D4.15;product=4-phosphoerythronate phosphatase/2-phosphoglycolate phophatase, involved in detoxification of glycolytic by-products;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3136194	3136272	.	+	.	ID=SPBC15D4.15.1:exon:1;Parent=SPBC15D4.15.1;product=4-phosphoerythronate phosphatase/2-phosphoglycolate phophatase, involved in detoxification of glycolytic by-products;extra_copy_number=0
+II	Liftoff	exon	3136320	3136388	.	+	.	ID=SPBC15D4.15.1:exon:2;Parent=SPBC15D4.15.1;product=4-phosphoerythronate phosphatase/2-phosphoglycolate phophatase, involved in detoxification of glycolytic by-products;extra_copy_number=0
+II	Liftoff	exon	3136428	3137176	.	+	.	ID=SPBC15D4.15.1:exon:3;Parent=SPBC15D4.15.1;product=4-phosphoerythronate phosphatase/2-phosphoglycolate phophatase, involved in detoxification of glycolytic by-products;extra_copy_number=0
+II	Liftoff	CDS	3136194	3136272	.	+	0	ID=SPBC15D4.15.1:CDS:1;Parent=SPBC15D4.15.1;product=4-phosphoerythronate phosphatase/2-phosphoglycolate phophatase, involved in detoxification of glycolytic by-products;extra_copy_number=0
+II	Liftoff	CDS	3136320	3136388	.	+	2	ID=SPBC15D4.15.1:CDS:2;Parent=SPBC15D4.15.1;product=4-phosphoerythronate phosphatase/2-phosphoglycolate phophatase, involved in detoxification of glycolytic by-products;extra_copy_number=0
+II	Liftoff	CDS	3136428	3137176	.	+	2	ID=SPBC15D4.15.1:CDS:3;Parent=SPBC15D4.15.1;product=4-phosphoerythronate phosphatase/2-phosphoglycolate phophatase, involved in detoxification of glycolytic by-products;extra_copy_number=0
+II	Liftoff	gene	3138054	3140717	.	+	.	ID=SPBC13E7.01;Name=cwf22;characterisation_status=biological role published;uniprot=Q9P6R9;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=0.999;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC13E7.01_0
+II	Liftoff	mRNA	3138054	3140717	.	+	.	ID=SPBC13E7.01.1;Parent=SPBC13E7.01;product=splicing factor Cwf22;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3138054	3140717	.	+	.	ID=SPBC13E7.01.1:exon:1;Parent=SPBC13E7.01.1;product=splicing factor Cwf22;extra_copy_number=0
+II	Liftoff	CDS	3138054	3140717	.	+	0	ID=SPBC13E7.01.1:CDS:1;Parent=SPBC13E7.01.1;product=splicing factor Cwf22;extra_copy_number=0
+II	Liftoff	gene	3141869	3143470	.	+	.	ID=SPBC13E7.02;Name=cwf24;characterisation_status=biological role published;uniprot=Q9P6R8;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC13E7.02_0
+II	Liftoff	mRNA	3141869	3143470	.	+	.	ID=SPBC13E7.02.1;Parent=SPBC13E7.02;product=ubiquitin-protein ligase E3/GCN5-related N acetyltransferase fusion protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3141869	3143470	.	+	.	ID=SPBC13E7.02.1:exon:1;Parent=SPBC13E7.02.1;product=ubiquitin-protein ligase E3/GCN5-related N acetyltransferase fusion protein;extra_copy_number=0
+II	Liftoff	CDS	3141869	3143470	.	+	0	ID=SPBC13E7.02.1:CDS:1;Parent=SPBC13E7.02.1;product=ubiquitin-protein ligase E3/GCN5-related N acetyltransferase fusion protein;extra_copy_number=0
+II	Liftoff	gene	3143692	3145833	.	-	.	ID=SPBC13E7.03c;Name=vts1;characterisation_status=biological role inferred;uniprot=Q9P6R7;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC13E7.03c_0
+II	Liftoff	mRNA	3143692	3145833	.	-	.	ID=SPBC13E7.03c.1;Parent=SPBC13E7.03c;product=Smaug family RNA-binding protein Vts1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3143692	3145833	.	-	.	ID=SPBC13E7.03c.1:exon:1;Parent=SPBC13E7.03c.1;product=Smaug family RNA-binding protein Vts1;extra_copy_number=0
+II	Liftoff	CDS	3143692	3145833	.	-	0	ID=SPBC13E7.03c.1:CDS:1;Parent=SPBC13E7.03c.1;product=Smaug family RNA-binding protein Vts1;extra_copy_number=0

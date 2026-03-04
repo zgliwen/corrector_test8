@@ -1,0 +1,34 @@
+I	Liftoff	gene	682880	687821	.	+	.	ID=SPAC1D4.14;Name=tho2;characterisation_status=biological role inferred;uniprot=Q09779;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1D4.14_0
+I	Liftoff	mRNA	682880	687821	.	+	.	ID=SPAC1D4.14.1;Parent=SPAC1D4.14;product=THO complex subunit Tho2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	682984	687821	.	+	.	ID=SPAC1D4.14.1:exon:2;Parent=SPAC1D4.14.1;product=THO complex subunit Tho2;extra_copy_number=0
+I	Liftoff	CDS	682984	687821	.	+	2	ID=SPAC1D4.14.1:CDS:2;Parent=SPAC1D4.14.1;product=THO complex subunit Tho2;extra_copy_number=0
+I	Liftoff	gene	688040	690739	.	-	.	ID=SPAC22F3.13;Name=tsc1;characterisation_status=biological role published;uniprot=Q09778;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC22F3.13_0
+I	Liftoff	mRNA	688040	690739	.	-	.	ID=SPAC22F3.13.1;Parent=SPAC22F3.13;product=Rheb GAP, hamartin Tsc1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	688040	690739	.	-	.	ID=SPAC22F3.13.1:exon:1;Parent=SPAC22F3.13.1;product=Rheb GAP, hamartin Tsc1;extra_copy_number=0
+I	Liftoff	CDS	688040	690739	.	-	0	ID=SPAC22F3.13.1:CDS:1;Parent=SPAC22F3.13.1;product=Rheb GAP, hamartin Tsc1;extra_copy_number=0
+I	Liftoff	gene	692677	694122	.	+	.	ID=SPAC22F3.12c;Name=rgs1;characterisation_status=biological role published;uniprot=Q09777;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC22F3.12c_0
+I	Liftoff	mRNA	692677	694122	.	+	.	ID=SPAC22F3.12c.1;Parent=SPAC22F3.12c;product=regulator of G-protein signaling Rgs1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	692677	694122	.	+	.	ID=SPAC22F3.12c.1:exon:1;Parent=SPAC22F3.12c.1;product=regulator of G-protein signaling Rgs1;extra_copy_number=0
+I	Liftoff	CDS	692677	694122	.	+	0	ID=SPAC22F3.12c.1:CDS:1;Parent=SPAC22F3.12c.1;product=regulator of G-protein signaling Rgs1;extra_copy_number=0
+I	Liftoff	gene	695375	695946	.	+	.	ID=SPAC22F3.11c;Name=snu23;characterisation_status=biological role published;uniprot=Q09776;so_term_name=protein_coding_gene;coverage=0.998;sequence_ID=0.998;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC22F3.11c_0
+I	Liftoff	mRNA	695375	695946	.	+	.	ID=SPAC22F3.11c.1;Parent=SPAC22F3.11c;product=U4/U6 x U5 tri-snRNP complex subunit Snu23;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	695375	695609	.	+	.	ID=SPAC22F3.11c.1:exon:1;Parent=SPAC22F3.11c.1;product=U4/U6 x U5 tri-snRNP complex subunit Snu23;extra_copy_number=0
+I	Liftoff	exon	695660	695946	.	+	.	ID=SPAC22F3.11c.1:exon:2;Parent=SPAC22F3.11c.1;product=U4/U6 x U5 tri-snRNP complex subunit Snu23;extra_copy_number=0
+I	Liftoff	CDS	695375	695609	.	+	0	ID=SPAC22F3.11c.1:CDS:1;Parent=SPAC22F3.11c.1;product=U4/U6 x U5 tri-snRNP complex subunit Snu23;extra_copy_number=0
+I	Liftoff	CDS	695660	695946	.	+	2	ID=SPAC22F3.11c.1:CDS:2;Parent=SPAC22F3.11c.1;product=U4/U6 x U5 tri-snRNP complex subunit Snu23;extra_copy_number=0
+I	Liftoff	gene	696510	698770	.	+	.	ID=SPAC22F3.10c;Name=gcs1;characterisation_status=biological role published;uniprot=Q09768;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC22F3.10c_0
+I	Liftoff	mRNA	696510	698770	.	+	.	ID=SPAC22F3.10c.1;Parent=SPAC22F3.10c;product=glutamate-cysteine ligase Gcs1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	696510	696593	.	+	.	ID=SPAC22F3.10c.1:exon:1;Parent=SPAC22F3.10c.1;product=glutamate-cysteine ligase Gcs1;extra_copy_number=0
+I	Liftoff	exon	696845	698770	.	+	.	ID=SPAC22F3.10c.1:exon:2;Parent=SPAC22F3.10c.1;product=glutamate-cysteine ligase Gcs1;extra_copy_number=0
+I	Liftoff	CDS	696510	696593	.	+	0	ID=SPAC22F3.10c.1:CDS:1;Parent=SPAC22F3.10c.1;product=glutamate-cysteine ligase Gcs1;extra_copy_number=0
+I	Liftoff	CDS	696845	698770	.	+	0	ID=SPAC22F3.10c.1:CDS:2;Parent=SPAC22F3.10c.1;product=glutamate-cysteine ligase Gcs1;extra_copy_number=0
+I	Liftoff	gene	699093	701230	.	+	.	ID=SPAC22F3.09c;Name=res2;characterisation_status=biological role published;uniprot=P41412;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC22F3.09c_0
+I	Liftoff	mRNA	699093	701230	.	+	.	ID=SPAC22F3.09c.1;Parent=SPAC22F3.09c;product=MBF transcription factor complex subunit Res2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	699093	699324	.	+	.	ID=SPAC22F3.09c.1:exon:1;Parent=SPAC22F3.09c.1;product=MBF transcription factor complex subunit Res2;extra_copy_number=0
+I	Liftoff	exon	699489	701230	.	+	.	ID=SPAC22F3.09c.1:exon:2;Parent=SPAC22F3.09c.1;product=MBF transcription factor complex subunit Res2;extra_copy_number=0
+I	Liftoff	CDS	699093	699324	.	+	0	ID=SPAC22F3.09c.1:CDS:1;Parent=SPAC22F3.09c.1;product=MBF transcription factor complex subunit Res2;extra_copy_number=0
+I	Liftoff	CDS	699489	701230	.	+	2	ID=SPAC22F3.09c.1:CDS:2;Parent=SPAC22F3.09c.1;product=MBF transcription factor complex subunit Res2;extra_copy_number=0
+I	Liftoff	gene	701983	703428	.	+	.	ID=SPAC22F3.08c;Name=rok1;characterisation_status=biological role inferred;uniprot=Q09775;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC22F3.08c_0
+I	Liftoff	mRNA	701983	703428	.	+	.	ID=SPAC22F3.08c.1;Parent=SPAC22F3.08c;product=ATP-dependent RNA helicase Rok1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	701983	703428	.	+	.	ID=SPAC22F3.08c.1:exon:1;Parent=SPAC22F3.08c.1;product=ATP-dependent RNA helicase Rok1;extra_copy_number=0
+I	Liftoff	CDS	701983	703428	.	+	0	ID=SPAC22F3.08c.1:CDS:1;Parent=SPAC22F3.08c.1;product=ATP-dependent RNA helicase Rok1;extra_copy_number=0

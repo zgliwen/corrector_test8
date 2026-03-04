@@ -1,0 +1,2448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gene Correction Project</title>
+    <style>
+        body { font-family: sans-serif; margin: 40px; }
+        h1 { border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        ul { list-style-type: none; padding: 0; }
+        li { margin: 5px 0; }
+        a { text-decoration: none; color: #007bff; font-size: 1.1em; }
+        a:hover { text-decoration: underline; }
+        .search-box { margin-bottom: 20px; padding: 10px; font-size: 16px; width: 100%; max-width: 300px; }
+    </style>
+</head>
+<body>
+    <h1>Corrected Genes (140)</h1>
+    
+    <div style="margin: 10px 0 20px 0;">
+        <div style="font-weight:bold; margin-bottom:6px;">Summary (All corrected genes)</div>
+        <object data="index_summary.pdf" type="application/pdf" style="width:100%; height:10cm; border:1px solid #ddd; border-radius:6px;">
+            <a href="index_summary.pdf" target="_blank">Open Summary PDF</a>
+        </object>
+    </div>
+    
+    <input type="text" id="search" class="search-box" placeholder="Search gene ID or name..." onkeyup="filterList()">
+    <div style="margin:10px 0;">
+        <label><input type="checkbox" id="filter-af" onchange="filterList()"> AlphaFold</label>
+        <label style="margin-left:10px;"><input type="checkbox" id="filter-pae" onchange="filterList()"> PAE</label>
+        <label style="margin-left:10px;"><input type="checkbox" id="filter-summary" onchange="filterList()"> Summary</label>
+    </div>
+    <table id="gene-table" style="width:100%; border-collapse: collapse;">
+        <thead>
+            <tr style="text-align:left; border-bottom:1px solid #eee;">
+                <th style="padding:6px;">Gene</th>
+                <th style="padding:6px;">Name</th>
+				<th style="padding:6px;">Feature type</th>
+                <th style="padding:6px;">Product</th>
+                <th style="padding:6px;">Flags</th>
+            </tr>
+        </thead>
+        <tbody>
+        
+            <tr class="gene-row" 
+                data-id="SPAC212.11" 
+                data-name="tlh1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC212.11.html">SPAC212.11</a></td>
+                <td style="padding:6px;">tlh1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">RecQ type DNA helicase</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC212.10" 
+                data-name="" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC212.10.html">SPAC212.10</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">pseudogene malic acid transport protein</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC212.09c" 
+                data-name="" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC212.09c.html">SPAC212.09c</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">pseudogene, malic enzyme with 2 frameshifts</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC212.06c" 
+                data-name="" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC212.06c.html">SPAC212.06c</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">pseudogene DNA helicase in rearranged telomeric region, truncated</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC212.02" 
+                data-name="" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC212.02.html">SPAC212.02</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">Schizosaccharomyces pombe specific protein</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC977.01" 
+                data-name="ftm1" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC977.01.html">SPAC977.01</a></td>
+                <td style="padding:6px;">ftm1</td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">sub-telomeric 5Tm protein family Ftm1</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC977.18" 
+                data-name="" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC977.18.html">SPAC977.18</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">conserved fungal protein, UPF0768 family</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC977.06" 
+                data-name="wdk3" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC977.06.html">SPAC977.06</a></td>
+                <td style="padding:6px;">wdk3</td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">S. pombe specific DUF999 family protein 3</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC1F8.07c" 
+                data-name="pdc101" 
+                data-af="1"
+                data-pae="1"
+                data-summary="1">
+                <td style="padding:6px;"><a href="pages/SPAC1F8.07c.html">SPAC1F8.07c</a></td>
+                <td style="padding:6px;">pdc101</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">pyruvate decarboxylase</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    <span style="background:#fff6e6; padding:2px 6px; border-radius:4px;">Summary</span>
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC11D3.11c" 
+                data-name="" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC11D3.11c.html">SPAC11D3.11c</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">DNA-binding transcription factor, zn(2)-C6 fungal-type, truncated</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC5H10.06c" 
+                data-name="adh4" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC5H10.06c.html">SPAC5H10.06c</a></td>
+                <td style="padding:6px;">adh4</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">mitochondrial alcohol dehydrogenase/NADH dehydrogenase Adh4</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC18B11.05" 
+                data-name="gpi18" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC18B11.05.html">SPAC18B11.05</a></td>
+                <td style="padding:6px;">gpi18</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">pig-V, dol-P-Man:Man(1)GlcN-acyl-PI alpha-1,6-mannosyltransferase</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC13C5.03" 
+                data-name="tht1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="1">
+                <td style="padding:6px;"><a href="pages/SPAC13C5.03.html">SPAC13C5.03</a></td>
+                <td style="padding:6px;">tht1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">nuclear membrane protein involved in karyogamy Tht1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    <span style="background:#fff6e6; padding:2px 6px; border-radius:4px;">Summary</span>
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC22F3.11c" 
+                data-name="snu23" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC22F3.11c.html">SPAC22F3.11c</a></td>
+                <td style="padding:6px;">snu23</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">U4/U6 x U5 tri-snRNP complex subunit Snu23</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC22F3.15" 
+                data-name="aim41" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC22F3.15.html">SPAC22F3.15</a></td>
+                <td style="padding:6px;">aim41</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">mitochondrial protein, implicated in tRNA metabolism Aim41</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC23G3.02c" 
+                data-name="sib1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="1">
+                <td style="padding:6px;"><a href="pages/SPAC23G3.02c.html">SPAC23G3.02c</a></td>
+                <td style="padding:6px;">sib1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">ferrichrome synthetase Sib1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    <span style="background:#fff6e6; padding:2px 6px; border-radius:4px;">Summary</span>
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC23C4.04c" 
+                data-name="" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC23C4.04c.html">SPAC23C4.04c</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">Schizosaccharomyces pombe specific protein</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC56F8.07" 
+                data-name="ema19" 
+                data-af="1"
+                data-pae="1"
+                data-summary="1">
+                <td style="padding:6px;"><a href="pages/SPAC56F8.07.html">SPAC56F8.07</a></td>
+                <td style="padding:6px;">ema19</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">ER membrane integral protein involved in protein targeting to mitochondrion Ema19</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    <span style="background:#fff6e6; padding:2px 6px; border-radius:4px;">Summary</span>
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC22A12.08c" 
+                data-name="crd1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC22A12.08c.html">SPAC22A12.08c</a></td>
+                <td style="padding:6px;">crd1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">cardiolipin synthase/ hydrolase fusion protein Crd1 OR mitochondrial hydrolase, N-terminal portion of Crd1 fusion protein</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC10F6.16" 
+                data-name="igo1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC10F6.16.html">SPAC10F6.16</a></td>
+                <td style="padding:6px;">igo1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">serine/threonine protein phosphatase inhibitor, endosulfine Igo1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC1420.02c" 
+                data-name="cct5" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC1420.02c.html">SPAC1420.02c</a></td>
+                <td style="padding:6px;">cct5</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">chaperonin-containing T-complex epsilon subunit Cct5</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC19E9.01c" 
+                data-name="nup40" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC19E9.01c.html">SPAC19E9.01c</a></td>
+                <td style="padding:6px;">nup40</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">nucleoporin Nup40</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC20G8.02" 
+                data-name="" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC20G8.02.html">SPAC20G8.02</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">mitochondrial DDHD family phospholipase</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC3A12.04c" 
+                data-name="rpp1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC3A12.04c.html">SPAC3A12.04c</a></td>
+                <td style="padding:6px;">rpp1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">RNase P and RNase MRP subunit p30, Rpp1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC3A12.05c" 
+                data-name="taf2" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC3A12.05c.html">SPAC3A12.05c</a></td>
+                <td style="padding:6px;">taf2</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">TATA-binding protein associated factor Taf2</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC3A12.06c" 
+                data-name="" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC3A12.06c.html">SPAC3A12.06c</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">sodium/calcium exchanger</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC57A7.13" 
+                data-name="rbm10" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC57A7.13.html">SPAC57A7.13</a></td>
+                <td style="padding:6px;">rbm10</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">RNA-binding protein Rbm10</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC23H4.21" 
+                data-name="" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC23H4.21.html">SPAC23H4.21</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">DUF4050 family protein, conserved in fungi and plants</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAP27G11.10c" 
+                data-name="nup184" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAP27G11.10c.html">SPAP27G11.10c</a></td>
+                <td style="padding:6px;">nup184</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">nucleoporin Nup184</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC1002.01" 
+                data-name="mrx11" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC1002.01.html">SPAC1002.01</a></td>
+                <td style="padding:6px;">mrx11</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">mitochondrial expression network (MIOREX) component Mrx11</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAPB1A10.03" 
+                data-name="nxt1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAPB1A10.03.html">SPAPB1A10.03</a></td>
+                <td style="padding:6px;">nxt1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">mRNA export receptor Nxt1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC3C7.02c" 
+                data-name="pil2" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC3C7.02c.html">SPAC3C7.02c</a></td>
+                <td style="padding:6px;">pil2</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">meiotic eisosome BAR domain protein Pil2</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC17G8.01c" 
+                data-name="trl1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC17G8.01c.html">SPAC17G8.01c</a></td>
+                <td style="padding:6px;">trl1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">tRNA ligase Trl1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC32A11.01" 
+                data-name="mug8" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC32A11.01.html">SPAC32A11.01</a></td>
+                <td style="padding:6px;">mug8</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">DUF1708 (GAP) family conserved fungal protein, cell division site</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC23H3.04" 
+                data-name="" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC23H3.04.html">SPAC23H3.04</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">conserved fungal multispanning membrane protein</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC823.04" 
+                data-name="rrp36" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC823.04.html">SPAC823.04</a></td>
+                <td style="padding:6px;">rrp36</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">rRNA processing protein Rrp36</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC7D4.10" 
+                data-name="vma13" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC7D4.10.html">SPAC7D4.10</a></td>
+                <td style="padding:6px;">vma13</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">V-type ATPase V1 subunit H</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC4F8.05c" 
+                data-name="mrpl28" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC4F8.05c.html">SPAC4F8.05c</a></td>
+                <td style="padding:6px;">mrpl28</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">mitochondrial ribosomal protein subunit L40</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC644.10" 
+                data-name="med11" 
+                data-af="1"
+                data-pae="1"
+                data-summary="1">
+                <td style="padding:6px;"><a href="pages/SPAC644.10.html">SPAC644.10</a></td>
+                <td style="padding:6px;">med11</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">mediator complex subunit Med11</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    <span style="background:#fff6e6; padding:2px 6px; border-radius:4px;">Summary</span>
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC6F6.19" 
+                data-name="" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC6F6.19.html">SPAC6F6.19</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">RNA-binding protein, G-patch type, human GPATCH11 ortholog</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAPB24D3.05c" 
+                data-name="" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAPB24D3.05c.html">SPAPB24D3.05c</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">ring cleavage dioxygenase, pseudogene, single frameshift and no methionine</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC589.07c" 
+                data-name="atg1801" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC589.07c.html">SPAC589.07c</a></td>
+                <td style="padding:6px;">atg1801</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">autophagy associated WD repeat protein Atg18a</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC688.08" 
+                data-name="srb8" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC688.08.html">SPAC688.08</a></td>
+                <td style="padding:6px;">srb8</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">mediator complex subunit Med12</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC1486.05" 
+                data-name="nup189" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC1486.05.html">SPAC1486.05</a></td>
+                <td style="padding:6px;">nup189</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">nucleoporin Nup98 and Nup96</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC959.04c" 
+                data-name="omh6" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC959.04c.html">SPAC959.04c</a></td>
+                <td style="padding:6px;">omh6</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">alpha-1,2-mannosyltransferase Omh6</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC3A11.09" 
+                data-name="sod22" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC3A11.09.html">SPAC3A11.09</a></td>
+                <td style="padding:6px;">sod22</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">plasma membrane sodium ion/proton antiporter Sod22</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC3A11.06" 
+                data-name="mvp1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC3A11.06.html">SPAC3A11.06</a></td>
+                <td style="padding:6px;">mvp1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">sorting nexin Mvp1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC16E8.02" 
+                data-name="mpo1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC16E8.02.html">SPAC16E8.02</a></td>
+                <td style="padding:6px;">mpo1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">ER membrane fatty acid alpha-oxygenase Mpo1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC17A2.05" 
+                data-name="osm1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC17A2.05.html">SPAC17A2.05</a></td>
+                <td style="padding:6px;">osm1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">fumarate reductase Osm1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC1071.01c" 
+                data-name="pta1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC1071.01c.html">SPAC1071.01c</a></td>
+                <td style="padding:6px;">pta1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">mRNA cleavage and polyadenylation specificity factor complex, symplekin scaffold subunit Pta1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC926.07c" 
+                data-name="dlc2" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC926.07c.html">SPAC926.07c</a></td>
+                <td style="padding:6px;">dlc2</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">dynein light chain Dlc2</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC2F3.13c" 
+                data-name="qtr2" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC2F3.13c.html">SPAC2F3.13c</a></td>
+                <td style="padding:6px;">qtr2</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">queuine tRNA-ribosyltransferase accessory subunit Qtrtd1/Qtr2</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC23A1.20" 
+                data-name="new11" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC23A1.20.html">SPAC23A1.20</a></td>
+                <td style="padding:6px;">new11</td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">Schizosaccharomyces specific protein New11</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC27F1.09c" 
+                data-name="prp10" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC27F1.09c.html">SPAC27F1.09c</a></td>
+                <td style="padding:6px;">prp10</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">U2 snRNP-associated protein SF3B1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC29E6.03c" 
+                data-name="uso1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC29E6.03c.html">SPAC29E6.03c</a></td>
+                <td style="padding:6px;">uso1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">ER to Golgi tether Uso1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC29E6.04" 
+                data-name="nnf1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC29E6.04.html">SPAC29E6.04</a></td>
+                <td style="padding:6px;">nnf1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">MIS12/MIND complex subunit Nnf1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC12B10.15c" 
+                data-name="rnh203" 
+                data-af="1"
+                data-pae="1"
+                data-summary="1">
+                <td style="padding:6px;"><a href="pages/SPAC12B10.15c.html">SPAC12B10.15c</a></td>
+                <td style="padding:6px;">rnh203</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">ribonuclease H2 complex subunit Rnh203</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    <span style="background:#fff6e6; padding:2px 6px; border-radius:4px;">Summary</span>
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC1093.04c" 
+                data-name="cca1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC1093.04c.html">SPAC1093.04c</a></td>
+                <td style="padding:6px;">cca1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">CTP 3'-tRNA nucleotidyltransferase Cca1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC30C2.04" 
+                data-name="asc1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC30C2.04.html">SPAC30C2.04</a></td>
+                <td style="padding:6px;">asc1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">cofactor for cytoplasmic methionyl-and glutamyl-tRNA synthetases Asc1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC144.02" 
+                data-name="iec1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC144.02.html">SPAC144.02</a></td>
+                <td style="padding:6px;">iec1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">Ino80 complex subunit Iec1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC20G4.05c" 
+                data-name="sel0" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC20G4.05c.html">SPAC20G4.05c</a></td>
+                <td style="padding:6px;">sel0</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">mitochondrial protein adenylyltransferase SelO</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC22E12.10c" 
+                data-name="etp1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC22E12.10c.html">SPAC22E12.10c</a></td>
+                <td style="padding:6px;">etp1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">mitochondrial [2Fe-2S] cluster assembly ferredoxin Etp1/ heme O monooxygenase Cox15, fusion protein</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC1250.02" 
+                data-name="mug95" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC1250.02.html">SPAC1250.02</a></td>
+                <td style="padding:6px;">mug95</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">Schizosaccharomyces specific protein Mug95</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC29A4.23" 
+                data-name="tdk2" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC29A4.23.html">SPAC29A4.23</a></td>
+                <td style="padding:6px;">tdk2</td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">Schizosaccharomyces specific protein</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC29A4.03c" 
+                data-name="mrps9" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC29A4.03c.html">SPAC29A4.03c</a></td>
+                <td style="padding:6px;">mrps9</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">mitochondrial ribosomal protein subunit S9</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC186.06" 
+                data-name="" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC186.06.html">SPAC186.06</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">phenazine biosynthesis PhzF protein family</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC750.05c" 
+                data-name="ftm4" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC750.05c.html">SPAC750.05c</a></td>
+                <td style="padding:6px;">ftm4</td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">sub-telomeric 5Tm protein family Ftm4</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC750.08c" 
+                data-name="" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPAC750.08c.html">SPAC750.08c</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">NAD-dependent malic enzyme</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC1348.02" 
+                data-name="ftm5" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC1348.02.html">SPBC1348.02</a></td>
+                <td style="padding:6px;">ftm5</td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">sub-telomeric 5Tm protein family Ftm5</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC1348.07" 
+                data-name="wdk7" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC1348.07.html">SPBC1348.07</a></td>
+                <td style="padding:6px;">wdk7</td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">S. pombe specific DUF999 family protein 6</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC1348.11" 
+                data-name="" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC1348.11.html">SPBC1348.11</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">membrane transporter, pseudogene</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC1348.12" 
+                data-name="" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC1348.12.html">SPBC1348.12</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">DNA-binding transcription factor</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC1348.14c" 
+                data-name="ght7" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC1348.14c.html">SPBC1348.14c</a></td>
+                <td style="padding:6px;">ght7</td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">plasma membrane hexose transmembrane transporter Ght7</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBPB21E7.02c" 
+                data-name="" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBPB21E7.02c.html">SPBPB21E7.02c</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">phosphoglycerate mutase/6-phosphofructo-2-kinase family</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBPB21E7.11" 
+                data-name="" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBPB21E7.11.html">SPBPB21E7.11</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">Schizosaccharomyces pombe specific protein</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBPB21E7.08" 
+                data-name="" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBPB21E7.08.html">SPBPB21E7.08</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC800.02" 
+                data-name="whi5" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC800.02.html">SPBC800.02</a></td>
+                <td style="padding:6px;">whi5</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">SBF complex transcription corepressor, Whi5</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC1773.09c" 
+                data-name="mug184" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC1773.09c.html">SPBC1773.09c</a></td>
+                <td style="padding:6px;">mug184</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">DNAJ domain protein, exocytosis associated Mug184</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC1271.06c" 
+                data-name="mug96" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC1271.06c.html">SPBC1271.06c</a></td>
+                <td style="padding:6px;">mug96</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">Schizosaccharomyces pombe specific protein</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC106.15" 
+                data-name="idi1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC106.15.html">SPBC106.15</a></td>
+                <td style="padding:6px;">idi1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">isopentenyl-diphosphate delta-isomerase Idi1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC582.05c" 
+                data-name="brc1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC582.05c.html">SPBC582.05c</a></td>
+                <td style="padding:6px;">brc1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">BRCT domain protein Brc1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC354.08c" 
+                data-name="rsn1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC354.08c.html">SPBC354.08c</a></td>
+                <td style="padding:6px;">rsn1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">plasma membrane calcium ion transmembrane transporter</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC530.06c" 
+                data-name="clu1" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC530.06c.html">SPBC530.06c</a></td>
+                <td style="padding:6px;">clu1</td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">clustered mitochondria ortholog Clu1</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBP35G2.04c" 
+                data-name="" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBP35G2.04c.html">SPBP35G2.04c</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">Schizosaccharomyces specific protein</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC337.02c" 
+                data-name="tdk5" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC337.02c.html">SPBC337.02c</a></td>
+                <td style="padding:6px;">tdk5</td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">tdk family toxin-antidote meiotic driver</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC337.08c" 
+                data-name="ubi4" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC337.08c.html">SPBC337.08c</a></td>
+                <td style="padding:6px;">ubi4</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">protein modifier, ubiquitin</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC4.01" 
+                data-name="dni2" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC4.01.html">SPBC4.01</a></td>
+                <td style="padding:6px;">dni2</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">meiotic tetraspan protein, claudin Dni2</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC3D6.07" 
+                data-name="gpi3" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC3D6.07.html">SPBC3D6.07</a></td>
+                <td style="padding:6px;">gpi3</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">pig-A, phosphatidylinositol N-acetylglucosaminyltransferase subunit Gpi3</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC32H8.08c" 
+                data-name="omh5" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC32H8.08c.html">SPBC32H8.08c</a></td>
+                <td style="padding:6px;">omh5</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">alpha-1,2-mannosyltransferase Omh5</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC21B10.12" 
+                data-name="rec6" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC21B10.12.html">SPBC21B10.12</a></td>
+                <td style="padding:6px;">rec6</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">meiotic recombination protein Rec6</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC16E9.16c" 
+                data-name="lsd90" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC16E9.16c.html">SPBC16E9.16c</a></td>
+                <td style="padding:6px;">lsd90</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">Lsd90 protein</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC1E8.03c" 
+                data-name="" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC1E8.03c.html">SPBC1E8.03c</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">ER membrane protein, conserved in fungi plants and protozoa, glycosyl transferase family</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC1E8.04" 
+                data-name="Tf2-10" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC1E8.04.html">SPBC1E8.04</a></td>
+                <td style="padding:6px;">Tf2-10</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">retrotransposable element/transposon Tf2-type</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC1A4.06c" 
+                data-name="tam41" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC1A4.06c.html">SPBC1A4.06c</a></td>
+                <td style="padding:6px;">tam41</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">mitochondrial phosphatidate cytidylyltransferase Tam41</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC29A3.06" 
+                data-name="utp18" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC29A3.06.html">SPBC29A3.06</a></td>
+                <td style="padding:6px;">utp18</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">small subunit processome, CGI-48 family Utp18</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC29A3.08" 
+                data-name="pof4" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC29A3.08.html">SPBC29A3.08</a></td>
+                <td style="padding:6px;">pof4</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">elongin-A, F-box protein Pof4</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC18E5.15" 
+                data-name="tdk6" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC18E5.15.html">SPBC18E5.15</a></td>
+                <td style="padding:6px;">tdk6</td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">pseudogene, mug2/mug135/meu2 family</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC23G7.06c" 
+                data-name="nvj2" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC23G7.06c.html">SPBC23G7.06c</a></td>
+                <td style="padding:6px;">nvj2</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">nucleus-vacuole junction protein Nvj2</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC14C8.09c" 
+                data-name="dbl3" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC14C8.09c.html">SPBC14C8.09c</a></td>
+                <td style="padding:6px;">dbl3</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">translation inhibitor, IMPACT domain protein</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC6B1.12c" 
+                data-name="sus1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC6B1.12c.html">SPBC6B1.12c</a></td>
+                <td style="padding:6px;">sus1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">SAGA complex deubiquitinating submodule subunit, TREX complex subunit Sus1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC3E7.04c" 
+                data-name="ric8" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC3E7.04c.html">SPBC3E7.04c</a></td>
+                <td style="padding:6px;">ric8</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">synembryn family GEF, Ric8</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC4F6.10" 
+                data-name="vps901" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC4F6.10.html">SPBC4F6.10</a></td>
+                <td style="padding:6px;">vps901</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">GEF Vps901</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC32F12.08c" 
+                data-name="duo1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC32F12.08c.html">SPBC32F12.08c</a></td>
+                <td style="padding:6px;">duo1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">DASH complex subunit Duo1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC2D10.15c" 
+                data-name="pth1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC2D10.15c.html">SPBC2D10.15c</a></td>
+                <td style="padding:6px;">pth1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">mitochondrial peptidyl-tRNA hydrolase Pth1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC15D4.12c" 
+                data-name="mug98" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC15D4.12c.html">SPBC15D4.12c</a></td>
+                <td style="padding:6px;">mug98</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">Schizosaccharomyces specific protein Mug98</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC15D4.13c" 
+                data-name="" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC15D4.13c.html">SPBC15D4.13c</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">activating signal cointegrator 1 complex subunit, human ASCC1 ortholog</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC13E7.01" 
+                data-name="cwf22" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC13E7.01.html">SPBC13E7.01</a></td>
+                <td style="padding:6px;">cwf22</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">splicing factor Cwf22</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC30D10.16" 
+                data-name="pha2" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC30D10.16.html">SPBC30D10.16</a></td>
+                <td style="padding:6px;">pha2</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">phrenate dehydratase</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC25H2.10c" 
+                data-name="tan1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC25H2.10c.html">SPBC25H2.10c</a></td>
+                <td style="padding:6px;">tan1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">tRNA/tRNA cytidine N-acetyltransferase adaptor Tan1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC17D1.01" 
+                data-name="spp41" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC17D1.01.html">SPBC17D1.01</a></td>
+                <td style="padding:6px;">spp41</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">DUF3020 family conserved fungal protein Spp41</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC11C11.10" 
+                data-name="pus4" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC11C11.10.html">SPBC11C11.10</a></td>
+                <td style="padding:6px;">pus4</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">tRNA pseudouridine(55) synthase Pus4</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC1718.02" 
+                data-name="hop1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC1718.02.html">SPBC1718.02</a></td>
+                <td style="padding:6px;">hop1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">linear element associated protein Hop1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC418.02" 
+                data-name="nat1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC418.02.html">SPBC418.02</a></td>
+                <td style="padding:6px;">nat1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">NatA N-acetyltransferase complex regulatory subunit Nat1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC16D10.10" 
+                data-name="tad2" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC16D10.10.html">SPBC16D10.10</a></td>
+                <td style="padding:6px;">tad2</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">tRNA specific adenosine-34 deaminase subunit Tad2</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBP8B7.10c" 
+                data-name="utp16" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBP8B7.10c.html">SPBP8B7.10c</a></td>
+                <td style="padding:6px;">utp16</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">U3 snoRNP-associated protein Utp16</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC21C3.05" 
+                data-name="sap62" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC21C3.05.html">SPBC21C3.05</a></td>
+                <td style="padding:6px;">sap62</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">U2 snRNP-associated protein Sap62</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC1604.17c" 
+                data-name="tti2" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC1604.17c.html">SPBC1604.17c</a></td>
+                <td style="padding:6px;">tti2</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">TTT co-chaperone complex subunit Tti2</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC1347.03" 
+                data-name="meu14" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC1347.03.html">SPBC1347.03</a></td>
+                <td style="padding:6px;">meu14</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">sporulation specific PIL domain protein Meu14</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBC1347.07" 
+                data-name="rex2" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBC1347.07.html">SPBC1347.07</a></td>
+                <td style="padding:6px;">rex2</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">RNA exonuclease</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBPB2B2.07c" 
+                data-name="wdk8" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBPB2B2.07c.html">SPBPB2B2.07c</a></td>
+                <td style="padding:6px;">wdk8</td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">S. pombe specific DUF999 family protein 7</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBPB2B2.14c" 
+                data-name="wdk9" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBPB2B2.14c.html">SPBPB2B2.14c</a></td>
+                <td style="padding:6px;">wdk9</td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">S. pombe specific DUF999 family protein 8</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBPB2B2.18" 
+                data-name="" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBPB2B2.18.html">SPBPB2B2.18</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">conserved fungal protein, UPF0768 family</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBPB2B2.19c" 
+                data-name="" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBPB2B2.19c.html">SPBPB2B2.19c</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">S. pombe specific 5Tm protein family</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBCPT2R1.02" 
+                data-name="" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBCPT2R1.02.html">SPBCPT2R1.02</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">Schizosaccharomyces pombe specific protein</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBCPT2R1.05c" 
+                data-name="" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBCPT2R1.05c.html">SPBCPT2R1.05c</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBCPT2R1.06c" 
+                data-name="" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBCPT2R1.06c.html">SPBCPT2R1.06c</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">S. pombe specific GPI anchored protein family</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPBCPT2R1.10" 
+                data-name="" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPBCPT2R1.10.html">SPBCPT2R1.10</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPCP20C8.01c" 
+                data-name="tdk8" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPCP20C8.01c.html">SPCP20C8.01c</a></td>
+                <td style="padding:6px;">tdk8</td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">tdk family toxin-antidote meiotic driver</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPCP20C8.03" 
+                data-name="tdk9" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPCP20C8.03.html">SPCP20C8.03</a></td>
+                <td style="padding:6px;">tdk9</td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPCP20C8.04" 
+                data-name="tdk10" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPCP20C8.04.html">SPCP20C8.04</a></td>
+                <td style="padding:6px;">tdk10</td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">tdk family toxin-antidote meiotic driver</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPCP31B10.02" 
+                data-name="" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPCP31B10.02.html">SPCP31B10.02</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">mitochondrial oxidoreductase-like protein, human OXLD1 ortholog</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPCC622.17" 
+                data-name="apn1" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPCC622.17.html">SPCC622.17</a></td>
+                <td style="padding:6px;">apn1</td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">AP endonuclease, minor transcript isoform Apn1</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPCC417.09c" 
+                data-name="sdr1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPCC417.09c.html">SPCC417.09c</a></td>
+                <td style="padding:6px;">sdr1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">DNA-binding transcription factor, sulfur depletion response, Sdr1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPCC1450.12" 
+                data-name="" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPCC1450.12.html">SPCC1450.12</a></td>
+                <td style="padding:6px;"></td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">mitochondrial DUF3818 and PXA domain conserved fungal protein, potential lipid transport protein implicated in membrane organization, ergosterol distribution</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPCC1442.04c" 
+                data-name="rmr1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPCC1442.04c.html">SPCC1442.04c</a></td>
+                <td style="padding:6px;">rmr1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">conserved fungal protein with ubiquitin-like domain, DUF2420 family, implicated in meiotic recombination, Rmr1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPCC576.05" 
+                data-name="sac3" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPCC576.05.html">SPCC576.05</a></td>
+                <td style="padding:6px;">sac3</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">TREX2 complex subunit Sac3</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPCC1494.11c" 
+                data-name="Tf2-13" 
+                data-af="0"
+                data-pae="0"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPCC1494.11c.html">SPCC1494.11c</a></td>
+                <td style="padding:6px;">Tf2-13</td>
+				<td style="padding:6px;">pseudogene</td>
+                <td style="padding:6px;">retrotransposable element/transposon Tf2-type</td>
+                <td style="padding:6px;">
+                    
+                    
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPCC1494.04c" 
+                data-name="tyr1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPCC1494.04c.html">SPCC1494.04c</a></td>
+                <td style="padding:6px;">tyr1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">prephenate dehydrogenase Tyr1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPCC70.06" 
+                data-name="sac32" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPCC70.06.html">SPCC70.06</a></td>
+                <td style="padding:6px;">sac32</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">nuclear export factor Sac32</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPCC569.03" 
+                data-name="tdk12" 
+                data-af="1"
+                data-pae="1"
+                data-summary="0">
+                <td style="padding:6px;"><a href="pages/SPCC569.03.html">SPCC569.03</a></td>
+                <td style="padding:6px;">tdk12</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">tdk family toxin-antidote meiotic driver</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    
+                </td>
+            </tr>
+        
+        </tbody>
+    </table>
+
+    <script>
+        function filterList() {
+            const q = document.getElementById('search').value.toUpperCase();
+            const needAF = document.getElementById('filter-af').checked;
+            const needPAE = document.getElementById('filter-pae').checked;
+            const needSummary = document.getElementById('filter-summary').checked;
+            const rows = document.getElementsByClassName('gene-row');
+            for (let i = 0; i < rows.length; i++) {
+                const r = rows[i];
+                const id = r.getAttribute('data-id').toUpperCase();
+                const name = (r.getAttribute('data-name') || '').toUpperCase();
+                const hasAF = r.getAttribute('data-af') === '1';
+                const hasPAE = r.getAttribute('data-pae') === '1';
+                const hasSummary = r.getAttribute('data-summary') === '1';
+                const matchText = id.indexOf(q) > -1 || name.indexOf(q) > -1;
+                const matchFlags = (!needAF || hasAF) && (!needPAE || hasPAE) && (!needSummary || hasSummary);
+                r.style.display = (matchText && matchFlags) ? '' : 'none';
+            }
+        }
+    </script>
+</body>
+</html>

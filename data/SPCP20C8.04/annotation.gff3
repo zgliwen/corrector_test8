@@ -1,0 +1,28 @@
+III	Liftoff	gene	37094	37429	.	-	.	ID=SPCP20C8.02c;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;uniprot=Q9HDT7;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCP20C8.02c_0
+III	Liftoff	mRNA	37094	37429	.	-	.	ID=SPCP20C8.02c.1;Parent=SPCP20C8.02c;product=S. pombe specific UPF0321 family protein 1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+III	Liftoff	exon	37094	37429	.	-	.	ID=SPCP20C8.02c.1:exon:1;Parent=SPCP20C8.02c.1;product=S. pombe specific UPF0321 family protein 1;extra_copy_number=0
+III	Liftoff	CDS	37094	37429	.	-	0	ID=SPCP20C8.02c.1:CDS:1;Parent=SPCP20C8.02c.1;product=S. pombe specific UPF0321 family protein 1;extra_copy_number=0
+III	Liftoff	gene	38530	39402	.	+	.	ID=SPCP20C8.03;Name=tdk9;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPCP20C8.03_0
+III	Liftoff	exon	38530	39402	.	+	.	ID=SPCP20C8.03.1:exon:1;Parent=SPCP20C8.03.1;product=pseudogene;extra_copy_number=0
+III	Liftoff	CDS	38530	39402	.	+	0	ID=SPCP20C8.03.1:CDS:1;Parent=SPCP20C8.03.1;product=pseudogene;extra_copy_number=0
+III	Liftoff	gene	42031	42586	.	+	.	ID=SPCP20C8.04;Name=tdk10;characterisation_status=biological role published;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCP20C8.04_0
+III	Liftoff	exon	42031	42586	.	+	.	ID=SPCP20C8.04.1:exon:1;Parent=SPCP20C8.04.1;product=tdk family toxin-antidote meiotic driver;extra_copy_number=0
+III	Liftoff	CDS	42031	42586	.	+	0	ID=SPCP20C8.04.1:CDS:1;Parent=SPCP20C8.04.1;product=tdk family toxin-antidote meiotic driver;extra_copy_number=0
+III	Liftoff	gene	42881	44697	.	+	.	ID=SPCC1884.01;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;uniprot=U3H0A9;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC1884.01_0
+III	Liftoff	mRNA	42881	44697	.	+	.	ID=SPCC1884.01.1;Parent=SPCC1884.01;product=Schizosaccharomyces pombe specific protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+III	Liftoff	exon	42881	42894	.	+	.	ID=SPCC1884.01.1:exon:1;Parent=SPCC1884.01.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0
+III	Liftoff	exon	43078	43633	.	+	.	ID=SPCC1884.01.1:exon:2;Parent=SPCC1884.01.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0
+III	Liftoff	exon	43781	44051	.	+	.	ID=SPCC1884.01.1:exon:3;Parent=SPCC1884.01.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0
+III	Liftoff	exon	44102	44697	.	+	.	ID=SPCC1884.01.1:exon:4;Parent=SPCC1884.01.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0
+III	Liftoff	CDS	42881	42894	.	+	0	ID=SPCC1884.01.1:CDS:1;Parent=SPCC1884.01.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0
+III	Liftoff	CDS	43078	43633	.	+	1	ID=SPCC1884.01.1:CDS:2;Parent=SPCC1884.01.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0
+III	Liftoff	CDS	43781	44051	.	+	0	ID=SPCC1884.01.1:CDS:3;Parent=SPCC1884.01.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0
+III	Liftoff	CDS	44102	44697	.	+	2	ID=SPCC1884.01.1:CDS:4;Parent=SPCC1884.01.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0
+III	Liftoff	gene	49754	50980	.	+	.	ID=SPCC1884.02;Name=nic1;characterisation_status=biological role published;uniprot=O74869;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC1884.02_0
+III	Liftoff	mRNA	49754	50980	.	+	.	ID=SPCC1884.02.1;Parent=SPCC1884.02;product=plasma membrane NiCoT heavy metal ion transmembrane transporter Nic1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+III	Liftoff	exon	49754	50980	.	+	.	ID=SPCC1884.02.1:exon:1;Parent=SPCC1884.02.1;product=plasma membrane NiCoT heavy metal ion transmembrane transporter Nic1;extra_copy_number=0
+III	Liftoff	CDS	49754	50980	.	+	0	ID=SPCC1884.02.1:CDS:1;Parent=SPCC1884.02.1;product=plasma membrane NiCoT heavy metal ion transmembrane transporter Nic1;extra_copy_number=0
+III	Liftoff	gene	51604	52821	.	-	.	ID=SPCC757.02c;characterisation_status=conserved unknown;uniprot=O74913;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC757.02c_0
+III	Liftoff	mRNA	51604	52821	.	-	.	ID=SPCC757.02c.1;Parent=SPCC757.02c;product=dehydrogenase;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+III	Liftoff	exon	51604	52821	.	-	.	ID=SPCC757.02c.1:exon:1;Parent=SPCC757.02c.1;product=dehydrogenase;extra_copy_number=0
+III	Liftoff	CDS	51604	52821	.	-	0	ID=SPCC757.02c.1:CDS:1;Parent=SPCC757.02c.1;product=dehydrogenase;extra_copy_number=0

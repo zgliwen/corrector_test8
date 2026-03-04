@@ -1,0 +1,36 @@
+II	Liftoff	gene	3712437	3715154	.	-	.	ID=SPBC16D10.08c;Name=hsp104;characterisation_status=biological role published;uniprot=O94641;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC16D10.08c_0
+II	Liftoff	mRNA	3712437	3715154	.	-	.	ID=SPBC16D10.08c.1;Parent=SPBC16D10.08c;product=heat shock protein, disaggregase Hsp104;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=hsp104
+II	Liftoff	exon	3712437	3715154	.	-	.	ID=SPBC16D10.08c.1:exon:1;Parent=SPBC16D10.08c.1;product=heat shock protein, disaggregase Hsp104;extra_copy_number=0;Name=hsp104
+II	Liftoff	CDS	3712437	3715154	.	-	0	ID=SPBC16D10.08c.1:CDS:1;Parent=SPBC16D10.08c.1;product=heat shock protein, disaggregase Hsp104;extra_copy_number=0;Name=hsp104
+II	Liftoff	gene	3716763	3717656	.	+	.	ID=SPBC16D10.09;Name=pcn1;characterisation_status=biological role published;uniprot=Q03392;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC16D10.09_0
+II	Liftoff	mRNA	3716763	3717656	.	+	.	ID=SPBC16D10.09.1;Parent=SPBC16D10.09;product=PCNA;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=pcn1
+II	Liftoff	exon	3716763	3716843	.	+	.	ID=SPBC16D10.09.1:exon:1;Parent=SPBC16D10.09.1;product=PCNA;extra_copy_number=0;Name=pcn1
+II	Liftoff	exon	3716955	3717656	.	+	.	ID=SPBC16D10.09.1:exon:2;Parent=SPBC16D10.09.1;product=PCNA;extra_copy_number=0;Name=pcn1
+II	Liftoff	CDS	3716763	3716843	.	+	0	ID=SPBC16D10.09.1:CDS:1;Parent=SPBC16D10.09.1;product=PCNA;extra_copy_number=0;Name=pcn1
+II	Liftoff	CDS	3716955	3717656	.	+	0	ID=SPBC16D10.09.1:CDS:2;Parent=SPBC16D10.09.1;product=PCNA;extra_copy_number=0;Name=pcn1
+II	Liftoff	gene	3718195	3719619	.	+	.	ID=SPBC16D10.10;Name=tad2;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=0.999;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC16D10.10_0
+II	Liftoff	mRNA	3718195	3719619	.	+	.	ID=SPBC16D10.10.1;Parent=SPBC16D10.10;product=tRNA specific adenosine-34 deaminase subunit Tad2;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0;Name=tad2
+II	Liftoff	exon	3718195	3718257	.	+	.	ID=SPBC16D10.10.1:exon:1;Parent=SPBC16D10.10.1;product=tRNA specific adenosine-34 deaminase subunit Tad2;extra_copy_number=0;Name=tad2
+II	Liftoff	exon	3718306	3718695	.	+	.	ID=SPBC16D10.10.1:exon:2;Parent=SPBC16D10.10.1;product=tRNA specific adenosine-34 deaminase subunit Tad2;extra_copy_number=0;Name=tad2
+II	Liftoff	exon	3718736	3718780	.	+	.	ID=SPBC16D10.10.1:exon:3;Parent=SPBC16D10.10.1;product=tRNA specific adenosine-34 deaminase subunit Tad2;extra_copy_number=0;Name=tad2
+II	Liftoff	exon	3718825	3718998	.	+	.	ID=SPBC16D10.10.1:exon:4;Parent=SPBC16D10.10.1;product=tRNA specific adenosine-34 deaminase subunit Tad2;extra_copy_number=0;Name=tad2
+II	Liftoff	exon	3719046	3719150	.	+	.	ID=SPBC16D10.10.1:exon:5;Parent=SPBC16D10.10.1;product=tRNA specific adenosine-34 deaminase subunit Tad2;extra_copy_number=0;Name=tad2
+II	Liftoff	exon	3719192	3719400	.	+	.	ID=SPBC16D10.10.1:exon:6;Parent=SPBC16D10.10.1;product=tRNA specific adenosine-34 deaminase subunit Tad2;extra_copy_number=0;Name=tad2
+II	Liftoff	exon	3719445	3719619	.	+	.	ID=SPBC16D10.10.1:exon:7;Parent=SPBC16D10.10.1;product=tRNA specific adenosine-34 deaminase subunit Tad2;extra_copy_number=0;Name=tad2
+II	Liftoff	CDS	3718195	3718257	.	+	0	ID=SPBC16D10.10.1:CDS:1;Parent=SPBC16D10.10.1;product=tRNA specific adenosine-34 deaminase subunit Tad2;extra_copy_number=0;Name=tad2
+II	Liftoff	CDS	3718306	3718695	.	+	0	ID=SPBC16D10.10.1:CDS:2;Parent=SPBC16D10.10.1;product=tRNA specific adenosine-34 deaminase subunit Tad2;extra_copy_number=0;Name=tad2
+II	Liftoff	CDS	3718736	3718780	.	+	0	ID=SPBC16D10.10.1:CDS:3;Parent=SPBC16D10.10.1;product=tRNA specific adenosine-34 deaminase subunit Tad2;extra_copy_number=0;Name=tad2
+II	Liftoff	CDS	3718825	3718998	.	+	0	ID=SPBC16D10.10.1:CDS:4;Parent=SPBC16D10.10.1;product=tRNA specific adenosine-34 deaminase subunit Tad2;extra_copy_number=0;Name=tad2
+II	Liftoff	CDS	3719046	3719150	.	+	0	ID=SPBC16D10.10.1:CDS:5;Parent=SPBC16D10.10.1;product=tRNA specific adenosine-34 deaminase subunit Tad2;extra_copy_number=0;Name=tad2
+II	Liftoff	CDS	3719192	3719400	.	+	0	ID=SPBC16D10.10.1:CDS:6;Parent=SPBC16D10.10.1;product=tRNA specific adenosine-34 deaminase subunit Tad2;extra_copy_number=0;Name=tad2
+II	Liftoff	CDS	3719445	3719619	.	+	1	ID=SPBC16D10.10.1:CDS:7;Parent=SPBC16D10.10.1;product=tRNA specific adenosine-34 deaminase subunit Tad2;extra_copy_number=0;Name=tad2
+II	Liftoff	gene	3719917	3720527	.	-	.	ID=SPBC16D10.11c;Name=rps1801;characterisation_status=biological role inferred;uniprot=P0CT66;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC16D10.11c_0
+II	Liftoff	mRNA	3719917	3720527	.	-	.	ID=SPBC16D10.11c.1;Parent=SPBC16D10.11c;product=40S ribosomal protein S18;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=rps1801
+II	Liftoff	exon	3719917	3720351	.	-	.	ID=SPBC16D10.11c.1:exon:2;Parent=SPBC16D10.11c.1;product=40S ribosomal protein S18;extra_copy_number=0;Name=rps1801
+II	Liftoff	exon	3720504	3720527	.	-	.	ID=SPBC16D10.11c.1:exon:1;Parent=SPBC16D10.11c.1;product=40S ribosomal protein S18;extra_copy_number=0;Name=rps1801
+II	Liftoff	CDS	3719917	3720351	.	-	0	ID=SPBC16D10.11c.1:CDS:2;Parent=SPBC16D10.11c.1;product=40S ribosomal protein S18;extra_copy_number=0;Name=rps1801
+II	Liftoff	CDS	3720504	3720527	.	-	0	ID=SPBC16D10.11c.1:CDS:1;Parent=SPBC16D10.11c.1;product=40S ribosomal protein S18;extra_copy_number=0;Name=rps1801
+II	TBtools	gene	3726718	3727836	.	+	.	ID=SPBC317.01;Name=mbx2;characterisation_status=biological role published;uniprot=Q9HGP0;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC317.01_0
+II	GSAman	mRNA	3726718	3727836	.	+	.	ID=SPBC317.01.1;Parent=SPBC317.01;note=intact protein in a pure REF strain DY38761 is MGRKKISIAPITDDRSRSVTFVKRKQGLYKKAYELAVLADCEVAVTVIDRKGRLHVFCSSDYQRTLQQLNTLSIYELKNRSHFSSSPVEESSTVSPETTTGSFTPLNNKHLKSQDQPLSDSQLDTGDSPATSETTVQDYNPQVQSYCRPEPLSSNHVRSCPPFPPTQHHHPHTRPPHHPPHPHFHNNNYPPPYCFQSPVSPGATVPLQHHSPYPSDNGFPGHRRQTHFAPYYYPQRATSPSLKQVPTYLGTHVLQQDQSTYDQKVLMPPASYLSSPNQYTLKNVSPGNPACPPFLYEHPNPQLTPEMFDVKQGSPIPPTAYSGSSCETSQHTIANTPFLAYDRSPSLTNQEAESSFQDVASISPHSLSDVSNTKEYHRSQSPFQMSSSCVLPGSNESYTSNNFSWHTSRSNPYNRFLTQTAYDLEQSKHQ;product=DNA-binding transcription factor, MADS-box Pvg4;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=mbx2
+II	GSAman	exon	3726718	3727836	.	+	.	ID=SPBC317.01.1:exon:1;Parent=SPBC317.01.1;product=DNA-binding transcription factor, MADS-box Pvg4;extra_copy_number=0;Name=mbx2
+II	GSAman	CDS	3726718	3727836	.	+	0	ID=SPBC317.01.1:CDS:1;Parent=SPBC317.01.1;product=DNA-binding transcription factor, MADS-box Pvg4;extra_copy_number=0;Name=mbx2

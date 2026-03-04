@@ -1,0 +1,26 @@
+II	Liftoff	gene	350170	351087	.	-	.	ID=SPBC1773.07c;Name=sbp1;characterisation_status=biological role published;uniprot=Q09717;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1773.07c_0
+II	Liftoff	mRNA	350170	351087	.	-	.	ID=SPBC1773.07c.1;Parent=SPBC1773.07c;product=RanGAP Sbp1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	350170	350240	.	-	.	ID=SPBC1773.07c.1:exon:3;Parent=SPBC1773.07c.1;product=RanGAP Sbp1;extra_copy_number=0
+II	Liftoff	exon	350339	350467	.	-	.	ID=SPBC1773.07c.1:exon:2;Parent=SPBC1773.07c.1;product=RanGAP Sbp1;extra_copy_number=0
+II	Liftoff	exon	350640	351087	.	-	.	ID=SPBC1773.07c.1:exon:1;Parent=SPBC1773.07c.1;product=RanGAP Sbp1;extra_copy_number=0
+II	Liftoff	CDS	350170	350240	.	-	2	ID=SPBC1773.07c.1:CDS:3;Parent=SPBC1773.07c.1;product=RanGAP Sbp1;extra_copy_number=0
+II	Liftoff	CDS	350339	350467	.	-	2	ID=SPBC1773.07c.1:CDS:2;Parent=SPBC1773.07c.1;product=RanGAP Sbp1;extra_copy_number=0
+II	Liftoff	CDS	350640	351087	.	-	0	ID=SPBC1773.07c.1:CDS:1;Parent=SPBC1773.07c.1;product=RanGAP Sbp1;extra_copy_number=0
+II	Liftoff	gene	351705	353027	.	-	.	ID=SPBC1773.08c;Name=omh4;characterisation_status=biological role inferred;uniprot=O94565;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1773.08c_0
+II	Liftoff	mRNA	351705	353027	.	-	.	ID=SPBC1773.08c.1;Parent=SPBC1773.08c;product=alpha-1,2-mannosyltransferase Omh4;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	351705	353027	.	-	.	ID=SPBC1773.08c.1:exon:1;Parent=SPBC1773.08c.1;product=alpha-1,2-mannosyltransferase Omh4;extra_copy_number=0
+II	Liftoff	CDS	351705	353027	.	-	0	ID=SPBC1773.08c.1:CDS:1;Parent=SPBC1773.08c.1;product=alpha-1,2-mannosyltransferase Omh4;extra_copy_number=0
+II	TBtools	gene	353281	355148	.	-	.	ID=SPBC1773.09c;Name=mug184;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1773.09c_0
+II	GSAman	mRNA	353281	355148	.	-	.	ID=SPBC1773.09c.1;Parent=SPBC1773.09c;product=DNAJ domain protein, exocytosis associated Mug184;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+II	GSAman	exon	353281	355042	.	-	.	ID=SPBC1773.09c.1:exon:2;Parent=SPBC1773.09c.1;product=DNAJ domain protein, exocytosis associated Mug184;extra_copy_number=0
+II	GSAman	exon	355099	355148	.	-	.	ID=SPBC1773.09c.1:exon:1;Parent=SPBC1773.09c.1;product=DNAJ domain protein, exocytosis associated Mug184;extra_copy_number=0
+II	GSAman	CDS	353281	355042	.	-	1	ID=SPBC1773.09c.1:CDS:2;Parent=SPBC1773.09c.1;product=DNAJ domain protein, exocytosis associated Mug184;extra_copy_number=0
+II	GSAman	CDS	355099	355148	.	-	0	ID=SPBC1773.09c.1:CDS:1;Parent=SPBC1773.09c.1;product=DNAJ domain protein, exocytosis associated Mug184;extra_copy_number=0
+II	Liftoff	gene	355916	357622	.	-	.	ID=SPBC1773.10c;Name=nrs1;characterisation_status=biological role inferred;uniprot=O94567;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1773.10c_0
+II	Liftoff	mRNA	355916	357622	.	-	.	ID=SPBC1773.10c.1;Parent=SPBC1773.10c;product=cytoplasmic asparagine-tRNA ligase Nrs1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	355916	357622	.	-	.	ID=SPBC1773.10c.1:exon:1;Parent=SPBC1773.10c.1;product=cytoplasmic asparagine-tRNA ligase Nrs1;extra_copy_number=0
+II	Liftoff	CDS	355916	357622	.	-	0	ID=SPBC1773.10c.1:CDS:1;Parent=SPBC1773.10c.1;product=cytoplasmic asparagine-tRNA ligase Nrs1;extra_copy_number=0
+II	Liftoff	gene	359235	360425	.	-	.	ID=SPBC1773.11c;Name=mug89;characterisation_status=biological role inferred;uniprot=Q1MTQ5;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1773.11c_0
+II	Liftoff	mRNA	359235	360425	.	-	.	ID=SPBC1773.11c.1;Parent=SPBC1773.11c;product=phospholipid-translocating ATPase complex Lem3 family subunit;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	359235	360425	.	-	.	ID=SPBC1773.11c.1:exon:1;Parent=SPBC1773.11c.1;product=phospholipid-translocating ATPase complex Lem3 family subunit;extra_copy_number=0
+II	Liftoff	CDS	359235	360425	.	-	0	ID=SPBC1773.11c.1:CDS:1;Parent=SPBC1773.11c.1;product=phospholipid-translocating ATPase complex Lem3 family subunit;extra_copy_number=0

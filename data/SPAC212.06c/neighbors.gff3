@@ -1,0 +1,22 @@
+I	Liftoff	gene	25028	25918	.	+	.	ID=SPAC212.07c;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPAC212.07c_0;Name=SPAC212.07c
+I	Liftoff	pseudogenic_transcript	25028	25918	.	+	.	ID=SPAC212.07c.1;Parent=SPAC212.07c;product=pseudogene;matches_ref_protein=True;valid_ORF=False;missing_start_codon=True;extra_copy_number=0;Name=SPAC212.07c
+I	Liftoff	exon	25028	25918	.	+	.	ID=SPAC212.07c.1:exon:1;Parent=SPAC212.07c.1;product=pseudogene;extra_copy_number=0;Name=SPAC212.07c
+I	Liftoff	CDS	25028	25918	.	+	0	ID=SPAC212.07c.1:CDS:1;Parent=SPAC212.07c.1;product=pseudogene;extra_copy_number=0;Name=SPAC212.07c
+I	Liftoff	gene	27218	27589	.	+	.	ID=SPAC212.12;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;uniprot=C6Y4B5;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC212.12_0;Name=SPAC212.12
+I	Liftoff	mRNA	27218	27589	.	+	.	ID=SPAC212.12.1;Parent=SPAC212.12;product=S. pombe specific GPI anchored protein family 1;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=SPAC212.12
+I	Liftoff	exon	27218	27589	.	+	.	ID=SPAC212.12.1:exon:1;Parent=SPAC212.12.1;product=S. pombe specific GPI anchored protein family 1;extra_copy_number=0;Name=SPAC212.12
+I	Liftoff	CDS	27218	27589	.	+	0	ID=SPAC212.12.1:CDS:1;Parent=SPAC212.12.1;product=S. pombe specific GPI anchored protein family 1;extra_copy_number=0;Name=SPAC212.12
+I	TBtools	gene	29435	29920	.	+	.	ID=SPAC212.06c;characterisation_status=biological role inferred;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC212.06c_0;Name=SPAC212.06c
+I	GSAman	pseudogenic_transcript	29435	29920	.	+	.	ID=SPAC212.06c.1;Parent=SPAC212.06c;product=pseudogene DNA helicase in rearranged telomeric region, truncated;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=SPAC212.06c
+I	GSAman	exon	29435	29920	.	+	.	ID=SPAC212.06c.1:exon:1;Parent=SPAC212.06c.1;product=pseudogene DNA helicase in rearranged telomeric region, truncated;extra_copy_number=0;Name=SPAC212.06c
+I	GSAman	CDS	29435	29920	.	+	0	ID=SPAC212.06c.1:CDS:1;Parent=SPAC212.06c.1;product=pseudogene DNA helicase in rearranged telomeric region, truncated;extra_copy_number=0;Name=SPAC212.06c
+I	Liftoff	gene	32194	32385	.	+	.	ID=SPAC212.05c;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPAC212.05c_0;Name=SPAC212.05c
+I	Liftoff	pseudogenic_transcript	32194	32385	.	+	.	ID=SPAC212.05c.1;Parent=SPAC212.05c;product=pseudogene, possibly truncated by rearrangement and LTR;matches_ref_protein=True;valid_ORF=False;missing_start_codon=True;extra_copy_number=0;Name=SPAC212.05c
+I	Liftoff	exon	32194	32385	.	+	.	ID=SPAC212.05c.1:exon:1;Parent=SPAC212.05c.1;product=pseudogene, possibly truncated by rearrangement and LTR;extra_copy_number=0;Name=SPAC212.05c
+I	Liftoff	CDS	32194	32385	.	+	0	ID=SPAC212.05c.1:CDS:1;Parent=SPAC212.05c.1;product=pseudogene, possibly truncated by rearrangement and LTR;extra_copy_number=0;Name=SPAC212.05c
+I	Liftoff	gene	32957	33878	.	+	.	ID=SPAC212.04c;Name=wdk1;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;uniprot=Q9HGP8;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC212.04c_0
+I	Liftoff	mRNA	32957	33878	.	+	.	ID=SPAC212.04c.1;Parent=SPAC212.04c;product=S. pombe specific DUF999 family protein 1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=wdk1
+I	Liftoff	exon	32957	33446	.	+	.	ID=SPAC212.04c.1:exon:1;Parent=SPAC212.04c.1;product=S. pombe specific DUF999 family protein 1;extra_copy_number=0;Name=wdk1
+I	Liftoff	exon	33502	33878	.	+	.	ID=SPAC212.04c.1:exon:2;Parent=SPAC212.04c.1;product=S. pombe specific DUF999 family protein 1;extra_copy_number=0;Name=wdk1
+I	Liftoff	CDS	32957	33446	.	+	0	ID=SPAC212.04c.1:CDS:1;Parent=SPAC212.04c.1;product=S. pombe specific DUF999 family protein 1;extra_copy_number=0;Name=wdk1
+I	Liftoff	CDS	33502	33878	.	+	2	ID=SPAC212.04c.1:CDS:2;Parent=SPAC212.04c.1;product=S. pombe specific DUF999 family protein 1;extra_copy_number=0;Name=wdk1

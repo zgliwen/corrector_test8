@@ -1,0 +1,44 @@
+I	Liftoff	gene	3517712	3518879	.	+	.	ID=SPAC328.09;Name=odc1;characterisation_status=biological role inferred;uniprot=Q9P3T7;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC328.09_0
+I	Liftoff	mRNA	3517712	3518879	.	+	.	ID=SPAC328.09.1;Parent=SPAC328.09;product=mitochondrial carrier, 2-oxoadipate/2-oxoglutarate;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3518049	3518879	.	+	.	ID=SPAC328.09.1:exon:2;Parent=SPAC328.09.1;product=mitochondrial carrier, 2-oxoadipate/2-oxoglutarate;extra_copy_number=0
+I	Liftoff	CDS	3518049	3518879	.	+	0	ID=SPAC328.09.1:CDS:2;Parent=SPAC328.09.1;product=mitochondrial carrier, 2-oxoadipate/2-oxoglutarate;extra_copy_number=0
+I	Liftoff	gene	3519489	3520388	.	-	.	ID=SPAC328.10c;Name=rps502;characterisation_status=biological role inferred;uniprot=Q9P3T6;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC328.10c_0
+I	Liftoff	mRNA	3519489	3520388	.	-	.	ID=SPAC328.10c.1;Parent=SPAC328.10c;product=40S ribosomal protein S5;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3519489	3519990	.	-	.	ID=SPAC328.10c.1:exon:2;Parent=SPAC328.10c.1;product=40S ribosomal protein S5;extra_copy_number=0
+I	Liftoff	exon	3520279	3520388	.	-	.	ID=SPAC328.10c.1:exon:1;Parent=SPAC328.10c.1;product=40S ribosomal protein S5;extra_copy_number=0
+I	Liftoff	CDS	3519489	3519990	.	-	1	ID=SPAC328.10c.1:CDS:2;Parent=SPAC328.10c.1;product=40S ribosomal protein S5;extra_copy_number=0
+I	Liftoff	CDS	3520279	3520388	.	-	0	ID=SPAC328.10c.1:CDS:1;Parent=SPAC328.10c.1;product=40S ribosomal protein S5;extra_copy_number=0
+I	Liftoff	gene	3522051	3526459	.	+	.	ID=SPAC16E8.01;Name=shd1;characterisation_status=biological role inferred;uniprot=O13736;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC16E8.01_0
+I	Liftoff	mRNA	3522051	3526459	.	+	.	ID=SPAC16E8.01.1;Parent=SPAC16E8.01;product=actin filament endocytic adaptor, Sla1 family, Shd1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3522051	3522284	.	+	.	ID=SPAC16E8.01.1:exon:1;Parent=SPAC16E8.01.1;product=actin filament endocytic adaptor, Sla1 family, Shd1;extra_copy_number=0
+I	Liftoff	exon	3522431	3526459	.	+	.	ID=SPAC16E8.01.1:exon:2;Parent=SPAC16E8.01.1;product=actin filament endocytic adaptor, Sla1 family, Shd1;extra_copy_number=0
+I	Liftoff	CDS	3522051	3522284	.	+	0	ID=SPAC16E8.01.1:CDS:1;Parent=SPAC16E8.01.1;product=actin filament endocytic adaptor, Sla1 family, Shd1;extra_copy_number=0
+I	Liftoff	CDS	3522431	3526459	.	+	0	ID=SPAC16E8.01.1:CDS:2;Parent=SPAC16E8.01.1;product=actin filament endocytic adaptor, Sla1 family, Shd1;extra_copy_number=0
+I	TBtools	gene	3527263	3528582	.	+	.	ID=SPAC16E8.02;Name=mpo1;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC16E8.02_0
+I	GSAman	mRNA	3527263	3528582	.	+	.	ID=SPAC16E8.02.1;Parent=SPAC16E8.02;product=ER membrane fatty acid alpha-oxygenase Mpo1;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+I	GSAman	exon	3527263	3527271	.	+	.	ID=SPAC16E8.02.1:exon:1;Parent=SPAC16E8.02.1;product=ER membrane fatty acid alpha-oxygenase Mpo1;extra_copy_number=0
+I	GSAman	exon	3527313	3527379	.	+	.	ID=SPAC16E8.02.1:exon:2;Parent=SPAC16E8.02.1;product=ER membrane fatty acid alpha-oxygenase Mpo1;extra_copy_number=0
+I	GSAman	exon	3527424	3528002	.	+	.	ID=SPAC16E8.02.1:exon:3;Parent=SPAC16E8.02.1;product=ER membrane fatty acid alpha-oxygenase Mpo1;extra_copy_number=0
+I	GSAman	exon	3528066	3528211	.	+	.	ID=SPAC16E8.02.1:exon:4;Parent=SPAC16E8.02.1;product=ER membrane fatty acid alpha-oxygenase Mpo1;extra_copy_number=0
+I	GSAman	exon	3528313	3528582	.	+	.	ID=SPAC16E8.02.1:exon:5;Parent=SPAC16E8.02.1;product=ER membrane fatty acid alpha-oxygenase Mpo1;extra_copy_number=0
+I	TBtools	CDS	3527263	3527271	.	+	0	ID=SPAC16E8.02.1:CDS:1;Parent=SPAC16E8.02.1;product=ER membrane fatty acid alpha-oxygenase Mpo1;extra_copy_number=0
+I	TBtools	CDS	3527313	3527379	.	+	0	ID=SPAC16E8.02.1:CDS:2;Parent=SPAC16E8.02.1;product=ER membrane fatty acid alpha-oxygenase Mpo1;extra_copy_number=0
+I	GSAman	CDS	3527424	3528002	.	+	2	ID=SPAC16E8.02.1:CDS:3;Parent=SPAC16E8.02.1;product=ER membrane fatty acid alpha-oxygenase Mpo1;extra_copy_number=0
+I	GSAman	CDS	3528066	3528211	.	+	2	ID=SPAC16E8.02.1:CDS:4;Parent=SPAC16E8.02.1;product=ER membrane fatty acid alpha-oxygenase Mpo1;extra_copy_number=0
+I	GSAman	CDS	3528313	3528582	.	+	0	ID=SPAC16E8.02.1:CDS:5;Parent=SPAC16E8.02.1;product=ER membrane fatty acid alpha-oxygenase Mpo1;extra_copy_number=0
+I	Liftoff	gene	3529033	3529847	.	-	.	ID=SPAC16E8.04c;Name=aro7;characterisation_status=biological role inferred;uniprot=O13739;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC16E8.04c_0
+I	Liftoff	mRNA	3529033	3529847	.	-	.	ID=SPAC16E8.04c.1;Parent=SPAC16E8.04c;product=chorismate mutase Aro7;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3529033	3529095	.	-	.	ID=SPAC16E8.04c.1:exon:2;Parent=SPAC16E8.04c.1;product=chorismate mutase Aro7;extra_copy_number=0
+I	Liftoff	exon	3529155	3529847	.	-	.	ID=SPAC16E8.04c.1:exon:1;Parent=SPAC16E8.04c.1;product=chorismate mutase Aro7;extra_copy_number=0
+I	Liftoff	CDS	3529033	3529095	.	-	0	ID=SPAC16E8.04c.1:CDS:2;Parent=SPAC16E8.04c.1;product=chorismate mutase Aro7;extra_copy_number=0
+I	Liftoff	CDS	3529155	3529847	.	-	0	ID=SPAC16E8.04c.1:CDS:1;Parent=SPAC16E8.04c.1;product=chorismate mutase Aro7;extra_copy_number=0
+I	Liftoff	gene	3530607	3531279	.	-	.	ID=SPAC16E8.05c;characterisation_status=Schizosaccharomyces specific protein, uncharacterized;uniprot=O13740;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC16E8.05c_0
+I	Liftoff	mRNA	3530607	3531279	.	-	.	ID=SPAC16E8.05c.1;Parent=SPAC16E8.05c;product=Schizosaccharomyces specific protein Mde1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3530607	3531052	.	-	.	ID=SPAC16E8.05c.1:exon:2;Parent=SPAC16E8.05c.1;product=Schizosaccharomyces specific protein Mde1;extra_copy_number=0
+I	Liftoff	exon	3531096	3531279	.	-	.	ID=SPAC16E8.05c.1:exon:1;Parent=SPAC16E8.05c.1;product=Schizosaccharomyces specific protein Mde1;extra_copy_number=0
+I	Liftoff	CDS	3530607	3531052	.	-	2	ID=SPAC16E8.05c.1:CDS:2;Parent=SPAC16E8.05c.1;product=Schizosaccharomyces specific protein Mde1;extra_copy_number=0
+I	Liftoff	CDS	3531096	3531279	.	-	0	ID=SPAC16E8.05c.1:CDS:1;Parent=SPAC16E8.05c.1;product=Schizosaccharomyces specific protein Mde1;extra_copy_number=0
+I	Liftoff	gene	3531648	3533009	.	-	.	ID=SPAC16E8.06c;Name=nop12;characterisation_status=biological role inferred;uniprot=O13741;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC16E8.06c_0
+I	Liftoff	mRNA	3531648	3533009	.	-	.	ID=SPAC16E8.06c.1;Parent=SPAC16E8.06c;product=RNA-binding protein Nop12;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3531648	3532856	.	-	.	ID=SPAC16E8.06c.1:exon:2;Parent=SPAC16E8.06c.1;product=RNA-binding protein Nop12;extra_copy_number=0
+I	Liftoff	CDS	3531648	3532856	.	-	0	ID=SPAC16E8.06c.1:CDS:2;Parent=SPAC16E8.06c.1;product=RNA-binding protein Nop12;extra_copy_number=0

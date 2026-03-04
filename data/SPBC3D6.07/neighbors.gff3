@@ -1,0 +1,46 @@
+II	Liftoff	gene	1331498	1332513	.	+	.	ID=SPBC3D6.05;Name=ptp4;characterisation_status=biological role published;uniprot=P87170;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC3D6.05_0
+II	Liftoff	mRNA	1331498	1332513	.	+	.	ID=SPBC3D6.05.1;Parent=SPBC3D6.05;product=phosphatidate cytidylyltransferase Ptp4/Dgk1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=ptp4
+II	Liftoff	exon	1331498	1331573	.	+	.	ID=SPBC3D6.05.1:exon:1;Parent=SPBC3D6.05.1;product=phosphatidate cytidylyltransferase Ptp4/Dgk1;extra_copy_number=0;Name=ptp4
+II	Liftoff	exon	1331611	1331849	.	+	.	ID=SPBC3D6.05.1:exon:2;Parent=SPBC3D6.05.1;product=phosphatidate cytidylyltransferase Ptp4/Dgk1;extra_copy_number=0;Name=ptp4
+II	Liftoff	exon	1332172	1332513	.	+	.	ID=SPBC3D6.05.1:exon:3;Parent=SPBC3D6.05.1;product=phosphatidate cytidylyltransferase Ptp4/Dgk1;extra_copy_number=0;Name=ptp4
+II	Liftoff	CDS	1331498	1331573	.	+	0	ID=SPBC3D6.05.1:CDS:1;Parent=SPBC3D6.05.1;product=phosphatidate cytidylyltransferase Ptp4/Dgk1;extra_copy_number=0;Name=ptp4
+II	Liftoff	CDS	1331611	1331849	.	+	2	ID=SPBC3D6.05.1:CDS:2;Parent=SPBC3D6.05.1;product=phosphatidate cytidylyltransferase Ptp4/Dgk1;extra_copy_number=0;Name=ptp4
+II	Liftoff	CDS	1332172	1332513	.	+	0	ID=SPBC3D6.05.1:CDS:3;Parent=SPBC3D6.05.1;product=phosphatidate cytidylyltransferase Ptp4/Dgk1;extra_copy_number=0;Name=ptp4
+II	Liftoff	gene	1333042	1334489	.	-	.	ID=SPBC3D6.06c;Name=prs5;characterisation_status=biological role inferred;uniprot=P87171;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC3D6.06c_0
+II	Liftoff	mRNA	1333042	1334489	.	-	.	ID=SPBC3D6.06c.1;Parent=SPBC3D6.06c;product=ribose-phosphate pyrophosphokinase Prs5;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=prs5
+II	Liftoff	exon	1333042	1333960	.	-	.	ID=SPBC3D6.06c.1:exon:2;Parent=SPBC3D6.06c.1;product=ribose-phosphate pyrophosphokinase Prs5;extra_copy_number=0;Name=prs5
+II	Liftoff	exon	1334383	1334489	.	-	.	ID=SPBC3D6.06c.1:exon:1;Parent=SPBC3D6.06c.1;product=ribose-phosphate pyrophosphokinase Prs5;extra_copy_number=0;Name=prs5
+II	Liftoff	CDS	1333042	1333960	.	-	1	ID=SPBC3D6.06c.1:CDS:2;Parent=SPBC3D6.06c.1;product=ribose-phosphate pyrophosphokinase Prs5;extra_copy_number=0;Name=prs5
+II	Liftoff	CDS	1334383	1334489	.	-	0	ID=SPBC3D6.06c.1:CDS:1;Parent=SPBC3D6.06c.1;product=ribose-phosphate pyrophosphokinase Prs5;extra_copy_number=0;Name=prs5
+II	TBtools	gene	1335679	1337465	.	+	.	ID=SPBC3D6.07;Name=gpi3;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC3D6.07_0
+II	GSAman	mRNA	1335679	1337465	.	+	.	ID=SPBC3D6.07.1;Parent=SPBC3D6.07;product=pig-A, phosphatidylinositol N-acetylglucosaminyltransferase subunit Gpi3;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=gpi3
+II	GSAman	exon	1335679	1335695	.	+	.	ID=SPBC3D6.07.1:exon:1;Parent=SPBC3D6.07.1;product=pig-A, phosphatidylinositol N-acetylglucosaminyltransferase subunit Gpi3;extra_copy_number=0;Name=gpi3
+II	GSAman	exon	1335893	1335990	.	+	.	ID=SPBC3D6.07.1:exon:2;Parent=SPBC3D6.07.1;product=pig-A, phosphatidylinositol N-acetylglucosaminyltransferase subunit Gpi3;extra_copy_number=0;Name=gpi3
+II	GSAman	exon	1336051	1336130	.	+	.	ID=SPBC3D6.07.1:exon:3;Parent=SPBC3D6.07.1;product=pig-A, phosphatidylinositol N-acetylglucosaminyltransferase subunit Gpi3;extra_copy_number=0;Name=gpi3
+II	GSAman	exon	1336186	1336463	.	+	.	ID=SPBC3D6.07.1:exon:4;Parent=SPBC3D6.07.1;product=pig-A, phosphatidylinositol N-acetylglucosaminyltransferase subunit Gpi3;extra_copy_number=0;Name=gpi3
+II	GSAman	exon	1336507	1336622	.	+	.	ID=SPBC3D6.07.1:exon:5;Parent=SPBC3D6.07.1;product=pig-A, phosphatidylinositol N-acetylglucosaminyltransferase subunit Gpi3;extra_copy_number=0;Name=gpi3
+II	GSAman	exon	1336666	1337465	.	+	.	ID=SPBC3D6.07.1:exon:6;Parent=SPBC3D6.07.1;product=pig-A, phosphatidylinositol N-acetylglucosaminyltransferase subunit Gpi3;extra_copy_number=0;Name=gpi3
+II	GSAman	CDS	1335679	1335695	.	+	0	ID=SPBC3D6.07.1:CDS:1;Parent=SPBC3D6.07.1;product=pig-A, phosphatidylinositol N-acetylglucosaminyltransferase subunit Gpi3;extra_copy_number=0;Name=gpi3
+II	GSAman	CDS	1335893	1335990	.	+	1	ID=SPBC3D6.07.1:CDS:2;Parent=SPBC3D6.07.1;product=pig-A, phosphatidylinositol N-acetylglucosaminyltransferase subunit Gpi3;extra_copy_number=0;Name=gpi3
+II	GSAman	CDS	1336051	1336130	.	+	2	ID=SPBC3D6.07.1:CDS:3;Parent=SPBC3D6.07.1;product=pig-A, phosphatidylinositol N-acetylglucosaminyltransferase subunit Gpi3;extra_copy_number=0;Name=gpi3
+II	GSAman	CDS	1336186	1336463	.	+	0	ID=SPBC3D6.07.1:CDS:4;Parent=SPBC3D6.07.1;product=pig-A, phosphatidylinositol N-acetylglucosaminyltransferase subunit Gpi3;extra_copy_number=0;Name=gpi3
+II	GSAman	CDS	1336507	1336622	.	+	1	ID=SPBC3D6.07.1:CDS:5;Parent=SPBC3D6.07.1;product=pig-A, phosphatidylinositol N-acetylglucosaminyltransferase subunit Gpi3;extra_copy_number=0;Name=gpi3
+II	GSAman	CDS	1336666	1337465	.	+	2	ID=SPBC3D6.07.1:CDS:6;Parent=SPBC3D6.07.1;product=pig-A, phosphatidylinositol N-acetylglucosaminyltransferase subunit Gpi3;extra_copy_number=0;Name=gpi3
+II	Liftoff	gene	1337629	1338224	.	-	.	ID=SPBC3D6.08c;Name=lsm1;characterisation_status=biological role published;uniprot=P87173;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC3D6.08c_0
+II	Liftoff	mRNA	1337629	1338224	.	-	.	ID=SPBC3D6.08c.1;Parent=SPBC3D6.08c;product=Lsm1-7 complex subunit Lsm1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=lsm1
+II	Liftoff	exon	1337629	1337802	.	-	.	ID=SPBC3D6.08c.1:exon:4;Parent=SPBC3D6.08c.1;product=Lsm1-7 complex subunit Lsm1;extra_copy_number=0;Name=lsm1
+II	Liftoff	exon	1337880	1337995	.	-	.	ID=SPBC3D6.08c.1:exon:3;Parent=SPBC3D6.08c.1;product=Lsm1-7 complex subunit Lsm1;extra_copy_number=0;Name=lsm1
+II	Liftoff	exon	1338044	1338112	.	-	.	ID=SPBC3D6.08c.1:exon:2;Parent=SPBC3D6.08c.1;product=Lsm1-7 complex subunit Lsm1;extra_copy_number=0;Name=lsm1
+II	Liftoff	exon	1338161	1338224	.	-	.	ID=SPBC3D6.08c.1:exon:1;Parent=SPBC3D6.08c.1;product=Lsm1-7 complex subunit Lsm1;extra_copy_number=0;Name=lsm1
+II	Liftoff	CDS	1337629	1337802	.	-	0	ID=SPBC3D6.08c.1:CDS:4;Parent=SPBC3D6.08c.1;product=Lsm1-7 complex subunit Lsm1;extra_copy_number=0;Name=lsm1
+II	Liftoff	CDS	1337880	1337995	.	-	2	ID=SPBC3D6.08c.1:CDS:3;Parent=SPBC3D6.08c.1;product=Lsm1-7 complex subunit Lsm1;extra_copy_number=0;Name=lsm1
+II	Liftoff	CDS	1338044	1338112	.	-	2	ID=SPBC3D6.08c.1:CDS:2;Parent=SPBC3D6.08c.1;product=Lsm1-7 complex subunit Lsm1;extra_copy_number=0;Name=lsm1
+II	Liftoff	CDS	1338161	1338224	.	-	0	ID=SPBC3D6.08c.1:CDS:1;Parent=SPBC3D6.08c.1;product=Lsm1-7 complex subunit Lsm1;extra_copy_number=0;Name=lsm1
+II	Liftoff	gene	1339283	1340085	.	+	.	ID=SPBC3D6.09;Name=dpb4;characterisation_status=biological role published;uniprot=P87174;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC3D6.09_0
+II	Liftoff	mRNA	1339283	1340085	.	+	.	ID=SPBC3D6.09.1;Parent=SPBC3D6.09;product=DNA polymerase epsilon subunit Dpb4;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=dpb4
+II	Liftoff	exon	1339283	1339455	.	+	.	ID=SPBC3D6.09.1:exon:1;Parent=SPBC3D6.09.1;product=DNA polymerase epsilon subunit Dpb4;extra_copy_number=0;Name=dpb4
+II	Liftoff	exon	1339588	1339706	.	+	.	ID=SPBC3D6.09.1:exon:2;Parent=SPBC3D6.09.1;product=DNA polymerase epsilon subunit Dpb4;extra_copy_number=0;Name=dpb4
+II	Liftoff	exon	1339745	1340085	.	+	.	ID=SPBC3D6.09.1:exon:3;Parent=SPBC3D6.09.1;product=DNA polymerase epsilon subunit Dpb4;extra_copy_number=0;Name=dpb4
+II	Liftoff	CDS	1339283	1339455	.	+	0	ID=SPBC3D6.09.1:CDS:1;Parent=SPBC3D6.09.1;product=DNA polymerase epsilon subunit Dpb4;extra_copy_number=0;Name=dpb4
+II	Liftoff	CDS	1339588	1339706	.	+	1	ID=SPBC3D6.09.1:CDS:2;Parent=SPBC3D6.09.1;product=DNA polymerase epsilon subunit Dpb4;extra_copy_number=0;Name=dpb4
+II	Liftoff	CDS	1339745	1340085	.	+	2	ID=SPBC3D6.09.1:CDS:3;Parent=SPBC3D6.09.1;product=DNA polymerase epsilon subunit Dpb4;extra_copy_number=0;Name=dpb4

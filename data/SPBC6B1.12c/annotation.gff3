@@ -1,0 +1,46 @@
+II	Liftoff	gene	2742057	2744777	.	+	.	ID=SPBC6B1.07;Name=prp1;characterisation_status=biological role published;uniprot=Q12381;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC6B1.07_0
+II	Liftoff	mRNA	2742057	2744777	.	+	.	ID=SPBC6B1.07.1;Parent=SPBC6B1.07;product=U4/U6 x U5 tri-snRNP complex subunit Prp1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2742057	2744777	.	+	.	ID=SPBC6B1.07.1:exon:1;Parent=SPBC6B1.07.1;product=U4/U6 x U5 tri-snRNP complex subunit Prp1;extra_copy_number=0
+II	Liftoff	CDS	2742057	2744777	.	+	0	ID=SPBC6B1.07.1:CDS:1;Parent=SPBC6B1.07.1;product=U4/U6 x U5 tri-snRNP complex subunit Prp1;extra_copy_number=0
+II	Liftoff	gene	2745113	2746660	.	-	.	ID=SPBC6B1.08c;Name=ofd1;characterisation_status=biological role published;uniprot=Q11120;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC6B1.08c_0
+II	Liftoff	mRNA	2745113	2746660	.	-	.	ID=SPBC6B1.08c.1;Parent=SPBC6B1.08c;product=hypoxic oxygen sensor, prolyl-3,4-dihydroxylase Ofd1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2745113	2746660	.	-	.	ID=SPBC6B1.08c.1:exon:1;Parent=SPBC6B1.08c.1;product=hypoxic oxygen sensor, prolyl-3,4-dihydroxylase Ofd1;extra_copy_number=0
+II	Liftoff	CDS	2745113	2746660	.	-	0	ID=SPBC6B1.08c.1:CDS:1;Parent=SPBC6B1.08c.1;product=hypoxic oxygen sensor, prolyl-3,4-dihydroxylase Ofd1;extra_copy_number=0
+II	TBtools	gene	2748137	2748504	.	-	.	ID=SPBC6B1.12c;Name=sus1;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC6B1.12c_0
+II	GSAman	mRNA	2748137	2748504	.	-	.	ID=SPBC6B1.12c.1;Parent=SPBC6B1.12c;product=SAGA complex deubiquitinating submodule subunit, TREX complex subunit Sus1;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+II	GSAman	exon	2748137	2748383	.	-	.	ID=SPBC6B1.12c.1:exon:2;Parent=SPBC6B1.12c.1;product=SAGA complex deubiquitinating submodule subunit, TREX complex subunit Sus1;extra_copy_number=0
+II	GSAman	exon	2748452	2748504	.	-	.	ID=SPBC6B1.12c.1:exon:1;Parent=SPBC6B1.12c.1;product=SAGA complex deubiquitinating submodule subunit, TREX complex subunit Sus1;extra_copy_number=0
+II	GSAman	CDS	2748137	2748383	.	-	1	ID=SPBC6B1.12c.1:CDS:2;Parent=SPBC6B1.12c.1;product=SAGA complex deubiquitinating submodule subunit, TREX complex subunit Sus1;extra_copy_number=0
+II	GSAman	CDS	2748452	2748504	.	-	0	ID=SPBC6B1.12c.1:CDS:1;Parent=SPBC6B1.12c.1;product=SAGA complex deubiquitinating submodule subunit, TREX complex subunit Sus1;extra_copy_number=0
+II	Liftoff	gene	2748812	2750981	.	-	.	ID=SPBC6B1.09c;Name=nbs1;characterisation_status=biological role published;uniprot=O43070;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC6B1.09c_0
+II	Liftoff	mRNA	2748812	2750981	.	-	.	ID=SPBC6B1.09c.1;Parent=SPBC6B1.09c;product=Mre11 complex BRCT domain subunit Nbs1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2748812	2749075	.	-	.	ID=SPBC6B1.09c.1:exon:7;Parent=SPBC6B1.09c.1;product=Mre11 complex BRCT domain subunit Nbs1;extra_copy_number=0
+II	Liftoff	exon	2749122	2750290	.	-	.	ID=SPBC6B1.09c.1:exon:6;Parent=SPBC6B1.09c.1;product=Mre11 complex BRCT domain subunit Nbs1;extra_copy_number=0
+II	Liftoff	exon	2750333	2750412	.	-	.	ID=SPBC6B1.09c.1:exon:5;Parent=SPBC6B1.09c.1;product=Mre11 complex BRCT domain subunit Nbs1;extra_copy_number=0
+II	Liftoff	exon	2750452	2750600	.	-	.	ID=SPBC6B1.09c.1:exon:4;Parent=SPBC6B1.09c.1;product=Mre11 complex BRCT domain subunit Nbs1;extra_copy_number=0
+II	Liftoff	exon	2750705	2750793	.	-	.	ID=SPBC6B1.09c.1:exon:3;Parent=SPBC6B1.09c.1;product=Mre11 complex BRCT domain subunit Nbs1;extra_copy_number=0
+II	Liftoff	exon	2750832	2750885	.	-	.	ID=SPBC6B1.09c.1:exon:2;Parent=SPBC6B1.09c.1;product=Mre11 complex BRCT domain subunit Nbs1;extra_copy_number=0
+II	Liftoff	exon	2750945	2750981	.	-	.	ID=SPBC6B1.09c.1:exon:1;Parent=SPBC6B1.09c.1;product=Mre11 complex BRCT domain subunit Nbs1;extra_copy_number=0
+II	Liftoff	CDS	2748812	2749075	.	-	0	ID=SPBC6B1.09c.1:CDS:7;Parent=SPBC6B1.09c.1;product=Mre11 complex BRCT domain subunit Nbs1;extra_copy_number=0
+II	Liftoff	CDS	2749122	2750290	.	-	2	ID=SPBC6B1.09c.1:CDS:6;Parent=SPBC6B1.09c.1;product=Mre11 complex BRCT domain subunit Nbs1;extra_copy_number=0
+II	Liftoff	CDS	2750333	2750412	.	-	1	ID=SPBC6B1.09c.1:CDS:5;Parent=SPBC6B1.09c.1;product=Mre11 complex BRCT domain subunit Nbs1;extra_copy_number=0
+II	Liftoff	CDS	2750452	2750600	.	-	0	ID=SPBC6B1.09c.1:CDS:4;Parent=SPBC6B1.09c.1;product=Mre11 complex BRCT domain subunit Nbs1;extra_copy_number=0
+II	Liftoff	CDS	2750705	2750793	.	-	2	ID=SPBC6B1.09c.1:CDS:3;Parent=SPBC6B1.09c.1;product=Mre11 complex BRCT domain subunit Nbs1;extra_copy_number=0
+II	Liftoff	CDS	2750832	2750885	.	-	2	ID=SPBC6B1.09c.1:CDS:2;Parent=SPBC6B1.09c.1;product=Mre11 complex BRCT domain subunit Nbs1;extra_copy_number=0
+II	Liftoff	CDS	2750945	2750981	.	-	0	ID=SPBC6B1.09c.1:CDS:1;Parent=SPBC6B1.09c.1;product=Mre11 complex BRCT domain subunit Nbs1;extra_copy_number=0
+II	Liftoff	gene	2751713	2753551	.	+	.	ID=SPBC6B1.10;Name=prp17;characterisation_status=biological role published;uniprot=O43071;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC6B1.10_0
+II	Liftoff	mRNA	2751713	2753551	.	+	.	ID=SPBC6B1.10.1;Parent=SPBC6B1.10;product=Prp19 complex WD repeat protein Prp17;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2751713	2751823	.	+	.	ID=SPBC6B1.10.1:exon:1;Parent=SPBC6B1.10.1;product=Prp19 complex WD repeat protein Prp17;extra_copy_number=0
+II	Liftoff	exon	2751865	2752629	.	+	.	ID=SPBC6B1.10.1:exon:2;Parent=SPBC6B1.10.1;product=Prp19 complex WD repeat protein Prp17;extra_copy_number=0
+II	Liftoff	exon	2752669	2753284	.	+	.	ID=SPBC6B1.10.1:exon:3;Parent=SPBC6B1.10.1;product=Prp19 complex WD repeat protein Prp17;extra_copy_number=0
+II	Liftoff	exon	2753328	2753375	.	+	.	ID=SPBC6B1.10.1:exon:4;Parent=SPBC6B1.10.1;product=Prp19 complex WD repeat protein Prp17;extra_copy_number=0
+II	Liftoff	exon	2753415	2753551	.	+	.	ID=SPBC6B1.10.1:exon:5;Parent=SPBC6B1.10.1;product=Prp19 complex WD repeat protein Prp17;extra_copy_number=0
+II	Liftoff	CDS	2751713	2751823	.	+	0	ID=SPBC6B1.10.1:CDS:1;Parent=SPBC6B1.10.1;product=Prp19 complex WD repeat protein Prp17;extra_copy_number=0
+II	Liftoff	CDS	2751865	2752629	.	+	0	ID=SPBC6B1.10.1:CDS:2;Parent=SPBC6B1.10.1;product=Prp19 complex WD repeat protein Prp17;extra_copy_number=0
+II	Liftoff	CDS	2752669	2753284	.	+	0	ID=SPBC6B1.10.1:CDS:3;Parent=SPBC6B1.10.1;product=Prp19 complex WD repeat protein Prp17;extra_copy_number=0
+II	Liftoff	CDS	2753328	2753375	.	+	2	ID=SPBC6B1.10.1:CDS:4;Parent=SPBC6B1.10.1;product=Prp19 complex WD repeat protein Prp17;extra_copy_number=0
+II	Liftoff	CDS	2753415	2753551	.	+	2	ID=SPBC6B1.10.1:CDS:5;Parent=SPBC6B1.10.1;product=Prp19 complex WD repeat protein Prp17;extra_copy_number=0
+II	Liftoff	gene	2753612	2759410	.	-	.	ID=SPBC3E7.01;Name=fab1;characterisation_status=biological role published;uniprot=O59722;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC3E7.01_0
+II	Liftoff	mRNA	2753612	2759410	.	-	.	ID=SPBC3E7.01.1;Parent=SPBC3E7.01;product=1-phosphatidylinositol-3-phosphate 5-kinase Fab1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2753612	2759410	.	-	.	ID=SPBC3E7.01.1:exon:1;Parent=SPBC3E7.01.1;product=1-phosphatidylinositol-3-phosphate 5-kinase Fab1;extra_copy_number=0
+II	Liftoff	CDS	2753612	2759410	.	-	0	ID=SPBC3E7.01.1:CDS:1;Parent=SPBC3E7.01.1;product=1-phosphatidylinositol-3-phosphate 5-kinase Fab1;extra_copy_number=0

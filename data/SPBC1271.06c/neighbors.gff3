@@ -1,0 +1,26 @@
+II	Liftoff	gene	410844	411266	.	+	.	ID=SPBC1271.08c;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;uniprot=O94341;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1271.08c_0;Name=SPBC1271.08c
+II	Liftoff	mRNA	410844	411266	.	+	.	ID=SPBC1271.08c.1;Parent=SPBC1271.08c;product=Schizosaccharomyces pombe specific protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPBC1271.08c
+II	Liftoff	exon	410844	411266	.	+	.	ID=SPBC1271.08c.1:exon:1;Parent=SPBC1271.08c.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPBC1271.08c
+II	Liftoff	CDS	410844	411266	.	+	0	ID=SPBC1271.08c.1:CDS:1;Parent=SPBC1271.08c.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPBC1271.08c
+II	Liftoff	gene	412789	413280	.	+	.	ID=SPBC1271.07c;characterisation_status=conserved unknown;uniprot=O94340;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1271.07c_0;Name=SPBC1271.07c
+II	Liftoff	mRNA	412789	413280	.	+	.	ID=SPBC1271.07c.1;Parent=SPBC1271.07c;product=N-acetyltransferase;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPBC1271.07c
+II	Liftoff	exon	412789	413280	.	+	.	ID=SPBC1271.07c.1:exon:1;Parent=SPBC1271.07c.1;product=N-acetyltransferase;extra_copy_number=0;Name=SPBC1271.07c
+II	Liftoff	CDS	412789	413280	.	+	0	ID=SPBC1271.07c.1:CDS:1;Parent=SPBC1271.07c.1;product=N-acetyltransferase;extra_copy_number=0;Name=SPBC1271.07c
+II	Liftoff	gene	413948	414493	.	+	.	ID=SPBC1271.06c;Name=mug96;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1271.06c_0
+II	Liftoff	mRNA	413948	414493	.	+	.	ID=SPBC1271.06c.1;Parent=SPBC1271.06c;product=Schizosaccharomyces pombe specific protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=mug96
+II	Liftoff	exon	413948	414248	.	+	.	ID=SPBC1271.06c.1:exon:1;Parent=SPBC1271.06c.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=mug96
+II	Liftoff	exon	414339	414493	.	+	.	ID=SPBC1271.06c.1:exon:2;Parent=SPBC1271.06c.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=mug96
+II	Liftoff	CDS	413948	414248	.	+	0	ID=SPBC1271.06c.1:CDS:1;Parent=SPBC1271.06c.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=mug96
+II	Liftoff	CDS	414339	414493	.	+	2	ID=SPBC1271.06c.1:CDS:2;Parent=SPBC1271.06c.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=mug96
+II	Liftoff	gene	417376	418023	.	+	.	ID=SPBC1271.05c;characterisation_status=biological role inferred;uniprot=O94338;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1271.05c_0;Name=SPBC1271.05c
+II	Liftoff	mRNA	417376	418023	.	+	.	ID=SPBC1271.05c.1;Parent=SPBC1271.05c;product=zf-AN1 type zinc finger protein, involved in ER membrane translocation;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPBC1271.05c
+II	Liftoff	exon	417376	418023	.	+	.	ID=SPBC1271.05c.1:exon:1;Parent=SPBC1271.05c.1;product=zf-AN1 type zinc finger protein, involved in ER membrane translocation;extra_copy_number=0;Name=SPBC1271.05c
+II	Liftoff	CDS	417376	418023	.	+	0	ID=SPBC1271.05c.1:CDS:1;Parent=SPBC1271.05c.1;product=zf-AN1 type zinc finger protein, involved in ER membrane translocation;extra_copy_number=0;Name=SPBC1271.05c
+II	Liftoff	gene	419349	420588	.	+	.	ID=SPBC1271.04c;Name=dys1;characterisation_status=biological role inferred;uniprot=O94337;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1271.04c_0
+II	Liftoff	mRNA	419349	420588	.	+	.	ID=SPBC1271.04c.1;Parent=SPBC1271.04c;product=eIF-5A-deoxyhypusine synthase Dys1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=dys1
+II	Liftoff	exon	419349	419564	.	+	.	ID=SPBC1271.04c.1:exon:1;Parent=SPBC1271.04c.1;product=eIF-5A-deoxyhypusine synthase Dys1;extra_copy_number=0;Name=dys1
+II	Liftoff	exon	419700	420476	.	+	.	ID=SPBC1271.04c.1:exon:2;Parent=SPBC1271.04c.1;product=eIF-5A-deoxyhypusine synthase Dys1;extra_copy_number=0;Name=dys1
+II	Liftoff	exon	420529	420588	.	+	.	ID=SPBC1271.04c.1:exon:3;Parent=SPBC1271.04c.1;product=eIF-5A-deoxyhypusine synthase Dys1;extra_copy_number=0;Name=dys1
+II	Liftoff	CDS	419349	419564	.	+	0	ID=SPBC1271.04c.1:CDS:1;Parent=SPBC1271.04c.1;product=eIF-5A-deoxyhypusine synthase Dys1;extra_copy_number=0;Name=dys1
+II	Liftoff	CDS	419700	420476	.	+	0	ID=SPBC1271.04c.1:CDS:2;Parent=SPBC1271.04c.1;product=eIF-5A-deoxyhypusine synthase Dys1;extra_copy_number=0;Name=dys1
+II	Liftoff	CDS	420529	420588	.	+	0	ID=SPBC1271.04c.1:CDS:3;Parent=SPBC1271.04c.1;product=eIF-5A-deoxyhypusine synthase Dys1;extra_copy_number=0;Name=dys1

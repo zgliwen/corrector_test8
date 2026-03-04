@@ -1,0 +1,29 @@
+II	Liftoff	gene	4584140	4585237	.	+	.	ID=SPBPB2B2.11;Name=tgd1;characterisation_status=biological role inferred;uniprot=Q9HDU4;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB2B2.11_0
+II	Liftoff	mRNA	4584140	4585237	.	+	.	ID=SPBPB2B2.11.1;Parent=SPBPB2B2.11;product=nucleotide-sugar 4,6-dehydratase;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	4584140	4585237	.	+	.	ID=SPBPB2B2.11.1:exon:1;Parent=SPBPB2B2.11.1;product=nucleotide-sugar 4,6-dehydratase;extra_copy_number=0
+II	Liftoff	CDS	4584140	4585237	.	+	0	ID=SPBPB2B2.11.1:CDS:1;Parent=SPBPB2B2.11.1;product=nucleotide-sugar 4,6-dehydratase;extra_copy_number=0
+II	Liftoff	gene	4585358	4587499	.	-	.	ID=SPBPB2B2.12c;Name=gal10;characterisation_status=biological role published;uniprot=Q9HDU3;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB2B2.12c_0
+II	Liftoff	mRNA	4585358	4587499	.	-	.	ID=SPBPB2B2.12c.1;Parent=SPBPB2B2.12c;product=UDP-glucose 4-epimerase/aldose 1-epimerase Gal10;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	4585358	4587499	.	-	.	ID=SPBPB2B2.12c.1:exon:1;Parent=SPBPB2B2.12c.1;product=UDP-glucose 4-epimerase/aldose 1-epimerase Gal10;extra_copy_number=0
+II	Liftoff	CDS	4585358	4587499	.	-	0	ID=SPBPB2B2.12c.1:CDS:1;Parent=SPBPB2B2.12c.1;product=UDP-glucose 4-epimerase/aldose 1-epimerase Gal10;extra_copy_number=0
+II	Liftoff	gene	4588572	4590131	.	+	.	ID=SPBPB2B2.13;Name=gal1;characterisation_status=biological role published;uniprot=Q9HDU2;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB2B2.13_0
+II	Liftoff	mRNA	4588572	4590131	.	+	.	ID=SPBPB2B2.13.1;Parent=SPBPB2B2.13;product=galactokinase Gal1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	4588572	4590131	.	+	.	ID=SPBPB2B2.13.1:exon:1;Parent=SPBPB2B2.13.1;product=galactokinase Gal1;extra_copy_number=0
+II	Liftoff	CDS	4588572	4590131	.	+	0	ID=SPBPB2B2.13.1:CDS:1;Parent=SPBPB2B2.13.1;product=galactokinase Gal1;extra_copy_number=0
+II	Liftoff	gene	4592661	4593464	.	-	.	ID=SPBPB2B2.14c;Name=wdk9;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB2B2.14c_0
+II	Liftoff	exon	4592661	4592935	.	-	.	ID=SPBPB2B2.14c.1:exon:2;Parent=SPBPB2B2.14c.1;product=S. pombe specific DUF999 family protein 8;extra_copy_number=0
+II	Liftoff	exon	4592986	4593464	.	-	.	ID=SPBPB2B2.14c.1:exon:1;Parent=SPBPB2B2.14c.1;product=S. pombe specific DUF999 family protein 8;extra_copy_number=0
+II	Liftoff	CDS	4592661	4592935	.	-	1	ID=SPBPB2B2.14c.1:CDS:2;Parent=SPBPB2B2.14c.1;product=S. pombe specific DUF999 family protein 8;extra_copy_number=0
+II	Liftoff	CDS	4592986	4593464	.	-	0	ID=SPBPB2B2.14c.1:CDS:1;Parent=SPBPB2B2.14c.1;product=S. pombe specific DUF999 family protein 8;extra_copy_number=0
+II	Liftoff	gene	4596454	4597065	.	+	.	ID=SPBPB2B2.15;characterisation_status=conserved unknown;uniprot=P0CU12;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB2B2.15_0
+II	Liftoff	mRNA	4596454	4597065	.	+	.	ID=SPBPB2B2.15.1;Parent=SPBPB2B2.15;product=Velum formation protein 1-like conserved fungal family;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	4596454	4597065	.	+	.	ID=SPBPB2B2.15.1:exon:1;Parent=SPBPB2B2.15.1;product=Velum formation protein 1-like conserved fungal family;extra_copy_number=0
+II	Liftoff	CDS	4596454	4597065	.	+	0	ID=SPBPB2B2.15.1:CDS:1;Parent=SPBPB2B2.15.1;product=Velum formation protein 1-like conserved fungal family;extra_copy_number=0
+II	Liftoff	gene	4598019	4599476	.	-	.	ID=SPBPB2B2.16c;characterisation_status=biological role inferred;uniprot=P0CU11;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB2B2.16c_0
+II	Liftoff	mRNA	4598019	4599476	.	-	.	ID=SPBPB2B2.16c.1;Parent=SPBPB2B2.16c;product=transmembrane transporter;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	4598019	4599476	.	-	.	ID=SPBPB2B2.16c.1:exon:1;Parent=SPBPB2B2.16c.1;product=transmembrane transporter;extra_copy_number=0
+II	Liftoff	CDS	4598019	4599476	.	-	0	ID=SPBPB2B2.16c.1:CDS:1;Parent=SPBPB2B2.16c.1;product=transmembrane transporter;extra_copy_number=0
+II	Liftoff	gene	4600438	4600875	.	-	.	ID=SPB2025.28;characterisation_status=conserved unknown;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=1;copy_num_ID=SPB2025.28_1
+II	Liftoff	mRNA	4600438	4600875	.	-	.	ID=SPB2025.28.1;Parent=SPB2025.28;product=methyltransferase;matches_ref_protein=True;valid_ORF=True;extra_copy_number=1
+II	Liftoff	exon	4600438	4600875	.	-	.	ID=SPB2025.28.1:exon:1;Parent=SPB2025.28.1;product=methyltransferase;extra_copy_number=1
+II	Liftoff	CDS	4600438	4600875	.	-	0	ID=SPB2025.28.1:CDS:1;Parent=SPB2025.28.1;product=methyltransferase;extra_copy_number=1

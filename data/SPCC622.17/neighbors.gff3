@@ -1,0 +1,26 @@
+III	Liftoff	gene	1475966	1477639	.	-	.	ID=SPCC622.15c;characterisation_status=Schizosaccharomyces specific protein, uncharacterized;uniprot=O94602;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC622.15c_0;Name=SPCC622.15c
+III	Liftoff	mRNA	1475966	1477639	.	-	.	ID=SPCC622.15c.1;Parent=SPCC622.15c;product=Schizosaccharomyces specific protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPCC622.15c
+III	Liftoff	exon	1475966	1477639	.	-	.	ID=SPCC622.15c.1:exon:1;Parent=SPCC622.15c.1;product=Schizosaccharomyces specific protein;extra_copy_number=0;Name=SPCC622.15c
+III	Liftoff	CDS	1475966	1477639	.	-	0	ID=SPCC622.15c.1:CDS:1;Parent=SPCC622.15c.1;product=Schizosaccharomyces specific protein;extra_copy_number=0;Name=SPCC622.15c
+III	Liftoff	gene	1478559	1481405	.	-	.	ID=SPCC622.16c;Name=epe1;characterisation_status=biological role published;uniprot=O94603;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC622.16c_0
+III	Liftoff	mRNA	1478559	1481405	.	-	.	ID=SPCC622.16c.1;Parent=SPCC622.16c;product=histone demethylase-like, Jmjc domain Epe1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=epe1
+III	Liftoff	exon	1478559	1481405	.	-	.	ID=SPCC622.16c.1:exon:1;Parent=SPCC622.16c.1;product=histone demethylase-like, Jmjc domain Epe1;extra_copy_number=0;Name=epe1
+III	Liftoff	CDS	1478559	1481405	.	-	0	ID=SPCC622.16c.1:CDS:1;Parent=SPCC622.16c.1;product=histone demethylase-like, Jmjc domain Epe1;extra_copy_number=0;Name=epe1
+III	TBtools	gene	1482038	1483509	.	+	.	ID=SPCC622.17;Name=apn1;characterisation_status=biological role published;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC622.17_0
+III	GSAman	pseudogenic_transcript	1482038	1483509	.	+	.	ID=SPCC622.17.1;Parent=SPCC622.17;product=AP endonuclease, minor transcript isoform Apn1;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=apn1
+III	GSAman	exon	1482038	1482195	.	+	.	ID=SPCC622.17.1:exon:1;Parent=SPCC622.17.1;product=AP endonuclease, minor transcript isoform Apn1;extra_copy_number=0;Name=apn1
+III	GSAman	exon	1482456	1482710	.	+	.	ID=SPCC622.17.1:exon:2;Parent=SPCC622.17.1;product=AP endonuclease, minor transcript isoform Apn1;extra_copy_number=0;Name=apn1
+III	GSAman	exon	1482783	1483509	.	+	.	ID=SPCC622.17.1:exon:3;Parent=SPCC622.17.1;product=AP endonuclease, minor transcript isoform Apn1;extra_copy_number=0;Name=apn1
+III	GSAman	CDS	1482038	1482195	.	+	0	ID=SPCC622.17.1:CDS:1;Parent=SPCC622.17.1;product=AP endonuclease, minor transcript isoform Apn1;extra_copy_number=0;Name=apn1
+III	GSAman	CDS	1482456	1482710	.	+	1	ID=SPCC622.17.1:CDS:2;Parent=SPCC622.17.1;product=AP endonuclease, minor transcript isoform Apn1;extra_copy_number=0;Name=apn1
+III	GSAman	CDS	1482783	1483509	.	+	1	ID=SPCC622.17.1:CDS:3;Parent=SPCC622.17.1;product=AP endonuclease, minor transcript isoform Apn1;extra_copy_number=0;Name=apn1
+III	Liftoff	gene	1484013	1484600	.	+	.	ID=SPCC622.18;Name=rpl6;characterisation_status=biological role published;uniprot=P79071;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC622.18_0
+III	Liftoff	mRNA	1484013	1484600	.	+	.	ID=SPCC622.18.1;Parent=SPCC622.18;product=60S ribosomal protein L6;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=rpl6
+III	Liftoff	exon	1484013	1484600	.	+	.	ID=SPCC622.18.1:exon:1;Parent=SPCC622.18.1;product=60S ribosomal protein L6;extra_copy_number=0;Name=rpl6
+III	Liftoff	CDS	1484013	1484600	.	+	0	ID=SPCC622.18.1:CDS:1;Parent=SPCC622.18.1;product=60S ribosomal protein L6;extra_copy_number=0;Name=rpl6
+III	Liftoff	gene	1485235	1486699	.	+	.	ID=SPCC622.19;Name=jmj4;characterisation_status=biological role inferred;uniprot=O94606;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPCC622.19_0
+III	Liftoff	mRNA	1485235	1486699	.	+	.	ID=SPCC622.19.1;Parent=SPCC622.19;product=histone demethylase Jmj4;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=jmj4
+III	Liftoff	exon	1485235	1485259	.	+	.	ID=SPCC622.19.1:exon:1;Parent=SPCC622.19.1;product=histone demethylase Jmj4;extra_copy_number=0;Name=jmj4
+III	Liftoff	exon	1485303	1486699	.	+	.	ID=SPCC622.19.1:exon:2;Parent=SPCC622.19.1;product=histone demethylase Jmj4;extra_copy_number=0;Name=jmj4
+III	Liftoff	CDS	1485235	1485259	.	+	0	ID=SPCC622.19.1:CDS:1;Parent=SPCC622.19.1;product=histone demethylase Jmj4;extra_copy_number=0;Name=jmj4
+III	Liftoff	CDS	1485303	1486699	.	+	2	ID=SPCC622.19.1:CDS:2;Parent=SPCC622.19.1;product=histone demethylase Jmj4;extra_copy_number=0;Name=jmj4

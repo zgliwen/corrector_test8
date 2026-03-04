@@ -1,0 +1,24 @@
+I	Liftoff	gene	32957	33878	.	+	.	ID=SPAC212.04c;Name=wdk1;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;uniprot=Q9HGP8;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC212.04c_0
+I	Liftoff	mRNA	32957	33878	.	+	.	ID=SPAC212.04c.1;Parent=SPAC212.04c;product=S. pombe specific DUF999 family protein 1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=wdk1
+I	Liftoff	exon	32957	33446	.	+	.	ID=SPAC212.04c.1:exon:1;Parent=SPAC212.04c.1;product=S. pombe specific DUF999 family protein 1;extra_copy_number=0;Name=wdk1
+I	Liftoff	exon	33502	33878	.	+	.	ID=SPAC212.04c.1:exon:2;Parent=SPAC212.04c.1;product=S. pombe specific DUF999 family protein 1;extra_copy_number=0;Name=wdk1
+I	Liftoff	CDS	32957	33446	.	+	0	ID=SPAC212.04c.1:CDS:1;Parent=SPAC212.04c.1;product=S. pombe specific DUF999 family protein 1;extra_copy_number=0;Name=wdk1
+I	Liftoff	CDS	33502	33878	.	+	2	ID=SPAC212.04c.1:CDS:2;Parent=SPAC212.04c.1;product=S. pombe specific DUF999 family protein 1;extra_copy_number=0;Name=wdk1
+I	Liftoff	gene	34959	35348	.	-	.	ID=SPAC212.03;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;uniprot=Q9HGP9;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC212.03_0;Name=SPAC212.03
+I	Liftoff	mRNA	34959	35348	.	-	.	ID=SPAC212.03.1;Parent=SPAC212.03;product=Schizosaccharomyces pombe specific protein, F-box;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPAC212.03
+I	Liftoff	exon	34959	35348	.	-	.	ID=SPAC212.03.1:exon:1;Parent=SPAC212.03.1;product=Schizosaccharomyces pombe specific protein, F-box;extra_copy_number=0;Name=SPAC212.03
+I	Liftoff	CDS	34959	35348	.	-	0	ID=SPAC212.03.1:CDS:1;Parent=SPAC212.03.1;product=Schizosaccharomyces pombe specific protein, F-box;extra_copy_number=0;Name=SPAC212.03
+I	TBtools	gene	38488	39314	.	-	.	ID=SPAC212.02;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;so_term_name=pseudogene;coverage=1.0;sequence_ID=0.992;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC212.02_0;Name=SPAC212.02
+I	GSAman	pseudogenic_transcript	38488	39314	.	-	.	ID=SPAC212.02.1;Parent=SPAC212.02;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;matches_ref_protein=False;valid_ORF=True;Name=SPAC212.02
+I	GSAman	exon	38488	39314	.	-	.	ID=SPAC212.02.1:exon:1;Parent=SPAC212.02.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPAC212.02
+I	GSAman	CDS	38488	39314	.	-	0	ID=SPAC212.02.1:CDS:1;Parent=SPAC212.02.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPAC212.02
+I	Liftoff	gene	40111	41011	.	+	.	ID=SPAC212.01c;Name=wdk2;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;uniprot=P0CT98;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC212.01c_0
+I	Liftoff	mRNA	40111	41011	.	+	.	ID=SPAC212.01c.1;Parent=SPAC212.01c;product=S. pombe specific DUF999 family protein 2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=wdk2
+I	Liftoff	exon	40111	40600	.	+	.	ID=SPAC212.01c.1:exon:1;Parent=SPAC212.01c.1;product=S. pombe specific DUF999 family protein 2;extra_copy_number=0;Name=wdk2
+I	Liftoff	exon	40659	41011	.	+	.	ID=SPAC212.01c.1:exon:2;Parent=SPAC212.01c.1;product=S. pombe specific DUF999 family protein 2;extra_copy_number=0;Name=wdk2
+I	Liftoff	CDS	40111	40600	.	+	0	ID=SPAC212.01c.1:CDS:1;Parent=SPAC212.01c.1;product=S. pombe specific DUF999 family protein 2;extra_copy_number=0;Name=wdk2
+I	Liftoff	CDS	40659	41011	.	+	2	ID=SPAC212.01c.1:CDS:2;Parent=SPAC212.01c.1;product=S. pombe specific DUF999 family protein 2;extra_copy_number=0;Name=wdk2
+I	TBtools	gene	42354	43706	.	+	.	ID=SPAC977.01;Name=ftm1;characterisation_status=conserved unknown;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPAC977.01_0
+I	GSAman	pseudogenic_transcript	42354	43706	.	+	.	ID=SPAC977.01.1;Parent=SPAC977.01;product=sub-telomeric 5Tm protein family Ftm1;extra_copy_number=0;matches_ref_protein=True;valid_ORF=False;missing_start_codon=True;Name=ftm1
+I	GSAman	exon	42354	43706	.	+	.	ID=SPAC977.01.1:exon:1;Parent=SPAC977.01.1;product=sub-telomeric 5Tm protein family Ftm1;extra_copy_number=0;Name=ftm1
+I	GSAman	CDS	42354	43706	.	+	0	ID=SPAC977.01.1:CDS:1;Parent=SPAC977.01.1;product=sub-telomeric 5Tm protein family Ftm1;extra_copy_number=0;Name=ftm1

@@ -1,0 +1,36 @@
+II	Liftoff	gene	3902278	3904411	.	+	.	ID=SPBC21C3.03;Name=cqd1;characterisation_status=biological role inferred;uniprot=Q9P7M0;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC21C3.03_0
+II	Liftoff	mRNA	3902278	3904411	.	+	.	ID=SPBC21C3.03.1;Parent=SPBC21C3.03;product=mitochondrial UbiB/ABC kinase -like family membrane protein contact site protein Cqd1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3902278	3902910	.	+	.	ID=SPBC21C3.03.1:exon:1;Parent=SPBC21C3.03.1;product=mitochondrial UbiB/ABC kinase -like family membrane protein contact site protein Cqd1;extra_copy_number=0
+II	Liftoff	exon	3902966	3904411	.	+	.	ID=SPBC21C3.03.1:exon:2;Parent=SPBC21C3.03.1;product=mitochondrial UbiB/ABC kinase -like family membrane protein contact site protein Cqd1;extra_copy_number=0
+II	Liftoff	CDS	3902278	3902910	.	+	0	ID=SPBC21C3.03.1:CDS:1;Parent=SPBC21C3.03.1;product=mitochondrial UbiB/ABC kinase -like family membrane protein contact site protein Cqd1;extra_copy_number=0
+II	Liftoff	CDS	3902966	3904411	.	+	0	ID=SPBC21C3.03.1:CDS:2;Parent=SPBC21C3.03.1;product=mitochondrial UbiB/ABC kinase -like family membrane protein contact site protein Cqd1;extra_copy_number=0
+II	Liftoff	gene	3904656	3904982	.	-	.	ID=SPBC21C3.04c;Name=mrx14;characterisation_status=biological role inferred;uniprot=Q9P7L9;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC21C3.04c_0
+II	Liftoff	mRNA	3904656	3904982	.	-	.	ID=SPBC21C3.04c.1;Parent=SPBC21C3.04c;product=mitochondrial ribosomal protein subunit L34;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3904656	3904982	.	-	.	ID=SPBC21C3.04c.1:exon:1;Parent=SPBC21C3.04c.1;product=mitochondrial ribosomal protein subunit L34;extra_copy_number=0
+II	Liftoff	CDS	3904656	3904982	.	-	0	ID=SPBC21C3.04c.1:CDS:1;Parent=SPBC21C3.04c.1;product=mitochondrial ribosomal protein subunit L34;extra_copy_number=0
+II	TBtools	gene	3905883	3906915	.	+	.	ID=SPBC21C3.05;Name=sap62;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC21C3.05_0
+II	GSAman	mRNA	3905883	3906915	.	+	.	ID=SPBC21C3.05.1;Parent=SPBC21C3.05;product=U2 snRNP-associated protein Sap62;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+II	GSAman	exon	3905883	3906008	.	+	.	ID=SPBC21C3.05.1:exon:1;Parent=SPBC21C3.05.1;product=U2 snRNP-associated protein Sap62;extra_copy_number=0
+II	GSAman	exon	3906325	3906766	.	+	.	ID=SPBC21C3.05.1:exon:2;Parent=SPBC21C3.05.1;product=U2 snRNP-associated protein Sap62;extra_copy_number=0
+II	GSAman	exon	3906815	3906915	.	+	.	ID=SPBC21C3.05.1:exon:3;Parent=SPBC21C3.05.1;product=U2 snRNP-associated protein Sap62;extra_copy_number=0
+II	GSAman	CDS	3905883	3906008	.	+	0	ID=SPBC21C3.05.1:CDS:1;Parent=SPBC21C3.05.1;product=U2 snRNP-associated protein Sap62;extra_copy_number=0
+II	GSAman	CDS	3906325	3906766	.	+	0	ID=SPBC21C3.05.1:CDS:2;Parent=SPBC21C3.05.1;product=U2 snRNP-associated protein Sap62;extra_copy_number=0
+II	GSAman	CDS	3906815	3906915	.	+	2	ID=SPBC21C3.05.1:CDS:3;Parent=SPBC21C3.05.1;product=U2 snRNP-associated protein Sap62;extra_copy_number=0
+II	Liftoff	gene	3907171	3907539	.	+	.	ID=SPBC21C3.06;characterisation_status=Schizosaccharomyces specific protein, uncharacterized;uniprot=Q9P7L7;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC21C3.06_0
+II	Liftoff	mRNA	3907171	3907539	.	+	.	ID=SPBC21C3.06.1;Parent=SPBC21C3.06;product=Schizosaccharomyces specific protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3907171	3907539	.	+	.	ID=SPBC21C3.06.1:exon:1;Parent=SPBC21C3.06.1;product=Schizosaccharomyces specific protein;extra_copy_number=0
+II	Liftoff	CDS	3907171	3907539	.	+	0	ID=SPBC21C3.06.1:CDS:1;Parent=SPBC21C3.06.1;product=Schizosaccharomyces specific protein;extra_copy_number=0
+II	Liftoff	gene	3907795	3908876	.	-	.	ID=SPBC21C3.07c;Name=trm140;characterisation_status=biological role inferred;uniprot=Q9P7L6;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC21C3.07c_0
+II	Liftoff	mRNA	3907795	3908876	.	-	.	ID=SPBC21C3.07c.1;Parent=SPBC21C3.07c;product=tRNA (cytosine-3) methyltransferase Trm140;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3907795	3907864	.	-	.	ID=SPBC21C3.07c.1:exon:4;Parent=SPBC21C3.07c.1;product=tRNA (cytosine-3) methyltransferase Trm140;extra_copy_number=0
+II	Liftoff	exon	3907912	3907972	.	-	.	ID=SPBC21C3.07c.1:exon:3;Parent=SPBC21C3.07c.1;product=tRNA (cytosine-3) methyltransferase Trm140;extra_copy_number=0
+II	Liftoff	exon	3908027	3908688	.	-	.	ID=SPBC21C3.07c.1:exon:2;Parent=SPBC21C3.07c.1;product=tRNA (cytosine-3) methyltransferase Trm140;extra_copy_number=0
+II	Liftoff	exon	3908746	3908876	.	-	.	ID=SPBC21C3.07c.1:exon:1;Parent=SPBC21C3.07c.1;product=tRNA (cytosine-3) methyltransferase Trm140;extra_copy_number=0
+II	Liftoff	CDS	3907795	3907864	.	-	1	ID=SPBC21C3.07c.1:CDS:4;Parent=SPBC21C3.07c.1;product=tRNA (cytosine-3) methyltransferase Trm140;extra_copy_number=0
+II	Liftoff	CDS	3907912	3907972	.	-	2	ID=SPBC21C3.07c.1:CDS:3;Parent=SPBC21C3.07c.1;product=tRNA (cytosine-3) methyltransferase Trm140;extra_copy_number=0
+II	Liftoff	CDS	3908027	3908688	.	-	1	ID=SPBC21C3.07c.1:CDS:2;Parent=SPBC21C3.07c.1;product=tRNA (cytosine-3) methyltransferase Trm140;extra_copy_number=0
+II	Liftoff	CDS	3908746	3908876	.	-	0	ID=SPBC21C3.07c.1:CDS:1;Parent=SPBC21C3.07c.1;product=tRNA (cytosine-3) methyltransferase Trm140;extra_copy_number=0
+II	Liftoff	gene	3909492	3910808	.	-	.	ID=SPBC21C3.08c;Name=car2;characterisation_status=biological role published;uniprot=Q9P7L5;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC21C3.08c_0
+II	Liftoff	mRNA	3909492	3910808	.	-	.	ID=SPBC21C3.08c.1;Parent=SPBC21C3.08c;product=ornithine transaminase Car2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3909492	3910808	.	-	.	ID=SPBC21C3.08c.1:exon:1;Parent=SPBC21C3.08c.1;product=ornithine transaminase Car2;extra_copy_number=0
+II	Liftoff	CDS	3909492	3910808	.	-	0	ID=SPBC21C3.08c.1:CDS:1;Parent=SPBC21C3.08c.1;product=ornithine transaminase Car2;extra_copy_number=0

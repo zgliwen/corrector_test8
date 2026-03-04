@@ -1,0 +1,28 @@
+II	Liftoff	gene	2033180	2034340	.	-	.	ID=SPBC16E9.14c;Name=zrg17;characterisation_status=biological role published;uniprot=O14329;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC16E9.14c_0
+II	Liftoff	mRNA	2033180	2034340	.	-	.	ID=SPBC16E9.14c.1;Parent=SPBC16E9.14c;product=Golgi zinc importer, CDF family, Zrg17;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=zrg17
+II	Liftoff	exon	2033180	2034340	.	-	.	ID=SPBC16E9.14c.1:exon:1;Parent=SPBC16E9.14c.1;product=Golgi zinc importer, CDF family, Zrg17;extra_copy_number=0;Name=zrg17
+II	Liftoff	CDS	2033180	2034340	.	-	0	ID=SPBC16E9.14c.1:CDS:1;Parent=SPBC16E9.14c.1;product=Golgi zinc importer, CDF family, Zrg17;extra_copy_number=0;Name=zrg17
+II	Liftoff	gene	2034996	2035393	.	+	.	ID=SPBC16E9.15;characterisation_status=biological role inferred;uniprot=O14330;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC16E9.15_0;Name=SPBC16E9.15
+II	Liftoff	mRNA	2034996	2035393	.	+	.	ID=SPBC16E9.15.1;Parent=SPBC16E9.15;product=heat shock factor binding protein, implicated in trancriptional response to stress;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPBC16E9.15
+II	Liftoff	exon	2034996	2035058	.	+	.	ID=SPBC16E9.15.1:exon:1;Parent=SPBC16E9.15.1;product=heat shock factor binding protein, implicated in trancriptional response to stress;extra_copy_number=0;Name=SPBC16E9.15
+II	Liftoff	exon	2035116	2035139	.	+	.	ID=SPBC16E9.15.1:exon:2;Parent=SPBC16E9.15.1;product=heat shock factor binding protein, implicated in trancriptional response to stress;extra_copy_number=0;Name=SPBC16E9.15
+II	Liftoff	exon	2035189	2035231	.	+	.	ID=SPBC16E9.15.1:exon:3;Parent=SPBC16E9.15.1;product=heat shock factor binding protein, implicated in trancriptional response to stress;extra_copy_number=0;Name=SPBC16E9.15
+II	Liftoff	exon	2035296	2035393	.	+	.	ID=SPBC16E9.15.1:exon:4;Parent=SPBC16E9.15.1;product=heat shock factor binding protein, implicated in trancriptional response to stress;extra_copy_number=0;Name=SPBC16E9.15
+II	Liftoff	CDS	2034996	2035058	.	+	0	ID=SPBC16E9.15.1:CDS:1;Parent=SPBC16E9.15.1;product=heat shock factor binding protein, implicated in trancriptional response to stress;extra_copy_number=0;Name=SPBC16E9.15
+II	Liftoff	CDS	2035116	2035139	.	+	0	ID=SPBC16E9.15.1:CDS:2;Parent=SPBC16E9.15.1;product=heat shock factor binding protein, implicated in trancriptional response to stress;extra_copy_number=0;Name=SPBC16E9.15
+II	Liftoff	CDS	2035189	2035231	.	+	0	ID=SPBC16E9.15.1:CDS:3;Parent=SPBC16E9.15.1;product=heat shock factor binding protein, implicated in trancriptional response to stress;extra_copy_number=0;Name=SPBC16E9.15
+II	Liftoff	CDS	2035296	2035393	.	+	2	ID=SPBC16E9.15.1:CDS:4;Parent=SPBC16E9.15.1;product=heat shock factor binding protein, implicated in trancriptional response to stress;extra_copy_number=0;Name=SPBC16E9.15
+II	Liftoff	gene	2036003	2038273	.	-	.	ID=SPBC16E9.16c;Name=lsd90;characterisation_status=biological role published;uniprot=A9ZLL8;so_term_name=protein_coding_gene;coverage=0.999;sequence_ID=0.999;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC16E9.16c_0
+II	Liftoff	mRNA	2036003	2038273	.	-	.	ID=SPBC16E9.16c.1;Parent=SPBC16E9.16c;product=Lsd90 protein;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0;Name=lsd90
+II	Liftoff	exon	2036003	2038273	.	-	.	ID=SPBC16E9.16c.1:exon:1;Parent=SPBC16E9.16c.1;product=Lsd90 protein;extra_copy_number=0;Name=lsd90
+II	Liftoff	CDS	2036003	2038273	.	-	0	ID=SPBC16E9.16c.1:CDS:1;Parent=SPBC16E9.16c.1;product=Lsd90 protein;extra_copy_number=0;Name=lsd90
+II	Liftoff	gene	2039810	2040379	.	+	.	ID=SPBC16E9.20;characterisation_status=dubious;uniprot=G2TRQ3;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC16E9.20_0;Name=SPBC16E9.20
+II	Liftoff	mRNA	2039810	2040379	.	+	.	ID=SPBC16E9.20.1;Parent=SPBC16E9.20;product=dubious;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPBC16E9.20
+II	Liftoff	exon	2039810	2040379	.	+	.	ID=SPBC16E9.20.1:exon:1;Parent=SPBC16E9.20.1;product=dubious;extra_copy_number=0;Name=SPBC16E9.20
+II	Liftoff	CDS	2039810	2040379	.	+	0	ID=SPBC16E9.20.1:CDS:1;Parent=SPBC16E9.20.1;product=dubious;extra_copy_number=0;Name=SPBC16E9.20
+II	Liftoff	gene	2041437	2042730	.	-	.	ID=SPBC16E9.17c;Name=rem1;characterisation_status=biological role published;uniprot=O14332;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC16E9.17c_0
+II	Liftoff	mRNA	2041437	2042730	.	-	.	ID=SPBC16E9.17c.1;Parent=SPBC16E9.17c;product=meiosis specific cyclin Rem1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=rem1
+II	Liftoff	exon	2041437	2042183	.	-	.	ID=SPBC16E9.17c.1:exon:2;Parent=SPBC16E9.17c.1;product=meiosis specific cyclin Rem1;extra_copy_number=0;Name=rem1
+II	Liftoff	exon	2042269	2042730	.	-	.	ID=SPBC16E9.17c.1:exon:1;Parent=SPBC16E9.17c.1;product=meiosis specific cyclin Rem1;extra_copy_number=0;Name=rem1
+II	Liftoff	CDS	2041437	2042183	.	-	0	ID=SPBC16E9.17c.1:CDS:2;Parent=SPBC16E9.17c.1;product=meiosis specific cyclin Rem1;extra_copy_number=0;Name=rem1
+II	Liftoff	CDS	2042269	2042730	.	-	0	ID=SPBC16E9.17c.1:CDS:1;Parent=SPBC16E9.17c.1;product=meiosis specific cyclin Rem1;extra_copy_number=0;Name=rem1

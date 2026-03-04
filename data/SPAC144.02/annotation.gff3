@@ -1,0 +1,32 @@
+I	Liftoff	gene	4669769	4670617	.	+	.	ID=SPAC1635.01;Name=por1;characterisation_status=biological role inferred;uniprot=Q9P544;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1635.01_0
+I	Liftoff	mRNA	4669769	4670617	.	+	.	ID=SPAC1635.01.1;Parent=SPAC1635.01;product=mitochondrial outer membrane channel Por1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	4669769	4670617	.	+	.	ID=SPAC1635.01.1:exon:1;Parent=SPAC1635.01.1;product=mitochondrial outer membrane channel Por1;extra_copy_number=0
+I	Liftoff	CDS	4669769	4670617	.	+	0	ID=SPAC1635.01.1:CDS:1;Parent=SPAC1635.01.1;product=mitochondrial outer membrane channel Por1;extra_copy_number=0
+I	Liftoff	gene	4671177	4671573	.	-	.	ID=SPAC144.01;characterisation_status=Schizosaccharomyces specific protein, uncharacterized;uniprot=Q9UTM1;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC144.01_0
+I	Liftoff	mRNA	4671177	4671573	.	-	.	ID=SPAC144.01.1;Parent=SPAC144.01;product=Schizosaccharomyces specific protein, implicated in rRNA processing;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	4671177	4671275	.	-	.	ID=SPAC144.01.1:exon:2;Parent=SPAC144.01.1;product=Schizosaccharomyces specific protein, implicated in rRNA processing;extra_copy_number=0
+I	Liftoff	exon	4671334	4671573	.	-	.	ID=SPAC144.01.1:exon:1;Parent=SPAC144.01.1;product=Schizosaccharomyces specific protein, implicated in rRNA processing;extra_copy_number=0
+I	Liftoff	CDS	4671177	4671275	.	-	0	ID=SPAC144.01.1:CDS:2;Parent=SPAC144.01.1;product=Schizosaccharomyces specific protein, implicated in rRNA processing;extra_copy_number=0
+I	Liftoff	CDS	4671334	4671573	.	-	0	ID=SPAC144.01.1:CDS:1;Parent=SPAC144.01.1;product=Schizosaccharomyces specific protein, implicated in rRNA processing;extra_copy_number=0
+I	Liftoff	gene	4672135	4672395	.	-	.	ID=SPAC144.19;Name=prl46;characterisation_status=Schizosaccharomyces specific protein, uncharacterized;uniprot=A0AAN2L0I3;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC144.19_0
+I	Liftoff	mRNA	4672135	4672395	.	-	.	ID=SPAC144.19.1;Parent=SPAC144.19;product=Schizosaccharomyces specific protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	4672135	4672395	.	-	.	ID=SPAC144.19.1:exon:1;Parent=SPAC144.19.1;product=Schizosaccharomyces specific protein;extra_copy_number=0
+I	Liftoff	CDS	4672135	4672395	.	-	0	ID=SPAC144.19.1:CDS:1;Parent=SPAC144.19.1;product=Schizosaccharomyces specific protein;extra_copy_number=0
+I	TBtools	gene	4673604	4674353	.	+	.	ID=SPAC144.02;Name=iec1;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC144.02_0
+I	GSAman	mRNA	4673604	4674353	.	+	.	ID=SPAC144.02.1;Parent=SPAC144.02;product=Ino80 complex subunit Iec1;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+I	GSAman	exon	4673604	4673745	.	+	.	ID=SPAC144.02.1:exon:1;Parent=SPAC144.02.1;product=Ino80 complex subunit Iec1;extra_copy_number=0
+I	GSAman	exon	4673794	4674353	.	+	.	ID=SPAC144.02.1:exon:2;Parent=SPAC144.02.1;product=Ino80 complex subunit Iec1;extra_copy_number=0
+I	GSAman	CDS	4673604	4673745	.	+	0	ID=SPAC144.02.1:CDS:1;Parent=SPAC144.02.1;product=Ino80 complex subunit Iec1;extra_copy_number=0
+I	GSAman	CDS	4673794	4674353	.	+	2	ID=SPAC144.02.1:CDS:2;Parent=SPAC144.02.1;product=Ino80 complex subunit Iec1;extra_copy_number=0
+I	Liftoff	gene	4675195	4676921	.	+	.	ID=SPAC144.03;Name=ade2;characterisation_status=biological role published;uniprot=Q02787;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC144.03_0
+I	Liftoff	mRNA	4675195	4676921	.	+	.	ID=SPAC144.03.1;Parent=SPAC144.03;product=adenylosuccinate synthetase Ade2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	4675195	4675238	.	+	.	ID=SPAC144.03.1:exon:1;Parent=SPAC144.03.1;product=adenylosuccinate synthetase Ade2;extra_copy_number=0
+I	Liftoff	exon	4675278	4675374	.	+	.	ID=SPAC144.03.1:exon:2;Parent=SPAC144.03.1;product=adenylosuccinate synthetase Ade2;extra_copy_number=0
+I	Liftoff	exon	4675758	4676921	.	+	.	ID=SPAC144.03.1:exon:3;Parent=SPAC144.03.1;product=adenylosuccinate synthetase Ade2;extra_copy_number=0
+I	Liftoff	CDS	4675195	4675238	.	+	0	ID=SPAC144.03.1:CDS:1;Parent=SPAC144.03.1;product=adenylosuccinate synthetase Ade2;extra_copy_number=0
+I	Liftoff	CDS	4675278	4675374	.	+	1	ID=SPAC144.03.1:CDS:2;Parent=SPAC144.03.1;product=adenylosuccinate synthetase Ade2;extra_copy_number=0
+I	Liftoff	CDS	4675758	4676921	.	+	0	ID=SPAC144.03.1:CDS:3;Parent=SPAC144.03.1;product=adenylosuccinate synthetase Ade2;extra_copy_number=0
+I	Liftoff	gene	4677231	4678529	.	-	.	ID=SPAC144.04c;Name=spe1;characterisation_status=biological role inferred;uniprot=Q9UQW9;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC144.04c_0
+I	Liftoff	mRNA	4677231	4678529	.	-	.	ID=SPAC144.04c.1;Parent=SPAC144.04c;product=ornithine decarboxylase Spe1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	4677231	4678529	.	-	.	ID=SPAC144.04c.1:exon:1;Parent=SPAC144.04c.1;product=ornithine decarboxylase Spe1;extra_copy_number=0
+I	Liftoff	CDS	4677231	4678529	.	-	0	ID=SPAC144.04c.1:CDS:1;Parent=SPAC144.04c.1;product=ornithine decarboxylase Spe1;extra_copy_number=0

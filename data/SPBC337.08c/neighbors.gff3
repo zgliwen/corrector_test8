@@ -1,0 +1,34 @@
+II	Liftoff	gene	1093566	1094422	.	-	.	ID=SPBC337.06c;Name=cwf15;characterisation_status=biological role published;uniprot=P78794;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC337.06c_0
+II	Liftoff	mRNA	1093566	1094422	.	-	.	ID=SPBC337.06c.1;Parent=SPBC337.06c;product=Prp19 complex subunit Cwf15;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=cwf15
+II	Liftoff	exon	1093566	1094348	.	-	.	ID=SPBC337.06c.1:exon:2;Parent=SPBC337.06c.1;product=Prp19 complex subunit Cwf15;extra_copy_number=0;Name=cwf15
+II	Liftoff	exon	1094408	1094422	.	-	.	ID=SPBC337.06c.1:exon:1;Parent=SPBC337.06c.1;product=Prp19 complex subunit Cwf15;extra_copy_number=0;Name=cwf15
+II	Liftoff	CDS	1093566	1094348	.	-	0	ID=SPBC337.06c.1:CDS:2;Parent=SPBC337.06c.1;product=Prp19 complex subunit Cwf15;extra_copy_number=0;Name=cwf15
+II	Liftoff	CDS	1094408	1094422	.	-	0	ID=SPBC337.06c.1:CDS:1;Parent=SPBC337.06c.1;product=Prp19 complex subunit Cwf15;extra_copy_number=0;Name=cwf15
+II	Liftoff	gene	1094744	1096408	.	-	.	ID=SPBC337.07c;Name=ecm14;characterisation_status=conserved unknown;uniprot=O74818;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC337.07c_0
+II	Liftoff	mRNA	1094744	1096408	.	-	.	ID=SPBC337.07c.1;Parent=SPBC337.07c;product=pseudopeptidase Ecm14;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=ecm14
+II	Liftoff	exon	1094744	1094842	.	-	.	ID=SPBC337.07c.1:exon:5;Parent=SPBC337.07c.1;product=pseudopeptidase Ecm14;extra_copy_number=0;Name=ecm14
+II	Liftoff	exon	1094883	1095130	.	-	.	ID=SPBC337.07c.1:exon:4;Parent=SPBC337.07c.1;product=pseudopeptidase Ecm14;extra_copy_number=0;Name=ecm14
+II	Liftoff	exon	1095172	1095300	.	-	.	ID=SPBC337.07c.1:exon:3;Parent=SPBC337.07c.1;product=pseudopeptidase Ecm14;extra_copy_number=0;Name=ecm14
+II	Liftoff	exon	1095350	1095455	.	-	.	ID=SPBC337.07c.1:exon:2;Parent=SPBC337.07c.1;product=pseudopeptidase Ecm14;extra_copy_number=0;Name=ecm14
+II	Liftoff	exon	1095497	1096408	.	-	.	ID=SPBC337.07c.1:exon:1;Parent=SPBC337.07c.1;product=pseudopeptidase Ecm14;extra_copy_number=0;Name=ecm14
+II	Liftoff	CDS	1094744	1094842	.	-	0	ID=SPBC337.07c.1:CDS:5;Parent=SPBC337.07c.1;product=pseudopeptidase Ecm14;extra_copy_number=0;Name=ecm14
+II	Liftoff	CDS	1094883	1095130	.	-	2	ID=SPBC337.07c.1:CDS:4;Parent=SPBC337.07c.1;product=pseudopeptidase Ecm14;extra_copy_number=0;Name=ecm14
+II	Liftoff	CDS	1095172	1095300	.	-	2	ID=SPBC337.07c.1:CDS:3;Parent=SPBC337.07c.1;product=pseudopeptidase Ecm14;extra_copy_number=0;Name=ecm14
+II	Liftoff	CDS	1095350	1095455	.	-	0	ID=SPBC337.07c.1:CDS:2;Parent=SPBC337.07c.1;product=pseudopeptidase Ecm14;extra_copy_number=0;Name=ecm14
+II	Liftoff	CDS	1095497	1096408	.	-	0	ID=SPBC337.07c.1:CDS:1;Parent=SPBC337.07c.1;product=pseudopeptidase Ecm14;extra_copy_number=0;Name=ecm14
+II	TBtools	gene	1096867	1098699	.	-	.	ID=SPBC337.08c;Name=ubi4;characterisation_status=biological role published;uniprot=O74819;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=0.988;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC337.08c_0
+II	GSAman	mRNA	1096867	1098699	.	-	.	ID=SPBC337.08c.1;Parent=SPBC337.08c;product=protein modifier, ubiquitin;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=ubi4
+II	GSAman	exon	1096867	1098699	.	-	.	ID=SPBC337.08c.1:exon:1;Parent=SPBC337.08c.1;product=protein modifier, ubiquitin;extra_copy_number=0;Name=ubi4
+II	GSAman	CDS	1096867	1098699	.	-	0	ID=SPBC337.08c.1:CDS:1;Parent=SPBC337.08c.1;product=protein modifier, ubiquitin;extra_copy_number=0;Name=ubi4
+II	Liftoff	gene	1100668	1101253	.	+	.	ID=SPBC337.09;Name=erg28;characterisation_status=biological role inferred;uniprot=O74820;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC337.09_0
+II	Liftoff	mRNA	1100668	1101253	.	+	.	ID=SPBC337.09.1;Parent=SPBC337.09;product=ER membrane adaptor Erg28 protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=erg28
+II	Liftoff	exon	1100668	1100809	.	+	.	ID=SPBC337.09.1:exon:1;Parent=SPBC337.09.1;product=ER membrane adaptor Erg28 protein;extra_copy_number=0;Name=erg28
+II	Liftoff	exon	1100921	1101011	.	+	.	ID=SPBC337.09.1:exon:2;Parent=SPBC337.09.1;product=ER membrane adaptor Erg28 protein;extra_copy_number=0;Name=erg28
+II	Liftoff	exon	1101076	1101253	.	+	.	ID=SPBC337.09.1:exon:3;Parent=SPBC337.09.1;product=ER membrane adaptor Erg28 protein;extra_copy_number=0;Name=erg28
+II	Liftoff	CDS	1100668	1100809	.	+	0	ID=SPBC337.09.1:CDS:1;Parent=SPBC337.09.1;product=ER membrane adaptor Erg28 protein;extra_copy_number=0;Name=erg28
+II	Liftoff	CDS	1100921	1101011	.	+	2	ID=SPBC337.09.1:CDS:2;Parent=SPBC337.09.1;product=ER membrane adaptor Erg28 protein;extra_copy_number=0;Name=erg28
+II	Liftoff	CDS	1101076	1101253	.	+	1	ID=SPBC337.09.1:CDS:3;Parent=SPBC337.09.1;product=ER membrane adaptor Erg28 protein;extra_copy_number=0;Name=erg28
+II	Liftoff	gene	1101697	1102563	.	-	.	ID=SPBC337.10c;Name=dre2;characterisation_status=biological role inferred;uniprot=O74821;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC337.10c_0
+II	Liftoff	mRNA	1101697	1102563	.	-	.	ID=SPBC337.10c.1;Parent=SPBC337.10c;product=CIA machinery anamorsin Dre2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=dre2
+II	Liftoff	exon	1101697	1102563	.	-	.	ID=SPBC337.10c.1:exon:1;Parent=SPBC337.10c.1;product=CIA machinery anamorsin Dre2;extra_copy_number=0;Name=dre2
+II	Liftoff	CDS	1101697	1102563	.	-	0	ID=SPBC337.10c.1:CDS:1;Parent=SPBC337.10c.1;product=CIA machinery anamorsin Dre2;extra_copy_number=0;Name=dre2

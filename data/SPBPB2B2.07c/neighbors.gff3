@@ -1,0 +1,22 @@
+II	Liftoff	gene	4566835	4567596	.	+	.	ID=SPBPB2B2.05;characterisation_status=conserved unknown;uniprot=Q9HDV0;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB2B2.05_0;Name=SPBPB2B2.05
+II	Liftoff	mRNA	4566835	4567596	.	+	.	ID=SPBPB2B2.05.1;Parent=SPBPB2B2.05;product=class I glutamine amidotransferase family protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPBPB2B2.05
+II	Liftoff	exon	4566835	4567596	.	+	.	ID=SPBPB2B2.05.1:exon:1;Parent=SPBPB2B2.05.1;product=class I glutamine amidotransferase family protein;extra_copy_number=0;Name=SPBPB2B2.05
+II	Liftoff	CDS	4566835	4567596	.	+	0	ID=SPBPB2B2.05.1:CDS:1;Parent=SPBPB2B2.05.1;product=class I glutamine amidotransferase family protein;extra_copy_number=0;Name=SPBPB2B2.05
+II	Liftoff	gene	4569281	4571086	.	-	.	ID=SPBPB2B2.06c;Name=efn1;characterisation_status=biological role published;uniprot=Q9HDU9;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB2B2.06c_0
+II	Liftoff	mRNA	4569281	4571086	.	-	.	ID=SPBPB2B2.06c.1;Parent=SPBPB2B2.06c;product=extracellular 5'-nucleotidase, human NT5E family Efn1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=efn1
+II	Liftoff	exon	4569281	4571086	.	-	.	ID=SPBPB2B2.06c.1:exon:1;Parent=SPBPB2B2.06c.1;product=extracellular 5'-nucleotidase, human NT5E family Efn1;extra_copy_number=0;Name=efn1
+II	Liftoff	CDS	4569281	4571086	.	-	0	ID=SPBPB2B2.06c.1:CDS:1;Parent=SPBPB2B2.06c.1;product=extracellular 5'-nucleotidase, human NT5E family Efn1;extra_copy_number=0;Name=efn1
+II	TBtools	gene	4574226	4575012	.	-	.	ID=SPBPB2B2.07c;Name=wdk8;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB2B2.07c_0
+II	GSAman	pseudogenic_transcript	4574226	4575012	.	-	.	ID=SPBPB2B2.07c.1;Parent=SPBPB2B2.07c;product=S. pombe specific DUF999 family protein 7;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=wdk8
+II	GSAman	exon	4574226	4574484	.	-	.	ID=SPBPB2B2.07c.1:exon:2;Parent=SPBPB2B2.07c.1;product=S. pombe specific DUF999 family protein 7;extra_copy_number=0;Name=wdk8
+II	GSAman	exon	4574535	4575012	.	-	.	ID=SPBPB2B2.07c.1:exon:1;Parent=SPBPB2B2.07c.1;product=S. pombe specific DUF999 family protein 7;extra_copy_number=0;Name=wdk8
+II	GSAman	CDS	4574226	4574484	.	-	2	ID=SPBPB2B2.07c.1:CDS:2;Parent=SPBPB2B2.07c.1;product=S. pombe specific DUF999 family protein 7;extra_copy_number=0;Name=wdk8
+II	GSAman	CDS	4574535	4575012	.	-	0	ID=SPBPB2B2.07c.1:CDS:1;Parent=SPBPB2B2.07c.1;product=S. pombe specific DUF999 family protein 7;extra_copy_number=0;Name=wdk8
+II	Liftoff	gene	4576093	4576755	.	+	.	ID=SPBPB2B2.08;characterisation_status=conserved unknown;uniprot=Q9HDU7;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB2B2.08_0;Name=SPBPB2B2.08
+II	Liftoff	mRNA	4576093	4576755	.	+	.	ID=SPBPB2B2.08.1;Parent=SPBPB2B2.08;product=conserved fungal protein, UPF0643 family;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPBPB2B2.08
+II	Liftoff	exon	4576093	4576755	.	+	.	ID=SPBPB2B2.08.1:exon:1;Parent=SPBPB2B2.08.1;product=conserved fungal protein, UPF0643 family;extra_copy_number=0;Name=SPBPB2B2.08
+II	Liftoff	CDS	4576093	4576755	.	+	0	ID=SPBPB2B2.08.1:CDS:1;Parent=SPBPB2B2.08.1;product=conserved fungal protein, UPF0643 family;extra_copy_number=0;Name=SPBPB2B2.08
+II	Liftoff	gene	4579191	4580243	.	-	.	ID=SPBPB2B2.09c;Name=pan5;characterisation_status=biological role inferred;uniprot=Q9HDU6;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB2B2.09c_0
+II	Liftoff	mRNA	4579191	4580243	.	-	.	ID=SPBPB2B2.09c.1;Parent=SPBPB2B2.09c;product=2-dehydropantoate 2-reductase Pan5;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=pan5
+II	Liftoff	exon	4579191	4580243	.	-	.	ID=SPBPB2B2.09c.1:exon:1;Parent=SPBPB2B2.09c.1;product=2-dehydropantoate 2-reductase Pan5;extra_copy_number=0;Name=pan5
+II	Liftoff	CDS	4579191	4580243	.	-	0	ID=SPBPB2B2.09c.1:CDS:1;Parent=SPBPB2B2.09c.1;product=2-dehydropantoate 2-reductase Pan5;extra_copy_number=0;Name=pan5

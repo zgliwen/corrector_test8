@@ -1,0 +1,22 @@
+I	Liftoff	gene	2071769	2072995	.	-	.	ID=SPAC732.02c;Name=fbp26;characterisation_status=biological role inferred;uniprot=Q9URZ7;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC732.02c_0
+I	Liftoff	mRNA	2071769	2072995	.	-	.	ID=SPAC732.02c.1;Parent=SPAC732.02c;product=6-phosphofructo-2-kinase/fructose-2,6-bisphosphate 2-phosphatase;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=fbp26
+I	Liftoff	exon	2071769	2072995	.	-	.	ID=SPAC732.02c.1:exon:1;Parent=SPAC732.02c.1;product=6-phosphofructo-2-kinase/fructose-2,6-bisphosphate 2-phosphatase;extra_copy_number=0;Name=fbp26
+I	Liftoff	CDS	2071769	2072995	.	-	0	ID=SPAC732.02c.1:CDS:1;Parent=SPAC732.02c.1;product=6-phosphofructo-2-kinase/fructose-2,6-bisphosphate 2-phosphatase;extra_copy_number=0;Name=fbp26
+I	Liftoff	gene	2074324	2076159	.	-	.	ID=SPAC3C7.01c;Name=sac12;characterisation_status=biological role inferred;uniprot=O14127;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC3C7.01c_0
+I	Liftoff	mRNA	2074324	2076159	.	-	.	ID=SPAC3C7.01c.1;Parent=SPAC3C7.01c;product=inositol polyphosphate phosphatase;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=sac12
+I	Liftoff	exon	2074324	2076159	.	-	.	ID=SPAC3C7.01c.1:exon:1;Parent=SPAC3C7.01c.1;product=inositol polyphosphate phosphatase;extra_copy_number=0;Name=sac12
+I	Liftoff	CDS	2074324	2076159	.	-	0	ID=SPAC3C7.01c.1:CDS:1;Parent=SPAC3C7.01c.1;product=inositol polyphosphate phosphatase;extra_copy_number=0;Name=sac12
+I	TBtools	gene	2077371	2078525	.	-	.	ID=SPAC3C7.02c;Name=pil2;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC3C7.02c_0
+I	GSAman	mRNA	2077371	2078525	.	-	.	ID=SPAC3C7.02c.1;Parent=SPAC3C7.02c;product=meiotic eisosome BAR domain protein Pil2;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=pil2
+I	GSAman	exon	2077371	2078525	.	-	.	ID=SPAC3C7.02c.1:exon:1;Parent=SPAC3C7.02c.1;product=meiotic eisosome BAR domain protein Pil2;extra_copy_number=0;Name=pil2
+I	GSAman	CDS	2077371	2078525	.	-	0	ID=SPAC3C7.02c.1:CDS:1;Parent=SPAC3C7.02c.1;product=meiotic eisosome BAR domain protein Pil2;extra_copy_number=0;Name=pil2
+I	Liftoff	gene	2079186	2080282	.	-	.	ID=SPAC3C7.03c;Name=rad55;characterisation_status=biological role published;uniprot=O14129;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC3C7.03c_0
+I	Liftoff	mRNA	2079186	2080282	.	-	.	ID=SPAC3C7.03c.1;Parent=SPAC3C7.03c;product=DNA recombination mediator, RecA family ATPase Rad55/Rhp55;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=rad55
+I	Liftoff	exon	2079186	2080222	.	-	.	ID=SPAC3C7.03c.1:exon:2;Parent=SPAC3C7.03c.1;product=DNA recombination mediator, RecA family ATPase Rad55/Rhp55;extra_copy_number=0;Name=rad55
+I	Liftoff	exon	2080267	2080282	.	-	.	ID=SPAC3C7.03c.1:exon:1;Parent=SPAC3C7.03c.1;product=DNA recombination mediator, RecA family ATPase Rad55/Rhp55;extra_copy_number=0;Name=rad55
+I	Liftoff	CDS	2079186	2080222	.	-	2	ID=SPAC3C7.03c.1:CDS:2;Parent=SPAC3C7.03c.1;product=DNA recombination mediator, RecA family ATPase Rad55/Rhp55;extra_copy_number=0;Name=rad55
+I	Liftoff	CDS	2080267	2080282	.	-	0	ID=SPAC3C7.03c.1:CDS:1;Parent=SPAC3C7.03c.1;product=DNA recombination mediator, RecA family ATPase Rad55/Rhp55;extra_copy_number=0;Name=rad55
+I	Liftoff	gene	2081282	2083633	.	+	.	ID=SPAC3C7.04;characterisation_status=biological role published;uniprot=O14130;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC3C7.04_0;Name=SPAC3C7.04
+I	Liftoff	mRNA	2081282	2083633	.	+	.	ID=SPAC3C7.04.1;Parent=SPAC3C7.04;product=DNA-binding transcription factor;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPAC3C7.04
+I	Liftoff	exon	2081282	2083633	.	+	.	ID=SPAC3C7.04.1:exon:1;Parent=SPAC3C7.04.1;product=DNA-binding transcription factor;extra_copy_number=0;Name=SPAC3C7.04
+I	Liftoff	CDS	2081282	2083633	.	+	0	ID=SPAC3C7.04.1:CDS:1;Parent=SPAC3C7.04.1;product=DNA-binding transcription factor;extra_copy_number=0;Name=SPAC3C7.04

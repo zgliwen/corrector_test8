@@ -1,0 +1,44 @@
+II	Liftoff	gene	475058	476506	.	+	.	ID=SPBC582.03;Name=cdc13;characterisation_status=biological role published;uniprot=P10815;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC582.03_0
+II	Liftoff	mRNA	475058	476506	.	+	.	ID=SPBC582.03.1;Parent=SPBC582.03;product=G2/M B-type cyclin Cdc13;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	475058	476506	.	+	.	ID=SPBC582.03.1:exon:1;Parent=SPBC582.03.1;product=G2/M B-type cyclin Cdc13;extra_copy_number=0
+II	Liftoff	CDS	475058	476506	.	+	0	ID=SPBC582.03.1:CDS:1;Parent=SPBC582.03.1;product=G2/M B-type cyclin Cdc13;extra_copy_number=0
+II	Liftoff	gene	477204	479381	.	-	.	ID=SPBC582.04c;Name=dsh1;characterisation_status=biological role published;uniprot=Q10338;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC582.04c_0
+II	Liftoff	mRNA	477204	479381	.	-	.	ID=SPBC582.04c.1;Parent=SPBC582.04c;product=RNAi protein, Dsh1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	477204	477533	.	-	.	ID=SPBC582.04c.1:exon:9;Parent=SPBC582.04c.1;product=RNAi protein, Dsh1;extra_copy_number=0
+II	Liftoff	exon	477604	477673	.	-	.	ID=SPBC582.04c.1:exon:8;Parent=SPBC582.04c.1;product=RNAi protein, Dsh1;extra_copy_number=0
+II	Liftoff	exon	477717	477806	.	-	.	ID=SPBC582.04c.1:exon:7;Parent=SPBC582.04c.1;product=RNAi protein, Dsh1;extra_copy_number=0
+II	Liftoff	exon	477847	478308	.	-	.	ID=SPBC582.04c.1:exon:6;Parent=SPBC582.04c.1;product=RNAi protein, Dsh1;extra_copy_number=0
+II	Liftoff	exon	478359	478627	.	-	.	ID=SPBC582.04c.1:exon:5;Parent=SPBC582.04c.1;product=RNAi protein, Dsh1;extra_copy_number=0
+II	Liftoff	exon	478682	478807	.	-	.	ID=SPBC582.04c.1:exon:4;Parent=SPBC582.04c.1;product=RNAi protein, Dsh1;extra_copy_number=0
+II	Liftoff	exon	478856	479095	.	-	.	ID=SPBC582.04c.1:exon:3;Parent=SPBC582.04c.1;product=RNAi protein, Dsh1;extra_copy_number=0
+II	Liftoff	exon	479158	479285	.	-	.	ID=SPBC582.04c.1:exon:2;Parent=SPBC582.04c.1;product=RNAi protein, Dsh1;extra_copy_number=0
+II	Liftoff	exon	479345	479381	.	-	.	ID=SPBC582.04c.1:exon:1;Parent=SPBC582.04c.1;product=RNAi protein, Dsh1;extra_copy_number=0
+II	Liftoff	CDS	477204	477533	.	-	0	ID=SPBC582.04c.1:CDS:9;Parent=SPBC582.04c.1;product=RNAi protein, Dsh1;extra_copy_number=0
+II	Liftoff	CDS	477604	477673	.	-	1	ID=SPBC582.04c.1:CDS:8;Parent=SPBC582.04c.1;product=RNAi protein, Dsh1;extra_copy_number=0
+II	Liftoff	CDS	477717	477806	.	-	1	ID=SPBC582.04c.1:CDS:7;Parent=SPBC582.04c.1;product=RNAi protein, Dsh1;extra_copy_number=0
+II	Liftoff	CDS	477847	478308	.	-	1	ID=SPBC582.04c.1:CDS:6;Parent=SPBC582.04c.1;product=RNAi protein, Dsh1;extra_copy_number=0
+II	Liftoff	CDS	478359	478627	.	-	0	ID=SPBC582.04c.1:CDS:5;Parent=SPBC582.04c.1;product=RNAi protein, Dsh1;extra_copy_number=0
+II	Liftoff	CDS	478682	478807	.	-	0	ID=SPBC582.04c.1:CDS:4;Parent=SPBC582.04c.1;product=RNAi protein, Dsh1;extra_copy_number=0
+II	Liftoff	CDS	478856	479095	.	-	0	ID=SPBC582.04c.1:CDS:3;Parent=SPBC582.04c.1;product=RNAi protein, Dsh1;extra_copy_number=0
+II	Liftoff	CDS	479158	479285	.	-	2	ID=SPBC582.04c.1:CDS:2;Parent=SPBC582.04c.1;product=RNAi protein, Dsh1;extra_copy_number=0
+II	Liftoff	CDS	479345	479381	.	-	0	ID=SPBC582.04c.1:CDS:1;Parent=SPBC582.04c.1;product=RNAi protein, Dsh1;extra_copy_number=0
+II	TBtools	gene	480095	482831	.	-	.	ID=SPBC582.05c;Name=brc1;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC582.05c_0
+II	GSAman	mRNA	480095	482831	.	-	.	ID=SPBC582.05c.1;Parent=SPBC582.05c;product=BRCT domain protein Brc1;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+II	GSAman	exon	480095	482482	.	-	.	ID=SPBC582.05c.1:exon:3;Parent=SPBC582.05c.1;product=BRCT domain protein Brc1;extra_copy_number=0
+II	GSAman	exon	482569	482706	.	-	.	ID=SPBC582.05c.1:exon:2;Parent=SPBC582.05c.1;product=BRCT domain protein Brc1;extra_copy_number=0
+II	GSAman	exon	482754	482831	.	-	.	ID=SPBC582.05c.1:exon:1;Parent=SPBC582.05c.1;product=BRCT domain protein Brc1;extra_copy_number=0
+II	GSAman	CDS	480095	482482	.	-	0	ID=SPBC582.05c.1:CDS:3;Parent=SPBC582.05c.1;product=BRCT domain protein Brc1;extra_copy_number=0
+II	GSAman	CDS	482569	482706	.	-	0	ID=SPBC582.05c.1:CDS:2;Parent=SPBC582.05c.1;product=BRCT domain protein Brc1;extra_copy_number=0
+II	GSAman	CDS	482754	482831	.	-	0	ID=SPBC582.05c.1:CDS:1;Parent=SPBC582.05c.1;product=BRCT domain protein Brc1;extra_copy_number=0
+II	Liftoff	gene	483118	484101	.	-	.	ID=SPBC582.06c;Name=mcp6;characterisation_status=biological role published;uniprot=Q10336;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC582.06c_0
+II	Liftoff	mRNA	483118	484101	.	-	.	ID=SPBC582.06c.1;Parent=SPBC582.06c;product=horsetail movement protein Hrs1/Mcp6;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	483118	484101	.	-	.	ID=SPBC582.06c.1:exon:1;Parent=SPBC582.06c.1;product=horsetail movement protein Hrs1/Mcp6;extra_copy_number=0
+II	Liftoff	CDS	483118	484101	.	-	0	ID=SPBC582.06c.1:CDS:1;Parent=SPBC582.06c.1;product=horsetail movement protein Hrs1/Mcp6;extra_copy_number=0
+II	Liftoff	gene	484486	485679	.	-	.	ID=SPBC582.07c;Name=rpn7;characterisation_status=biological role published;uniprot=Q10335;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC582.07c_0
+II	Liftoff	mRNA	484486	485679	.	-	.	ID=SPBC582.07c.1;Parent=SPBC582.07c;product=19S proteasome regulatory subunit Rpn7;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	484486	485679	.	-	.	ID=SPBC582.07c.1:exon:1;Parent=SPBC582.07c.1;product=19S proteasome regulatory subunit Rpn7;extra_copy_number=0
+II	Liftoff	CDS	484486	485679	.	-	0	ID=SPBC582.07c.1:CDS:1;Parent=SPBC582.07c.1;product=19S proteasome regulatory subunit Rpn7;extra_copy_number=0
+II	Liftoff	gene	486530	488246	.	+	.	ID=SPBC582.08;Name=alt1;characterisation_status=biological role inferred;uniprot=Q10334;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC582.08_0
+II	Liftoff	mRNA	486530	488246	.	+	.	ID=SPBC582.08.1;Parent=SPBC582.08;product=alanine aminotransferase Alt1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	486530	486947	.	+	.	ID=SPBC582.08.1:exon:1;Parent=SPBC582.08.1;product=alanine aminotransferase Alt1;extra_copy_number=0
+II	Liftoff	CDS	486530	486947	.	+	0	ID=SPBC582.08.1:CDS:1;Parent=SPBC582.08.1;product=alanine aminotransferase Alt1;extra_copy_number=0

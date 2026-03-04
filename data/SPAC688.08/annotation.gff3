@@ -1,0 +1,34 @@
+I	Liftoff	gene	3139031	3139759	.	-	.	ID=SPAC688.04c;Name=gst3;characterisation_status=biological role published;uniprot=Q9P6M1;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC688.04c_0
+I	Liftoff	mRNA	3139031	3139759	.	-	.	ID=SPAC688.04c.1;Parent=SPAC688.04c;product=glutathione S-transferase Gst3;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3139031	3139759	.	-	.	ID=SPAC688.04c.1:exon:1;Parent=SPAC688.04c.1;product=glutathione S-transferase Gst3;extra_copy_number=0
+I	Liftoff	CDS	3139031	3139759	.	-	0	ID=SPAC688.04c.1:CDS:1;Parent=SPAC688.04c.1;product=glutathione S-transferase Gst3;extra_copy_number=0
+I	Liftoff	gene	3140621	3141964	.	-	.	ID=SPAC688.06c;Name=slx4;characterisation_status=biological role published;uniprot=Q9P6M0;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC688.06c_0
+I	Liftoff	mRNA	3140621	3141964	.	-	.	ID=SPAC688.06c.1;Parent=SPAC688.06c;product=structure-specific endonuclease subunit Slx4;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3140621	3141826	.	-	.	ID=SPAC688.06c.1:exon:2;Parent=SPAC688.06c.1;product=structure-specific endonuclease subunit Slx4;extra_copy_number=0
+I	Liftoff	exon	3141911	3141964	.	-	.	ID=SPAC688.06c.1:exon:1;Parent=SPAC688.06c.1;product=structure-specific endonuclease subunit Slx4;extra_copy_number=0
+I	Liftoff	CDS	3140621	3141826	.	-	0	ID=SPAC688.06c.1:CDS:2;Parent=SPAC688.06c.1;product=structure-specific endonuclease subunit Slx4;extra_copy_number=0
+I	Liftoff	CDS	3141911	3141964	.	-	0	ID=SPAC688.06c.1:CDS:1;Parent=SPAC688.06c.1;product=structure-specific endonuclease subunit Slx4;extra_copy_number=0
+I	Liftoff	gene	3142343	3145459	.	-	.	ID=SPAC688.07c;Name=rng10;characterisation_status=biological role published;uniprot=Q9P6L9;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC688.07c_0
+I	Liftoff	mRNA	3142343	3145459	.	-	.	ID=SPAC688.07c.1;Parent=SPAC688.07c;product=cytoskeleton adaptor for Rga7 GTPase activator Rng10;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3142343	3145459	.	-	.	ID=SPAC688.07c.1:exon:1;Parent=SPAC688.07c.1;product=cytoskeleton adaptor for Rga7 GTPase activator Rng10;extra_copy_number=0
+I	Liftoff	CDS	3142343	3145459	.	-	0	ID=SPAC688.07c.1:CDS:1;Parent=SPAC688.07c.1;product=cytoskeleton adaptor for Rga7 GTPase activator Rng10;extra_copy_number=0
+I	Liftoff	gene	3146127	3149618	.	+	.	ID=SPAC688.08;Name=srb8;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=0.999;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC688.08_0
+I	Liftoff	mRNA	3146127	3149618	.	+	.	ID=SPAC688.08.1;Parent=SPAC688.08;product=mediator complex subunit Med12;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3146127	3149275	.	+	.	ID=SPAC688.08.1:exon:1;Parent=SPAC688.08.1;product=mediator complex subunit Med12;extra_copy_number=0
+I	Liftoff	exon	3149321	3149618	.	+	.	ID=SPAC688.08.1:exon:2;Parent=SPAC688.08.1;product=mediator complex subunit Med12;extra_copy_number=0
+I	Liftoff	CDS	3146127	3149275	.	+	0	ID=SPAC688.08.1:CDS:1;Parent=SPAC688.08.1;product=mediator complex subunit Med12;extra_copy_number=0
+I	Liftoff	CDS	3149321	3149618	.	+	1	ID=SPAC688.08.1:CDS:2;Parent=SPAC688.08.1;product=mediator complex subunit Med12;extra_copy_number=0
+I	Liftoff	gene	3150654	3151745	.	+	.	ID=SPAC688.09;Name=rim2;characterisation_status=biological role inferred;uniprot=Q9P6L7;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC688.09_0
+I	Liftoff	mRNA	3150654	3151745	.	+	.	ID=SPAC688.09.1;Parent=SPAC688.09;product=mitochondrial carrier, pyrimidine nucleotide Rim2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3150654	3150778	.	+	.	ID=SPAC688.09.1:exon:1;Parent=SPAC688.09.1;product=mitochondrial carrier, pyrimidine nucleotide Rim2;extra_copy_number=0
+I	Liftoff	exon	3150827	3151745	.	+	.	ID=SPAC688.09.1:exon:2;Parent=SPAC688.09.1;product=mitochondrial carrier, pyrimidine nucleotide Rim2;extra_copy_number=0
+I	Liftoff	CDS	3150654	3150778	.	+	0	ID=SPAC688.09.1:CDS:1;Parent=SPAC688.09.1;product=mitochondrial carrier, pyrimidine nucleotide Rim2;extra_copy_number=0
+I	Liftoff	CDS	3150827	3151745	.	+	1	ID=SPAC688.09.1:CDS:2;Parent=SPAC688.09.1;product=mitochondrial carrier, pyrimidine nucleotide Rim2;extra_copy_number=0
+I	Liftoff	gene	3152843	3157285	.	+	.	ID=SPAC688.10;Name=rev3;characterisation_status=biological role published;uniprot=Q9P6L6;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC688.10_0
+I	Liftoff	mRNA	3152843	3157285	.	+	.	ID=SPAC688.10.1;Parent=SPAC688.10;product=mitochondrial DNA polymerase, zeta catalytic subunit Rev3;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3152843	3157285	.	+	.	ID=SPAC688.10.1:exon:1;Parent=SPAC688.10.1;product=mitochondrial DNA polymerase, zeta catalytic subunit Rev3;extra_copy_number=0
+I	Liftoff	CDS	3152843	3157285	.	+	0	ID=SPAC688.10.1:CDS:1;Parent=SPAC688.10.1;product=mitochondrial DNA polymerase, zeta catalytic subunit Rev3;extra_copy_number=0
+I	Liftoff	gene	3158090	3161398	.	+	.	ID=SPAC688.11;Name=end4;characterisation_status=biological role published;uniprot=Q9P6L5;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC688.11_0
+I	Liftoff	mRNA	3158090	3161398	.	+	.	ID=SPAC688.11.1;Parent=SPAC688.11;product=actin filament endocytic membrane adaptor End4;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3158090	3161398	.	+	.	ID=SPAC688.11.1:exon:1;Parent=SPAC688.11.1;product=actin filament endocytic membrane adaptor End4;extra_copy_number=0
+I	Liftoff	CDS	3158090	3161398	.	+	0	ID=SPAC688.11.1:CDS:1;Parent=SPAC688.11.1;product=actin filament endocytic membrane adaptor End4;extra_copy_number=0

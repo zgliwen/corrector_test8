@@ -1,0 +1,36 @@
+II	Liftoff	gene	2314064	2315244	.	+	.	ID=SPBC14C8.06;Name=arc1;characterisation_status=biological role published;uniprot=P78774;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC14C8.06_0
+II	Liftoff	mRNA	2314064	2315244	.	+	.	ID=SPBC14C8.06.1;Parent=SPBC14C8.06;product=ARP2/3 actin-organizing complex WD repeat subunit Sop2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2314184	2315244	.	+	.	ID=SPBC14C8.06.1:exon:2;Parent=SPBC14C8.06.1;product=ARP2/3 actin-organizing complex WD repeat subunit Sop2;extra_copy_number=0
+II	Liftoff	CDS	2314184	2315244	.	+	2	ID=SPBC14C8.06.1:CDS:2;Parent=SPBC14C8.06.1;product=ARP2/3 actin-organizing complex WD repeat subunit Sop2;extra_copy_number=0
+II	Liftoff	gene	2315766	2317499	.	-	.	ID=SPBC14C8.07c;Name=cdc18;characterisation_status=biological role published;uniprot=P41411;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC14C8.07c_0
+II	Liftoff	mRNA	2315766	2317499	.	-	.	ID=SPBC14C8.07c.1;Parent=SPBC14C8.07c;product=MCM loader;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2315766	2317499	.	-	.	ID=SPBC14C8.07c.1:exon:1;Parent=SPBC14C8.07c.1;product=MCM loader;extra_copy_number=0
+II	Liftoff	CDS	2315766	2317499	.	-	0	ID=SPBC14C8.07c.1:CDS:1;Parent=SPBC14C8.07c.1;product=MCM loader;extra_copy_number=0
+II	Liftoff	gene	2318166	2318822	.	-	.	ID=SPBC14C8.19;Name=tam10;characterisation_status=conserved unknown;uniprot=G2TRQ9;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC14C8.19_0
+II	Liftoff	mRNA	2318166	2318822	.	-	.	ID=SPBC14C8.19.1;Parent=SPBC14C8.19;product=human SMAP ortholog, implicated in mRNA processing;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2318166	2318452	.	-	.	ID=SPBC14C8.19.1:exon:4;Parent=SPBC14C8.19.1;product=human SMAP ortholog, implicated in mRNA processing;extra_copy_number=0
+II	Liftoff	exon	2318500	2318561	.	-	.	ID=SPBC14C8.19.1:exon:3;Parent=SPBC14C8.19.1;product=human SMAP ortholog, implicated in mRNA processing;extra_copy_number=0
+II	Liftoff	exon	2318619	2318673	.	-	.	ID=SPBC14C8.19.1:exon:2;Parent=SPBC14C8.19.1;product=human SMAP ortholog, implicated in mRNA processing;extra_copy_number=0
+II	Liftoff	exon	2318720	2318822	.	-	.	ID=SPBC14C8.19.1:exon:1;Parent=SPBC14C8.19.1;product=human SMAP ortholog, implicated in mRNA processing;extra_copy_number=0
+II	Liftoff	CDS	2318166	2318452	.	-	2	ID=SPBC14C8.19.1:CDS:4;Parent=SPBC14C8.19.1;product=human SMAP ortholog, implicated in mRNA processing;extra_copy_number=0
+II	Liftoff	CDS	2318500	2318561	.	-	1	ID=SPBC14C8.19.1:CDS:3;Parent=SPBC14C8.19.1;product=human SMAP ortholog, implicated in mRNA processing;extra_copy_number=0
+II	Liftoff	CDS	2318619	2318673	.	-	2	ID=SPBC14C8.19.1:CDS:2;Parent=SPBC14C8.19.1;product=human SMAP ortholog, implicated in mRNA processing;extra_copy_number=0
+II	Liftoff	CDS	2318720	2318822	.	-	0	ID=SPBC14C8.19.1:CDS:1;Parent=SPBC14C8.19.1;product=human SMAP ortholog, implicated in mRNA processing;extra_copy_number=0
+II	Liftoff	gene	2319056	2319949	.	-	.	ID=SPBC14C8.09c;Name=dbl3;characterisation_status=biological role inferred;uniprot=O60090;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=0.998;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC14C8.09c_0
+II	Liftoff	mRNA	2319056	2319949	.	-	.	ID=SPBC14C8.09c.1;Parent=SPBC14C8.09c;product=translation inhibitor, IMPACT domain protein;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2319056	2319949	.	-	.	ID=SPBC14C8.09c.1:exon:1;Parent=SPBC14C8.09c.1;product=translation inhibitor, IMPACT domain protein;extra_copy_number=0
+II	Liftoff	CDS	2319056	2319949	.	-	0	ID=SPBC14C8.09c.1:CDS:1;Parent=SPBC14C8.09c.1;product=translation inhibitor, IMPACT domain protein;extra_copy_number=0
+II	Liftoff	gene	2320390	2320920	.	+	.	ID=SPBC14C8.10;Name=mrpl24;characterisation_status=biological role inferred;uniprot=O60091;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC14C8.10_0
+II	Liftoff	mRNA	2320390	2320920	.	+	.	ID=SPBC14C8.10.1;Parent=SPBC14C8.10;product=mitochondrial ribosomal protein subunit L28;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2320390	2320920	.	+	.	ID=SPBC14C8.10.1:exon:1;Parent=SPBC14C8.10.1;product=mitochondrial ribosomal protein subunit L28;extra_copy_number=0
+II	Liftoff	CDS	2320390	2320920	.	+	0	ID=SPBC14C8.10.1:CDS:1;Parent=SPBC14C8.10.1;product=mitochondrial ribosomal protein subunit L28;extra_copy_number=0
+II	Liftoff	gene	2322277	2322756	.	-	.	ID=SPBC14C8.11c;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;uniprot=O60092;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC14C8.11c_0
+II	Liftoff	mRNA	2322277	2322756	.	-	.	ID=SPBC14C8.11c.1;Parent=SPBC14C8.11c;product=Schizosaccharomyces pombe specific protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2322277	2322756	.	-	.	ID=SPBC14C8.11c.1:exon:1;Parent=SPBC14C8.11c.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0
+II	Liftoff	CDS	2322277	2322756	.	-	0	ID=SPBC14C8.11c.1:CDS:1;Parent=SPBC14C8.11c.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0
+II	Liftoff	gene	2323399	2323883	.	+	.	ID=SPBC14C8.12;Name=rpb8;characterisation_status=biological role published;uniprot=Q92399;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC14C8.12_0
+II	Liftoff	mRNA	2323399	2323883	.	+	.	ID=SPBC14C8.12.1;Parent=SPBC14C8.12;product=DNA-directed RNA polymerase I, II and III subunit Rpb8;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2323399	2323468	.	+	.	ID=SPBC14C8.12.1:exon:1;Parent=SPBC14C8.12.1;product=DNA-directed RNA polymerase I, II and III subunit Rpb8;extra_copy_number=0
+II	Liftoff	exon	2323528	2323729	.	+	.	ID=SPBC14C8.12.1:exon:2;Parent=SPBC14C8.12.1;product=DNA-directed RNA polymerase I, II and III subunit Rpb8;extra_copy_number=0
+II	Liftoff	CDS	2323399	2323468	.	+	0	ID=SPBC14C8.12.1:CDS:1;Parent=SPBC14C8.12.1;product=DNA-directed RNA polymerase I, II and III subunit Rpb8;extra_copy_number=0
+II	Liftoff	CDS	2323528	2323729	.	+	2	ID=SPBC14C8.12.1:CDS:2;Parent=SPBC14C8.12.1;product=DNA-directed RNA polymerase I, II and III subunit Rpb8;extra_copy_number=0

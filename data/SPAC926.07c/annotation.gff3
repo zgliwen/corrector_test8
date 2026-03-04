@@ -1,0 +1,38 @@
+I	Liftoff	gene	3915325	3915783	.	-	.	ID=SPAC926.05c;Name=dph4;characterisation_status=biological role inferred;uniprot=Q9UUG3;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC926.05c_0
+I	Liftoff	mRNA	3915325	3915783	.	-	.	ID=SPAC926.05c.1;Parent=SPAC926.05c;product=diphthamide biosynthesis protein Dph4;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3915325	3915530	.	-	.	ID=SPAC926.05c.1:exon:2;Parent=SPAC926.05c.1;product=diphthamide biosynthesis protein Dph4;extra_copy_number=0
+I	Liftoff	exon	3915570	3915783	.	-	.	ID=SPAC926.05c.1:exon:1;Parent=SPAC926.05c.1;product=diphthamide biosynthesis protein Dph4;extra_copy_number=0
+I	Liftoff	CDS	3915325	3915530	.	-	2	ID=SPAC926.05c.1:CDS:2;Parent=SPAC926.05c.1;product=diphthamide biosynthesis protein Dph4;extra_copy_number=0
+I	Liftoff	CDS	3915570	3915783	.	-	0	ID=SPAC926.05c.1:CDS:1;Parent=SPAC926.05c.1;product=diphthamide biosynthesis protein Dph4;extra_copy_number=0
+I	Liftoff	gene	3916347	3918212	.	-	.	ID=SPAC926.06c;characterisation_status=conserved unknown;uniprot=Q9UUG2;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC926.06c_0
+I	Liftoff	mRNA	3916347	3918212	.	-	.	ID=SPAC926.06c.1;Parent=SPAC926.06c;product=leucine-rich repeat protein, unknown role;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3916347	3918212	.	-	.	ID=SPAC926.06c.1:exon:1;Parent=SPAC926.06c.1;product=leucine-rich repeat protein, unknown role;extra_copy_number=0
+I	Liftoff	CDS	3916347	3918212	.	-	0	ID=SPAC926.06c.1:CDS:1;Parent=SPAC926.06c.1;product=leucine-rich repeat protein, unknown role;extra_copy_number=0
+I	TBtools	gene	3919657	3920231	.	-	.	ID=SPAC926.07c;Name=dlc2;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC926.07c_0
+I	GSAman	mRNA	3919657	3920231	.	-	.	ID=SPAC926.07c.1;Parent=SPAC926.07c;product=dynein light chain Dlc2;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+I	GSAman	exon	3919657	3919721	.	-	.	ID=SPAC926.07c.1:exon:5;Parent=SPAC926.07c.1;product=dynein light chain Dlc2;extra_copy_number=0
+I	GSAman	exon	3919792	3919888	.	-	.	ID=SPAC926.07c.1:exon:4;Parent=SPAC926.07c.1;product=dynein light chain Dlc2;extra_copy_number=0
+I	GSAman	exon	3919962	3919996	.	-	.	ID=SPAC926.07c.1:exon:3;Parent=SPAC926.07c.1;product=dynein light chain Dlc2;extra_copy_number=0
+I	GSAman	exon	3920043	3920076	.	-	.	ID=SPAC926.07c.1:exon:2;Parent=SPAC926.07c.1;product=dynein light chain Dlc2;extra_copy_number=0
+I	GSAman	exon	3920127	3920231	.	-	.	ID=SPAC926.07c.1:exon:1;Parent=SPAC926.07c.1;product=dynein light chain Dlc2;extra_copy_number=0
+I	GSAman	CDS	3919657	3919721	.	-	2	ID=SPAC926.07c.1:CDS:5;Parent=SPAC926.07c.1;product=dynein light chain Dlc2;extra_copy_number=0
+I	GSAman	CDS	3919792	3919888	.	-	0	ID=SPAC926.07c.1:CDS:4;Parent=SPAC926.07c.1;product=dynein light chain Dlc2;extra_copy_number=0
+I	GSAman	CDS	3919962	3919996	.	-	2	ID=SPAC926.07c.1:CDS:3;Parent=SPAC926.07c.1;product=dynein light chain Dlc2;extra_copy_number=0
+I	GSAman	CDS	3920043	3920076	.	-	0	ID=SPAC926.07c.1:CDS:2;Parent=SPAC926.07c.1;product=dynein light chain Dlc2;extra_copy_number=0
+I	GSAman	CDS	3920127	3920231	.	-	0	ID=SPAC926.07c.1:CDS:1;Parent=SPAC926.07c.1;product=dynein light chain Dlc2;extra_copy_number=0
+I	Liftoff	gene	3921609	3922712	.	-	.	ID=SPAC926.08c;Name=rpf2;characterisation_status=biological role published;uniprot=Q9UUG1;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC926.08c_0
+I	Liftoff	mRNA	3921609	3922712	.	-	.	ID=SPAC926.08c.1;Parent=SPAC926.08c;product=Brix domain ribosome biogenesis protein Rpf2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3921609	3922178	.	-	.	ID=SPAC926.08c.1:exon:3;Parent=SPAC926.08c.1;product=Brix domain ribosome biogenesis protein Rpf2;extra_copy_number=0
+I	Liftoff	exon	3922282	3922651	.	-	.	ID=SPAC926.08c.1:exon:2;Parent=SPAC926.08c.1;product=Brix domain ribosome biogenesis protein Rpf2;extra_copy_number=0
+I	Liftoff	exon	3922699	3922712	.	-	.	ID=SPAC926.08c.1:exon:1;Parent=SPAC926.08c.1;product=Brix domain ribosome biogenesis protein Rpf2;extra_copy_number=0
+I	Liftoff	CDS	3921609	3922178	.	-	0	ID=SPAC926.08c.1:CDS:3;Parent=SPAC926.08c.1;product=Brix domain ribosome biogenesis protein Rpf2;extra_copy_number=0
+I	Liftoff	CDS	3922282	3922651	.	-	1	ID=SPAC926.08c.1:CDS:2;Parent=SPAC926.08c.1;product=Brix domain ribosome biogenesis protein Rpf2;extra_copy_number=0
+I	Liftoff	CDS	3922699	3922712	.	-	0	ID=SPAC926.08c.1:CDS:1;Parent=SPAC926.08c.1;product=Brix domain ribosome biogenesis protein Rpf2;extra_copy_number=0
+I	Liftoff	gene	3923392	3929613	.	-	.	ID=SPAC926.09c;Name=fas1;characterisation_status=biological role published;uniprot=Q9UUG0;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC926.09c_0
+I	Liftoff	mRNA	3923392	3929613	.	-	.	ID=SPAC926.09c.1;Parent=SPAC926.09c;product=fatty acid synthase beta subunit Fas1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3923392	3929613	.	-	.	ID=SPAC926.09c.1:exon:1;Parent=SPAC926.09c.1;product=fatty acid synthase beta subunit Fas1;extra_copy_number=0
+I	Liftoff	CDS	3923392	3929613	.	-	0	ID=SPAC926.09c.1:CDS:1;Parent=SPAC926.09c.1;product=fatty acid synthase beta subunit Fas1;extra_copy_number=0
+I	Liftoff	gene	3930611	3931820	.	-	.	ID=SPAC323.01c;Name=pos5;characterisation_status=biological role inferred;uniprot=Q9UT98;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC323.01c_0
+I	Liftoff	mRNA	3930611	3931820	.	-	.	ID=SPAC323.01c.1;Parent=SPAC323.01c;product=mitochondrial NADH kinase Pos5;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	3930611	3931575	.	-	.	ID=SPAC323.01c.1:exon:2;Parent=SPAC323.01c.1;product=mitochondrial NADH kinase Pos5;extra_copy_number=0
+I	Liftoff	CDS	3930611	3931575	.	-	2	ID=SPAC323.01c.1:CDS:2;Parent=SPAC323.01c.1;product=mitochondrial NADH kinase Pos5;extra_copy_number=0

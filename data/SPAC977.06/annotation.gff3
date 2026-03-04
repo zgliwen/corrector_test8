@@ -1,0 +1,30 @@
+I	Liftoff	gene	46825	47262	.	+	.	ID=SPAC977.03;characterisation_status=conserved unknown;uniprot=Q9P7U5;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC977.03_0
+I	Liftoff	mRNA	46825	47262	.	+	.	ID=SPAC977.03.1;Parent=SPAC977.03;product=methyltransferase;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	46825	47262	.	+	.	ID=SPAC977.03.1:exon:1;Parent=SPAC977.03.1;product=methyltransferase;extra_copy_number=0
+I	Liftoff	CDS	46825	47262	.	+	0	ID=SPAC977.03.1:CDS:1;Parent=SPAC977.03.1;product=methyltransferase;extra_copy_number=0
+I	Liftoff	gene	47339	47806	.	+	.	ID=SPAC977.04;characterisation_status=biological role inferred;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC977.04_0
+I	Liftoff	exon	47339	47806	.	+	.	ID=SPAC977.04.1:exon:1;Parent=SPAC977.04.1;product=truncated C terminal region of membrane transporter;extra_copy_number=0
+I	Liftoff	CDS	47339	47806	.	+	0	ID=SPAC977.04.1:CDS:1;Parent=SPAC977.04.1;product=truncated C terminal region of membrane transporter;extra_copy_number=0
+I	Liftoff	gene	48758	49372	.	-	.	ID=SPAC977.05c;characterisation_status=conserved unknown;uniprot=Q9P7U4;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC977.05c_0
+I	Liftoff	mRNA	48758	49372	.	-	.	ID=SPAC977.05c.1;Parent=SPAC977.05c;product=Velum formation protein 1-like conserved fungal family;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	48758	49372	.	-	.	ID=SPAC977.05c.1:exon:1;Parent=SPAC977.05c.1;product=Velum formation protein 1-like conserved fungal family;extra_copy_number=0
+I	Liftoff	CDS	48758	49372	.	-	0	ID=SPAC977.05c.1:CDS:1;Parent=SPAC977.05c.1;product=Velum formation protein 1-like conserved fungal family;extra_copy_number=0
+I	Liftoff	gene	52359	53161	.	+	.	ID=SPAC977.06;Name=wdk3;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC977.06_0
+I	Liftoff	exon	52359	52838	.	+	.	ID=SPAC977.06.1:exon:1;Parent=SPAC977.06.1;product=S. pombe specific DUF999 family protein 3;extra_copy_number=0
+I	Liftoff	exon	52889	53161	.	+	.	ID=SPAC977.06.1:exon:2;Parent=SPAC977.06.1;product=S. pombe specific DUF999 family protein 3;extra_copy_number=0
+I	Liftoff	CDS	52359	52838	.	+	0	ID=SPAC977.06.1:CDS:1;Parent=SPAC977.06.1;product=S. pombe specific DUF999 family protein 3;extra_copy_number=0
+I	Liftoff	CDS	52889	53161	.	+	0	ID=SPAC977.06.1:CDS:2;Parent=SPAC977.06.1;product=S. pombe specific DUF999 family protein 3;extra_copy_number=0
+I	Liftoff	gene	55047	56297	.	-	.	ID=SPAC977.07c;Name=pfl6;characterisation_status=biological role published;uniprot=P0CU05;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC977.07c_0
+I	Liftoff	mRNA	55047	56297	.	-	.	ID=SPAC977.07c.1;Parent=SPAC977.07c;product=cell surface glycoprotein, flocculin Pfl6;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	55047	56297	.	-	.	ID=SPAC977.07c.1:exon:1;Parent=SPAC977.07c.1;product=cell surface glycoprotein, flocculin Pfl6;extra_copy_number=0
+I	Liftoff	CDS	55047	56297	.	-	0	ID=SPAC977.07c.1:CDS:1;Parent=SPAC977.07c.1;product=cell surface glycoprotein, flocculin Pfl6;extra_copy_number=0
+I	Liftoff	gene	57695	58405	.	+	.	ID=SPAC977.08;Name=ayr2;characterisation_status=biological role inferred;uniprot=P0CU00;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC977.08_0
+I	Liftoff	mRNA	57695	58405	.	+	.	ID=SPAC977.08.1;Parent=SPAC977.08;product=1-acyl DHAP reductase Ayr2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	57695	58405	.	+	.	ID=SPAC977.08.1:exon:1;Parent=SPAC977.08.1;product=1-acyl DHAP reductase Ayr2;extra_copy_number=0
+I	Liftoff	CDS	57695	58405	.	+	0	ID=SPAC977.08.1:CDS:1;Parent=SPAC977.08.1;product=1-acyl DHAP reductase Ayr2;extra_copy_number=0
+I	Liftoff	gene	59066	61151	.	-	.	ID=SPAC977.09c;Name=plb4;characterisation_status=biological role inferred;uniprot=P0CU02;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC977.09c_0
+I	Liftoff	mRNA	59066	61151	.	-	.	ID=SPAC977.09c.1;Parent=SPAC977.09c;product=phospholipase Plb4;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	59066	59134	.	-	.	ID=SPAC977.09c.1:exon:2;Parent=SPAC977.09c.1;product=phospholipase Plb4;extra_copy_number=0
+I	Liftoff	exon	59199	61151	.	-	.	ID=SPAC977.09c.1:exon:1;Parent=SPAC977.09c.1;product=phospholipase Plb4;extra_copy_number=0
+I	Liftoff	CDS	59066	59134	.	-	0	ID=SPAC977.09c.1:CDS:2;Parent=SPAC977.09c.1;product=phospholipase Plb4;extra_copy_number=0
+I	Liftoff	CDS	59199	61151	.	-	0	ID=SPAC977.09c.1:CDS:1;Parent=SPAC977.09c.1;product=phospholipase Plb4;extra_copy_number=0

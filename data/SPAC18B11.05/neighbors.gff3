@@ -1,0 +1,36 @@
+I	Liftoff	gene	318215	319083	.	+	.	ID=SPAC18B11.07c;Name=rhp6;characterisation_status=biological role published;uniprot=P23566;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC18B11.07c_0
+I	Liftoff	mRNA	318215	319083	.	+	.	ID=SPAC18B11.07c.1;Parent=SPAC18B11.07c;product=histone H2B-K119 ubiquitin ligase complex (HULC), ubiquitin conjugating enzyme E2 subunit Rhp6/Rad6;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=rhp6
+I	Liftoff	exon	318215	318256	.	+	.	ID=SPAC18B11.07c.1:exon:1;Parent=SPAC18B11.07c.1;product=histone H2B-K119 ubiquitin ligase complex (HULC), ubiquitin conjugating enzyme E2 subunit Rhp6/Rad6;extra_copy_number=0;Name=rhp6
+I	Liftoff	exon	318304	318368	.	+	.	ID=SPAC18B11.07c.1:exon:2;Parent=SPAC18B11.07c.1;product=histone H2B-K119 ubiquitin ligase complex (HULC), ubiquitin conjugating enzyme E2 subunit Rhp6/Rad6;extra_copy_number=0;Name=rhp6
+I	Liftoff	exon	318582	318702	.	+	.	ID=SPAC18B11.07c.1:exon:3;Parent=SPAC18B11.07c.1;product=histone H2B-K119 ubiquitin ligase complex (HULC), ubiquitin conjugating enzyme E2 subunit Rhp6/Rad6;extra_copy_number=0;Name=rhp6
+I	Liftoff	exon	318808	318911	.	+	.	ID=SPAC18B11.07c.1:exon:4;Parent=SPAC18B11.07c.1;product=histone H2B-K119 ubiquitin ligase complex (HULC), ubiquitin conjugating enzyme E2 subunit Rhp6/Rad6;extra_copy_number=0;Name=rhp6
+I	Liftoff	exon	318960	319083	.	+	.	ID=SPAC18B11.07c.1:exon:5;Parent=SPAC18B11.07c.1;product=histone H2B-K119 ubiquitin ligase complex (HULC), ubiquitin conjugating enzyme E2 subunit Rhp6/Rad6;extra_copy_number=0;Name=rhp6
+I	Liftoff	CDS	318215	318256	.	+	0	ID=SPAC18B11.07c.1:CDS:1;Parent=SPAC18B11.07c.1;product=histone H2B-K119 ubiquitin ligase complex (HULC), ubiquitin conjugating enzyme E2 subunit Rhp6/Rad6;extra_copy_number=0;Name=rhp6
+I	Liftoff	CDS	318304	318368	.	+	0	ID=SPAC18B11.07c.1:CDS:2;Parent=SPAC18B11.07c.1;product=histone H2B-K119 ubiquitin ligase complex (HULC), ubiquitin conjugating enzyme E2 subunit Rhp6/Rad6;extra_copy_number=0;Name=rhp6
+I	Liftoff	CDS	318582	318702	.	+	1	ID=SPAC18B11.07c.1:CDS:3;Parent=SPAC18B11.07c.1;product=histone H2B-K119 ubiquitin ligase complex (HULC), ubiquitin conjugating enzyme E2 subunit Rhp6/Rad6;extra_copy_number=0;Name=rhp6
+I	Liftoff	CDS	318808	318911	.	+	0	ID=SPAC18B11.07c.1:CDS:4;Parent=SPAC18B11.07c.1;product=histone H2B-K119 ubiquitin ligase complex (HULC), ubiquitin conjugating enzyme E2 subunit Rhp6/Rad6;extra_copy_number=0;Name=rhp6
+I	Liftoff	CDS	318960	319083	.	+	1	ID=SPAC18B11.07c.1:CDS:5;Parent=SPAC18B11.07c.1;product=histone H2B-K119 ubiquitin ligase complex (HULC), ubiquitin conjugating enzyme E2 subunit Rhp6/Rad6;extra_copy_number=0;Name=rhp6
+I	Liftoff	gene	319456	320439	.	-	.	ID=SPAC18B11.06;Name=lcp5;characterisation_status=biological role inferred;uniprot=Q09713;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC18B11.06_0
+I	Liftoff	mRNA	319456	320439	.	-	.	ID=SPAC18B11.06.1;Parent=SPAC18B11.06;product=U3 snoRNP-associated protein Lcp5;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=lcp5
+I	Liftoff	exon	319456	320439	.	-	.	ID=SPAC18B11.06.1:exon:1;Parent=SPAC18B11.06.1;product=U3 snoRNP-associated protein Lcp5;extra_copy_number=0;Name=lcp5
+I	Liftoff	CDS	319456	320439	.	-	0	ID=SPAC18B11.06.1:CDS:1;Parent=SPAC18B11.06.1;product=U3 snoRNP-associated protein Lcp5;extra_copy_number=0;Name=lcp5
+I	TBtools	gene	320873	322153	.	-	.	ID=SPAC18B11.05;Name=gpi18;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC18B11.05_0
+I	GSAman	mRNA	320873	322153	.	-	.	ID=SPAC18B11.05.1;Parent=SPAC18B11.05;product=pig-V, dol-P-Man:Man(1)GlcN-acyl-PI alpha-1,6-mannosyltransferase;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=gpi18
+I	GSAman	exon	320873	322153	.	-	.	ID=SPAC18B11.05.1:exon:1;Parent=SPAC18B11.05.1;product=pig-V, dol-P-Man:Man(1)GlcN-acyl-PI alpha-1,6-mannosyltransferase;extra_copy_number=0;Name=gpi18
+I	TBtools	CDS	320873	322153	.	-	0	ID=SPAC18B11.05.1:CDS:1;Parent=SPAC18B11.05.1;product=pig-V, dol-P-Man:Man(1)GlcN-acyl-PI alpha-1,6-mannosyltransferase;extra_copy_number=0;Name=gpi18
+I	Liftoff	gene	323151	323926	.	-	.	ID=SPAC18B11.04;Name=ncs1;characterisation_status=biological role published;uniprot=Q09711;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC18B11.04_0
+I	Liftoff	mRNA	323151	323926	.	-	.	ID=SPAC18B11.04.1;Parent=SPAC18B11.04;product=neuronal calcium sensor related protein Ncs1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=ncs1
+I	Liftoff	exon	323151	323282	.	-	.	ID=SPAC18B11.04.1:exon:4;Parent=SPAC18B11.04.1;product=neuronal calcium sensor related protein Ncs1;extra_copy_number=0;Name=ncs1
+I	Liftoff	exon	323329	323672	.	-	.	ID=SPAC18B11.04.1:exon:3;Parent=SPAC18B11.04.1;product=neuronal calcium sensor related protein Ncs1;extra_copy_number=0;Name=ncs1
+I	Liftoff	exon	323791	323823	.	-	.	ID=SPAC18B11.04.1:exon:2;Parent=SPAC18B11.04.1;product=neuronal calcium sensor related protein Ncs1;extra_copy_number=0;Name=ncs1
+I	Liftoff	exon	323863	323926	.	-	.	ID=SPAC18B11.04.1:exon:1;Parent=SPAC18B11.04.1;product=neuronal calcium sensor related protein Ncs1;extra_copy_number=0;Name=ncs1
+I	Liftoff	CDS	323151	323282	.	-	0	ID=SPAC18B11.04.1:CDS:4;Parent=SPAC18B11.04.1;product=neuronal calcium sensor related protein Ncs1;extra_copy_number=0;Name=ncs1
+I	Liftoff	CDS	323329	323672	.	-	2	ID=SPAC18B11.04.1:CDS:3;Parent=SPAC18B11.04.1;product=neuronal calcium sensor related protein Ncs1;extra_copy_number=0;Name=ncs1
+I	Liftoff	CDS	323791	323823	.	-	2	ID=SPAC18B11.04.1:CDS:2;Parent=SPAC18B11.04.1;product=neuronal calcium sensor related protein Ncs1;extra_copy_number=0;Name=ncs1
+I	Liftoff	CDS	323863	323926	.	-	0	ID=SPAC18B11.04.1:CDS:1;Parent=SPAC18B11.04.1;product=neuronal calcium sensor related protein Ncs1;extra_copy_number=0;Name=ncs1
+I	Liftoff	gene	324674	326078	.	+	.	ID=SPAC18B11.03c;characterisation_status=conserved unknown;uniprot=Q09710;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC18B11.03c_0;Name=SPAC18B11.03c
+I	Liftoff	mRNA	324674	326078	.	+	.	ID=SPAC18B11.03c.1;Parent=SPAC18B11.03c;product=ER alcohol acetyltransferase;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPAC18B11.03c
+I	Liftoff	exon	324674	324704	.	+	.	ID=SPAC18B11.03c.1:exon:1;Parent=SPAC18B11.03c.1;product=ER alcohol acetyltransferase;extra_copy_number=0;Name=SPAC18B11.03c
+I	Liftoff	exon	324766	326078	.	+	.	ID=SPAC18B11.03c.1:exon:2;Parent=SPAC18B11.03c.1;product=ER alcohol acetyltransferase;extra_copy_number=0;Name=SPAC18B11.03c
+I	Liftoff	CDS	324674	324704	.	+	0	ID=SPAC18B11.03c.1:CDS:1;Parent=SPAC18B11.03c.1;product=ER alcohol acetyltransferase;extra_copy_number=0;Name=SPAC18B11.03c
+I	Liftoff	CDS	324766	326078	.	+	2	ID=SPAC18B11.03c.1:CDS:2;Parent=SPAC18B11.03c.1;product=ER alcohol acetyltransferase;extra_copy_number=0;Name=SPAC18B11.03c

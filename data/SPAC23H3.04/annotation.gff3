@@ -1,0 +1,50 @@
+I	Liftoff	gene	2503384	2506632	.	+	.	ID=SPAC19A8.01c;Name=sec73;characterisation_status=biological role inferred;uniprot=O13817;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC19A8.01c_0
+I	Liftoff	mRNA	2503384	2506632	.	+	.	ID=SPAC19A8.01c.1;Parent=SPAC19A8.01c;product=ArfGEF Sec73;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2503384	2506632	.	+	.	ID=SPAC19A8.01c.1:exon:1;Parent=SPAC19A8.01c.1;product=ArfGEF Sec73;extra_copy_number=0
+I	Liftoff	CDS	2503384	2506632	.	+	0	ID=SPAC19A8.01c.1:CDS:1;Parent=SPAC19A8.01c.1;product=ArfGEF Sec73;extra_copy_number=0
+I	Liftoff	gene	2507335	2507839	.	-	.	ID=SPAC23H3.02c;Name=ini1;characterisation_status=biological role published;uniprot=Q9UTB8;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC23H3.02c_0
+I	Liftoff	mRNA	2507335	2507839	.	-	.	ID=SPAC23H3.02c.1;Parent=SPAC23H3.02c;product=U2 snRNP-associated RING finger-like protein Ini1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2507335	2507377	.	-	.	ID=SPAC23H3.02c.1:exon:4;Parent=SPAC23H3.02c.1;product=U2 snRNP-associated RING finger-like protein Ini1;extra_copy_number=0
+I	Liftoff	exon	2507417	2507663	.	-	.	ID=SPAC23H3.02c.1:exon:3;Parent=SPAC23H3.02c.1;product=U2 snRNP-associated RING finger-like protein Ini1;extra_copy_number=0
+I	Liftoff	exon	2507735	2507788	.	-	.	ID=SPAC23H3.02c.1:exon:2;Parent=SPAC23H3.02c.1;product=U2 snRNP-associated RING finger-like protein Ini1;extra_copy_number=0
+I	Liftoff	exon	2507830	2507839	.	-	.	ID=SPAC23H3.02c.1:exon:1;Parent=SPAC23H3.02c.1;product=U2 snRNP-associated RING finger-like protein Ini1;extra_copy_number=0
+I	Liftoff	CDS	2507335	2507377	.	-	1	ID=SPAC23H3.02c.1:CDS:4;Parent=SPAC23H3.02c.1;product=U2 snRNP-associated RING finger-like protein Ini1;extra_copy_number=0
+I	Liftoff	CDS	2507417	2507663	.	-	2	ID=SPAC23H3.02c.1:CDS:3;Parent=SPAC23H3.02c.1;product=U2 snRNP-associated RING finger-like protein Ini1;extra_copy_number=0
+I	Liftoff	CDS	2507735	2507788	.	-	2	ID=SPAC23H3.02c.1:CDS:2;Parent=SPAC23H3.02c.1;product=U2 snRNP-associated RING finger-like protein Ini1;extra_copy_number=0
+I	Liftoff	CDS	2507830	2507839	.	-	0	ID=SPAC23H3.02c.1:CDS:1;Parent=SPAC23H3.02c.1;product=U2 snRNP-associated RING finger-like protein Ini1;extra_copy_number=0
+I	Liftoff	gene	2508634	2509947	.	-	.	ID=SPAC23H3.03c;Name=npr2;characterisation_status=biological role published;uniprot=O42857;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC23H3.03c_0
+I	Liftoff	mRNA	2508634	2509947	.	-	.	ID=SPAC23H3.03c.1;Parent=SPAC23H3.03c;product=GATOR1-SEACIT GTPase activating complex subunit Npr2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2508634	2509218	.	-	.	ID=SPAC23H3.03c.1:exon:3;Parent=SPAC23H3.03c.1;product=GATOR1-SEACIT GTPase activating complex subunit Npr2;extra_copy_number=0
+I	Liftoff	exon	2509260	2509396	.	-	.	ID=SPAC23H3.03c.1:exon:2;Parent=SPAC23H3.03c.1;product=GATOR1-SEACIT GTPase activating complex subunit Npr2;extra_copy_number=0
+I	Liftoff	exon	2509440	2509947	.	-	.	ID=SPAC23H3.03c.1:exon:1;Parent=SPAC23H3.03c.1;product=GATOR1-SEACIT GTPase activating complex subunit Npr2;extra_copy_number=0
+I	Liftoff	CDS	2508634	2509218	.	-	0	ID=SPAC23H3.03c.1:CDS:3;Parent=SPAC23H3.03c.1;product=GATOR1-SEACIT GTPase activating complex subunit Npr2;extra_copy_number=0
+I	Liftoff	CDS	2509260	2509396	.	-	2	ID=SPAC23H3.03c.1:CDS:2;Parent=SPAC23H3.03c.1;product=GATOR1-SEACIT GTPase activating complex subunit Npr2;extra_copy_number=0
+I	Liftoff	CDS	2509440	2509947	.	-	0	ID=SPAC23H3.03c.1:CDS:1;Parent=SPAC23H3.03c.1;product=GATOR1-SEACIT GTPase activating complex subunit Npr2;extra_copy_number=0
+I	TBtools	gene	2511556	2512887	.	+	.	ID=SPAC23H3.04;characterisation_status=conserved unknown;so_term_name=protein_coding_gene;coverage=0.999;sequence_ID=0.999;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC23H3.04_0
+I	GSAman	mRNA	2511556	2512887	.	+	.	ID=SPAC23H3.04.1;Parent=SPAC23H3.04;product=conserved fungal multispanning membrane protein;extra_copy_number=0;matches_ref_protein=False;valid_ORF=True
+I	GSAman	exon	2511556	2511873	.	+	.	ID=SPAC23H3.04.1:exon:1;Parent=SPAC23H3.04.1;product=conserved fungal multispanning membrane protein;extra_copy_number=0
+I	GSAman	exon	2511963	2512344	.	+	.	ID=SPAC23H3.04.1:exon:2;Parent=SPAC23H3.04.1;product=conserved fungal multispanning membrane protein;extra_copy_number=0
+I	GSAman	exon	2512395	2512748	.	+	.	ID=SPAC23H3.04.1:exon:3;Parent=SPAC23H3.04.1;product=conserved fungal multispanning membrane protein;extra_copy_number=0
+I	GSAman	exon	2512802	2512887	.	+	.	ID=SPAC23H3.04.1:exon:4;Parent=SPAC23H3.04.1;product=conserved fungal multispanning membrane protein;extra_copy_number=0
+I	GSAman	CDS	2511556	2511873	.	+	0	ID=SPAC23H3.04.1:CDS:1;Parent=SPAC23H3.04.1;product=conserved fungal multispanning membrane protein;extra_copy_number=0
+I	GSAman	CDS	2511963	2512344	.	+	0	ID=SPAC23H3.04.1:CDS:2;Parent=SPAC23H3.04.1;product=conserved fungal multispanning membrane protein;extra_copy_number=0
+I	GSAman	CDS	2512395	2512748	.	+	2	ID=SPAC23H3.04.1:CDS:3;Parent=SPAC23H3.04.1;product=conserved fungal multispanning membrane protein;extra_copy_number=0
+I	GSAman	CDS	2512802	2512887	.	+	2	ID=SPAC23H3.04.1:CDS:4;Parent=SPAC23H3.04.1;product=conserved fungal multispanning membrane protein;extra_copy_number=0
+I	Liftoff	gene	2513133	2514329	.	-	.	ID=SPAC23H3.05c;Name=swd1;characterisation_status=biological role published;uniprot=O42858;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC23H3.05c_0
+I	Liftoff	mRNA	2513133	2514329	.	-	.	ID=SPAC23H3.05c.1;Parent=SPAC23H3.05c;product=Set1C complex WD repeat subunit Swd1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2513133	2514329	.	-	.	ID=SPAC23H3.05c.1:exon:1;Parent=SPAC23H3.05c.1;product=Set1C complex WD repeat subunit Swd1;extra_copy_number=0
+I	Liftoff	CDS	2513133	2514329	.	-	0	ID=SPAC23H3.05c.1:CDS:1;Parent=SPAC23H3.05c.1;product=Set1C complex WD repeat subunit Swd1;extra_copy_number=0
+I	Liftoff	gene	2515497	2517784	.	+	.	ID=SPAC23H3.06;Name=apl6;characterisation_status=biological role inferred;uniprot=O13939;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC23H3.06_0
+I	Liftoff	mRNA	2515497	2517784	.	+	.	ID=SPAC23H3.06.1;Parent=SPAC23H3.06;product=AP-3 adaptor complex subunit Apl6;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2515497	2516477	.	+	.	ID=SPAC23H3.06.1:exon:1;Parent=SPAC23H3.06.1;product=AP-3 adaptor complex subunit Apl6;extra_copy_number=0
+I	Liftoff	exon	2516528	2517784	.	+	.	ID=SPAC23H3.06.1:exon:2;Parent=SPAC23H3.06.1;product=AP-3 adaptor complex subunit Apl6;extra_copy_number=0
+I	Liftoff	CDS	2515497	2516477	.	+	0	ID=SPAC23H3.06.1:CDS:1;Parent=SPAC23H3.06.1;product=AP-3 adaptor complex subunit Apl6;extra_copy_number=0
+I	Liftoff	CDS	2516528	2517784	.	+	0	ID=SPAC23H3.06.1:CDS:2;Parent=SPAC23H3.06.1;product=AP-3 adaptor complex subunit Apl6;extra_copy_number=0
+I	Liftoff	gene	2517957	2518364	.	-	.	ID=SPAC23H3.07c;Name=mrp2;characterisation_status=biological role inferred;uniprot=O42859;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC23H3.07c_0
+I	Liftoff	mRNA	2517957	2518364	.	-	.	ID=SPAC23H3.07c.1;Parent=SPAC23H3.07c;product=mitochondrial ribosomal protein subunit S14;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2517957	2517972	.	-	.	ID=SPAC23H3.07c.1:exon:3;Parent=SPAC23H3.07c.1;product=mitochondrial ribosomal protein subunit S14;extra_copy_number=0
+I	Liftoff	exon	2518014	2518060	.	-	.	ID=SPAC23H3.07c.1:exon:2;Parent=SPAC23H3.07c.1;product=mitochondrial ribosomal protein subunit S14;extra_copy_number=0
+I	Liftoff	exon	2518110	2518364	.	-	.	ID=SPAC23H3.07c.1:exon:1;Parent=SPAC23H3.07c.1;product=mitochondrial ribosomal protein subunit S14;extra_copy_number=0
+I	Liftoff	CDS	2517957	2517972	.	-	1	ID=SPAC23H3.07c.1:CDS:3;Parent=SPAC23H3.07c.1;product=mitochondrial ribosomal protein subunit S14;extra_copy_number=0
+I	Liftoff	CDS	2518014	2518060	.	-	0	ID=SPAC23H3.07c.1:CDS:2;Parent=SPAC23H3.07c.1;product=mitochondrial ribosomal protein subunit S14;extra_copy_number=0
+I	Liftoff	CDS	2518110	2518364	.	-	0	ID=SPAC23H3.07c.1:CDS:1;Parent=SPAC23H3.07c.1;product=mitochondrial ribosomal protein subunit S14;extra_copy_number=0

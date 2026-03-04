@@ -1,0 +1,20 @@
+II	Liftoff	gene	2043728	2045041	.	+	.	ID=SPBC16E9.18;Name=psd1;characterisation_status=biological role published;uniprot=O14333;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC16E9.18_0
+II	Liftoff	mRNA	2043728	2045041	.	+	.	ID=SPBC16E9.18.1;Parent=SPBC16E9.18;product=phosphatidylserine decarboxylase Psd1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=psd1
+II	Liftoff	exon	2043728	2045041	.	+	.	ID=SPBC16E9.18.1:exon:1;Parent=SPBC16E9.18.1;product=phosphatidylserine decarboxylase Psd1;extra_copy_number=0;Name=psd1
+II	Liftoff	CDS	2043728	2045041	.	+	0	ID=SPBC16E9.18.1:CDS:1;Parent=SPBC16E9.18.1;product=phosphatidylserine decarboxylase Psd1;extra_copy_number=0;Name=psd1
+II	Liftoff	gene	2046144	2047955	.	+	.	ID=SPBC1E8.02;characterisation_status=biological role inferred;uniprot=O42967;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1E8.02_0;Name=SPBC1E8.02
+II	Liftoff	mRNA	2046144	2047955	.	+	.	ID=SPBC1E8.02.1;Parent=SPBC1E8.02;product=ER ubiquitin family protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPBC1E8.02
+II	Liftoff	exon	2046144	2047955	.	+	.	ID=SPBC1E8.02.1:exon:1;Parent=SPBC1E8.02.1;product=ER ubiquitin family protein;extra_copy_number=0;Name=SPBC1E8.02
+II	Liftoff	CDS	2046144	2047955	.	+	0	ID=SPBC1E8.02.1:CDS:1;Parent=SPBC1E8.02.1;product=ER ubiquitin family protein;extra_copy_number=0;Name=SPBC1E8.02
+II	Liftoff	gene	2048185	2049837	.	-	.	ID=SPBC1E8.03c;characterisation_status=conserved unknown;uniprot=O42968;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=0.999;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1E8.03c_0;Name=SPBC1E8.03c
+II	Liftoff	mRNA	2048185	2049837	.	-	.	ID=SPBC1E8.03c.1;Parent=SPBC1E8.03c;product=ER membrane protein, conserved in fungi plants and protozoa, glycosyl transferase family;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0;Name=SPBC1E8.03c
+II	Liftoff	exon	2048185	2049837	.	-	.	ID=SPBC1E8.03c.1:exon:1;Parent=SPBC1E8.03c.1;product=ER membrane protein, conserved in fungi plants and protozoa, glycosyl transferase family;extra_copy_number=0;Name=SPBC1E8.03c
+II	Liftoff	CDS	2048185	2049837	.	-	0	ID=SPBC1E8.03c.1:CDS:1;Parent=SPBC1E8.03c.1;product=ER membrane protein, conserved in fungi plants and protozoa, glycosyl transferase family;extra_copy_number=0;Name=SPBC1E8.03c
+II	Liftoff	gene	2053410	2057411	.	+	.	ID=SPBC1E8.04;Name=Tf2-10;characterisation_status=transposon;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=0.999;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1E8.04_0
+II	Liftoff	mRNA	2053410	2057411	.	+	.	ID=SPBC1E8.04.1;Parent=SPBC1E8.04;product=retrotransposable element/transposon Tf2-type;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0;Name=Tf2-10
+II	Liftoff	exon	2053410	2057411	.	+	.	ID=SPBC1E8.04.1:exon:1;Parent=SPBC1E8.04.1;product=retrotransposable element/transposon Tf2-type;extra_copy_number=0;Name=Tf2-10
+II	Liftoff	CDS	2053410	2057411	.	+	0	ID=SPBC1E8.04.1:CDS:1;Parent=SPBC1E8.04.1;product=retrotransposable element/transposon Tf2-type;extra_copy_number=0;Name=Tf2-10
+II	Liftoff	gene	2058935	2059888	.	+	.	ID=SPBC1E8.05;Name=knh4;characterisation_status=conserved unknown;uniprot=O42970;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1E8.05_0
+II	Liftoff	mRNA	2058935	2059888	.	+	.	ID=SPBC1E8.05.1;Parent=SPBC1E8.05;product=conserved fungal cell surface protein, Kre9/Knh1 family, Knh4;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=knh4
+II	Liftoff	exon	2058935	2059888	.	+	.	ID=SPBC1E8.05.1:exon:1;Parent=SPBC1E8.05.1;product=conserved fungal cell surface protein, Kre9/Knh1 family, Knh4;extra_copy_number=0;Name=knh4
+II	Liftoff	CDS	2058935	2059888	.	+	0	ID=SPBC1E8.05.1:CDS:1;Parent=SPBC1E8.05.1;product=conserved fungal cell surface protein, Kre9/Knh1 family, Knh4;extra_copy_number=0;Name=knh4

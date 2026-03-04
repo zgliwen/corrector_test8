@@ -1,0 +1,29 @@
+II	Liftoff	gene	88092	89414	.	-	.	ID=SPBPB21E7.01c;Name=eno102;characterisation_status=biological role inferred;uniprot=Q8NKC2;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB21E7.01c_0
+II	Liftoff	mRNA	88092	89414	.	-	.	ID=SPBPB21E7.01c.1;Parent=SPBPB21E7.01c;product=enolase;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	88092	89414	.	-	.	ID=SPBPB21E7.01c.1:exon:1;Parent=SPBPB21E7.01c.1;product=enolase;extra_copy_number=0
+II	Liftoff	CDS	88092	89414	.	-	0	ID=SPBPB21E7.01c.1:CDS:1;Parent=SPBPB21E7.01c.1;product=enolase;extra_copy_number=0
+II	Liftoff	gene	90321	90973	.	-	.	ID=SPBPB21E7.02c;characterisation_status=conserved unknown;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPBPB21E7.02c_0
+II	Liftoff	exon	90321	90973	.	-	.	ID=SPBPB21E7.02c.1:exon:1;Parent=SPBPB21E7.02c.1;product=phosphoglycerate mutase/6-phosphofructo-2-kinase family;extra_copy_number=0
+II	Liftoff	CDS	90321	90973	.	-	0	ID=SPBPB21E7.02c.1:CDS:1;Parent=SPBPB21E7.02c.1;product=phosphoglycerate mutase/6-phosphofructo-2-kinase family;extra_copy_number=0
+II	Liftoff	gene	91264	91623	.	+	.	ID=SPBPB21E7.10;characterisation_status=Schizosaccharomyces specific protein, uncharacterized;uniprot=G2TRR8;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB21E7.10_0
+II	Liftoff	mRNA	91264	91623	.	+	.	ID=SPBPB21E7.10.1;Parent=SPBPB21E7.10;product=Schizosaccharomyces specific protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	91264	91294	.	+	.	ID=SPBPB21E7.10.1:exon:1;Parent=SPBPB21E7.10.1;product=Schizosaccharomyces specific protein;extra_copy_number=0
+II	Liftoff	exon	91400	91623	.	+	.	ID=SPBPB21E7.10.1:exon:2;Parent=SPBPB21E7.10.1;product=Schizosaccharomyces specific protein;extra_copy_number=0
+II	Liftoff	CDS	91264	91294	.	+	0	ID=SPBPB21E7.10.1:CDS:1;Parent=SPBPB21E7.10.1;product=Schizosaccharomyces specific protein;extra_copy_number=0
+II	Liftoff	CDS	91400	91623	.	+	2	ID=SPBPB21E7.10.1:CDS:2;Parent=SPBPB21E7.10.1;product=Schizosaccharomyces specific protein;extra_copy_number=0
+II	TBtools	gene	92024	92719	.	-	.	ID=SPBPB21E7.11;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB21E7.11_0
+II	GSAman	mRNA	92024	92719	.	-	.	ID=SPBPB21E7.11.1;Parent=SPBPB21E7.11;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+II	GSAman	exon	92024	92217	.	-	.	ID=SPBPB21E7.11.1:exon:3;Parent=SPBPB21E7.11.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0
+II	GSAman	exon	92366	92653	.	-	.	ID=SPBPB21E7.11.1:exon:2;Parent=SPBPB21E7.11.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0
+II	GSAman	exon	92716	92724	.	-	.	ID=SPBPB21E7.11.1:exon:1;Parent=SPBPB21E7.11.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0
+II	GSAman	CDS	92024	92217	.	-	2	ID=SPBPB21E7.11.1:CDS:3;Parent=SPBPB21E7.11.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0
+II	GSAman	CDS	92366	92653	.	-	2	ID=SPBPB21E7.11.1:CDS:2;Parent=SPBPB21E7.11.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0
+II	GSAman	CDS	92716	92719	.	-	0	ID=SPBPB21E7.11.1:CDS:1;Parent=SPBPB21E7.11.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0
+II	Liftoff	gene	94437	95282	.	-	.	ID=SPBPB21E7.04c;Name=cmt2;characterisation_status=biological role published;uniprot=Q8NKC1;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB21E7.04c_0
+II	Liftoff	mRNA	94437	95282	.	-	.	ID=SPBPB21E7.04c.1;Parent=SPBPB21E7.04c;product=O-methyltransferase, human COMT catechol homolog 2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	94437	95282	.	-	.	ID=SPBPB21E7.04c.1:exon:1;Parent=SPBPB21E7.04c.1;product=O-methyltransferase, human COMT catechol homolog 2;extra_copy_number=0
+II	Liftoff	CDS	94437	95282	.	-	0	ID=SPBPB21E7.04c.1:CDS:1;Parent=SPBPB21E7.04c.1;product=O-methyltransferase, human COMT catechol homolog 2;extra_copy_number=0
+II	Liftoff	gene	96610	96993	.	+	.	ID=SPBPB21E7.05;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;uniprot=Q8NIL4;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBPB21E7.05_0
+II	Liftoff	mRNA	96610	96993	.	+	.	ID=SPBPB21E7.05.1;Parent=SPBPB21E7.05;product=Schizosaccharomyces pombe specific protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	96610	96993	.	+	.	ID=SPBPB21E7.05.1:exon:1;Parent=SPBPB21E7.05.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0
+II	Liftoff	CDS	96610	96993	.	+	0	ID=SPBPB21E7.05.1:CDS:1;Parent=SPBPB21E7.05.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0

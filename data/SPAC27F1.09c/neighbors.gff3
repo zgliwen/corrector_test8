@@ -1,0 +1,24 @@
+I	Liftoff	gene	4352644	4353996	.	+	.	ID=SPAC27F1.07;Name=ost1;characterisation_status=biological role inferred;uniprot=Q10176;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC27F1.07_0
+I	Liftoff	mRNA	4352644	4353996	.	+	.	ID=SPAC27F1.07.1;Parent=SPAC27F1.07;product=oligosaccharyltransferase complex alpha subunit, Ost1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=ost1
+I	Liftoff	exon	4352644	4353996	.	+	.	ID=SPAC27F1.07.1:exon:1;Parent=SPAC27F1.07.1;product=oligosaccharyltransferase complex alpha subunit, Ost1;extra_copy_number=0;Name=ost1
+I	Liftoff	CDS	4352644	4353996	.	+	0	ID=SPAC27F1.07.1:CDS:1;Parent=SPAC27F1.07.1;product=oligosaccharyltransferase complex alpha subunit, Ost1;extra_copy_number=0;Name=ost1
+I	Liftoff	gene	4354879	4356444	.	+	.	ID=SPAC27F1.08;Name=pdt1;characterisation_status=biological role published;uniprot=Q10177;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC27F1.08_0
+I	Liftoff	mRNA	4354879	4356444	.	+	.	ID=SPAC27F1.08.1;Parent=SPAC27F1.08;product=plasma membrane Nramp family manganese ion transmembrane transporter;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=pdt1
+I	Liftoff	exon	4354879	4356444	.	+	.	ID=SPAC27F1.08.1:exon:1;Parent=SPAC27F1.08.1;product=plasma membrane Nramp family manganese ion transmembrane transporter;extra_copy_number=0;Name=pdt1
+I	Liftoff	CDS	4354879	4356444	.	+	0	ID=SPAC27F1.08.1:CDS:1;Parent=SPAC27F1.08.1;product=plasma membrane Nramp family manganese ion transmembrane transporter;extra_copy_number=0;Name=pdt1
+I	TBtools	gene	4356710	4360327	.	-	.	ID=SPAC27F1.09c;Name=prp10;characterisation_status=biological role published;uniprot=Q10178-2;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC27F1.09c_0
+I	GSAman	mRNA	4356710	4360327	.	-	.	ID=SPAC27F1.09c.1;Parent=SPAC27F1.09c;product=U2 snRNP-associated protein SF3B1;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=prp10
+I	GSAman	exon	4356710	4360266	.	-	.	ID=SPAC27F1.09c.1:exon:2;Parent=SPAC27F1.09c.1;product=U2 snRNP-associated protein SF3B1;extra_copy_number=0;Name=prp10
+I	GSAman	exon	4360318	4360327	.	-	.	ID=SPAC27F1.09c.1:exon:1;Parent=SPAC27F1.09c.1;product=U2 snRNP-associated protein SF3B1;extra_copy_number=0;Name=prp10
+I	GSAman	CDS	4356710	4360266	.	-	2	ID=SPAC27F1.09c.1:CDS:2;Parent=SPAC27F1.09c.1;product=U2 snRNP-associated protein SF3B1;extra_copy_number=0;Name=prp10
+I	GSAman	CDS	4360318	4360327	.	-	0	ID=SPAC27F1.09c.1:CDS:1;Parent=SPAC27F1.09c.1;product=U2 snRNP-associated protein SF3B1;extra_copy_number=0;Name=prp10
+I	Liftoff	gene	4360788	4362011	.	+	.	ID=SPAC23D3.01;Name=pdp3;characterisation_status=biological role inferred;uniprot=Q09842;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC23D3.01_0
+I	Liftoff	mRNA	4360788	4362011	.	+	.	ID=SPAC23D3.01.1;Parent=SPAC23D3.01;product=PWWP domain protein, involved in chromatin remodeling;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=pdp3
+I	Liftoff	exon	4360788	4362011	.	+	.	ID=SPAC23D3.01.1:exon:1;Parent=SPAC23D3.01.1;product=PWWP domain protein, involved in chromatin remodeling;extra_copy_number=0;Name=pdp3
+I	Liftoff	CDS	4360788	4362011	.	+	0	ID=SPAC23D3.01.1:CDS:1;Parent=SPAC23D3.01.1;product=PWWP domain protein, involved in chromatin remodeling;extra_copy_number=0;Name=pdp3
+I	Liftoff	gene	4362282	4363356	.	+	.	ID=SPAC23D3.02;Name=rfc2;characterisation_status=biological role published;uniprot=Q09843;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC23D3.02_0
+I	Liftoff	mRNA	4362282	4363356	.	+	.	ID=SPAC23D3.02.1;Parent=SPAC23D3.02;product=DNA replication factor C complex subunit Rfc2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=rfc2
+I	Liftoff	exon	4362282	4362355	.	+	.	ID=SPAC23D3.02.1:exon:1;Parent=SPAC23D3.02.1;product=DNA replication factor C complex subunit Rfc2;extra_copy_number=0;Name=rfc2
+I	Liftoff	exon	4362408	4363356	.	+	.	ID=SPAC23D3.02.1:exon:2;Parent=SPAC23D3.02.1;product=DNA replication factor C complex subunit Rfc2;extra_copy_number=0;Name=rfc2
+I	Liftoff	CDS	4362282	4362355	.	+	0	ID=SPAC23D3.02.1:CDS:1;Parent=SPAC23D3.02.1;product=DNA replication factor C complex subunit Rfc2;extra_copy_number=0;Name=rfc2
+I	Liftoff	CDS	4362408	4363356	.	+	1	ID=SPAC23D3.02.1:CDS:2;Parent=SPAC23D3.02.1;product=DNA replication factor C complex subunit Rfc2;extra_copy_number=0;Name=rfc2

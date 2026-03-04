@@ -1,0 +1,46 @@
+II	Liftoff	gene	3743897	3745521	.	-	.	ID=SPBP8B7.07c;Name=set6;characterisation_status=biological role inferred;uniprot=O94256;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBP8B7.07c_0
+II	Liftoff	mRNA	3743897	3745521	.	-	.	ID=SPBP8B7.07c.1;Parent=SPBP8B7.07c;product=histone lysine methyltransferase Set6;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3743897	3745129	.	-	.	ID=SPBP8B7.07c.1:exon:3;Parent=SPBP8B7.07c.1;product=histone lysine methyltransferase Set6;extra_copy_number=0
+II	Liftoff	exon	3745265	3745404	.	-	.	ID=SPBP8B7.07c.1:exon:2;Parent=SPBP8B7.07c.1;product=histone lysine methyltransferase Set6;extra_copy_number=0
+II	Liftoff	exon	3745443	3745521	.	-	.	ID=SPBP8B7.07c.1:exon:1;Parent=SPBP8B7.07c.1;product=histone lysine methyltransferase Set6;extra_copy_number=0
+II	Liftoff	CDS	3743897	3745129	.	-	0	ID=SPBP8B7.07c.1:CDS:3;Parent=SPBP8B7.07c.1;product=histone lysine methyltransferase Set6;extra_copy_number=0
+II	Liftoff	CDS	3745265	3745404	.	-	2	ID=SPBP8B7.07c.1:CDS:2;Parent=SPBP8B7.07c.1;product=histone lysine methyltransferase Set6;extra_copy_number=0
+II	Liftoff	CDS	3745443	3745521	.	-	0	ID=SPBP8B7.07c.1:CDS:1;Parent=SPBP8B7.07c.1;product=histone lysine methyltransferase Set6;extra_copy_number=0
+II	Liftoff	gene	3745738	3746828	.	-	.	ID=SPBP8B7.08c;Name=ppm1;characterisation_status=biological role inferred;uniprot=O94257;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBP8B7.08c_0
+II	Liftoff	mRNA	3745738	3746828	.	-	.	ID=SPBP8B7.08c.1;Parent=SPBP8B7.08c;product=leucine carboxyl methyltransferase, involved in regulation of PPA2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3745738	3746019	.	-	.	ID=SPBP8B7.08c.1:exon:4;Parent=SPBP8B7.08c.1;product=leucine carboxyl methyltransferase, involved in regulation of PPA2;extra_copy_number=0
+II	Liftoff	exon	3746069	3746337	.	-	.	ID=SPBP8B7.08c.1:exon:3;Parent=SPBP8B7.08c.1;product=leucine carboxyl methyltransferase, involved in regulation of PPA2;extra_copy_number=0
+II	Liftoff	exon	3746394	3746517	.	-	.	ID=SPBP8B7.08c.1:exon:2;Parent=SPBP8B7.08c.1;product=leucine carboxyl methyltransferase, involved in regulation of PPA2;extra_copy_number=0
+II	Liftoff	exon	3746571	3746828	.	-	.	ID=SPBP8B7.08c.1:exon:1;Parent=SPBP8B7.08c.1;product=leucine carboxyl methyltransferase, involved in regulation of PPA2;extra_copy_number=0
+II	Liftoff	CDS	3745738	3746019	.	-	0	ID=SPBP8B7.08c.1:CDS:4;Parent=SPBP8B7.08c.1;product=leucine carboxyl methyltransferase, involved in regulation of PPA2;extra_copy_number=0
+II	Liftoff	CDS	3746069	3746337	.	-	2	ID=SPBP8B7.08c.1:CDS:3;Parent=SPBP8B7.08c.1;product=leucine carboxyl methyltransferase, involved in regulation of PPA2;extra_copy_number=0
+II	Liftoff	CDS	3746394	3746517	.	-	0	ID=SPBP8B7.08c.1:CDS:2;Parent=SPBP8B7.08c.1;product=leucine carboxyl methyltransferase, involved in regulation of PPA2;extra_copy_number=0
+II	Liftoff	CDS	3746571	3746828	.	-	0	ID=SPBP8B7.08c.1:CDS:1;Parent=SPBP8B7.08c.1;product=leucine carboxyl methyltransferase, involved in regulation of PPA2;extra_copy_number=0
+II	Liftoff	gene	3747224	3750160	.	-	.	ID=SPBP8B7.09c;Name=los1;characterisation_status=biological role published;uniprot=O94258;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBP8B7.09c_0
+II	Liftoff	mRNA	3747224	3750160	.	-	.	ID=SPBP8B7.09c.1;Parent=SPBP8B7.09c;product=karyopherin/importin-beta family nuclear import receptor Los1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3747224	3750160	.	-	.	ID=SPBP8B7.09c.1:exon:1;Parent=SPBP8B7.09c.1;product=karyopherin/importin-beta family nuclear import receptor Los1;extra_copy_number=0
+II	Liftoff	CDS	3747224	3750160	.	-	0	ID=SPBP8B7.09c.1:CDS:1;Parent=SPBP8B7.09c.1;product=karyopherin/importin-beta family nuclear import receptor Los1;extra_copy_number=0
+II	TBtools	gene	3750706	3751473	.	-	.	ID=SPBP8B7.10c;Name=utp16;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBP8B7.10c_0
+II	GSAman	mRNA	3750706	3751473	.	-	.	ID=SPBP8B7.10c.1;Parent=SPBP8B7.10c;product=U3 snoRNP-associated protein Utp16;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+II	GSAman	exon	3750706	3751108	.	-	.	ID=SPBP8B7.10c.1:exon:2;Parent=SPBP8B7.10c.1;product=U3 snoRNP-associated protein Utp16;extra_copy_number=0
+II	GSAman	exon	3751253	3751473	.	-	.	ID=SPBP8B7.10c.1:exon:1;Parent=SPBP8B7.10c.1;product=U3 snoRNP-associated protein Utp16;extra_copy_number=0
+II	GSAman	CDS	3750706	3751108	.	-	1	ID=SPBP8B7.10c.1:CDS:2;Parent=SPBP8B7.10c.1;product=U3 snoRNP-associated protein Utp16;extra_copy_number=0
+II	GSAman	CDS	3751253	3751473	.	-	0	ID=SPBP8B7.10c.1:CDS:1;Parent=SPBP8B7.10c.1;product=U3 snoRNP-associated protein Utp16;extra_copy_number=0
+II	Liftoff	gene	3752386	3753874	.	+	.	ID=SPBP8B7.11;Name=nxt3;characterisation_status=biological role published;uniprot=O94260;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBP8B7.11_0
+II	Liftoff	mRNA	3752386	3753874	.	+	.	ID=SPBP8B7.11.1;Parent=SPBP8B7.11;product=ubiquitin protease cofactor Nxt3;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3752386	3752499	.	+	.	ID=SPBP8B7.11.1:exon:1;Parent=SPBP8B7.11.1;product=ubiquitin protease cofactor Nxt3;extra_copy_number=0
+II	Liftoff	exon	3752568	3752642	.	+	.	ID=SPBP8B7.11.1:exon:2;Parent=SPBP8B7.11.1;product=ubiquitin protease cofactor Nxt3;extra_copy_number=0
+II	Liftoff	exon	3752759	3753874	.	+	.	ID=SPBP8B7.11.1:exon:3;Parent=SPBP8B7.11.1;product=ubiquitin protease cofactor Nxt3;extra_copy_number=0
+II	Liftoff	CDS	3752386	3752499	.	+	0	ID=SPBP8B7.11.1:CDS:1;Parent=SPBP8B7.11.1;product=ubiquitin protease cofactor Nxt3;extra_copy_number=0
+II	Liftoff	CDS	3752568	3752642	.	+	0	ID=SPBP8B7.11.1:CDS:2;Parent=SPBP8B7.11.1;product=ubiquitin protease cofactor Nxt3;extra_copy_number=0
+II	Liftoff	CDS	3752759	3753874	.	+	0	ID=SPBP8B7.11.1:CDS:3;Parent=SPBP8B7.11.1;product=ubiquitin protease cofactor Nxt3;extra_copy_number=0
+II	Liftoff	gene	3754553	3755215	.	-	.	ID=SPBP8B7.12c;Name=fta3;characterisation_status=biological role published;uniprot=O94261;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBP8B7.12c_0
+II	Liftoff	mRNA	3754553	3755215	.	-	.	ID=SPBP8B7.12c.1;Parent=SPBP8B7.12c;product=CENP-H ortholog Fta3;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3754553	3755215	.	-	.	ID=SPBP8B7.12c.1:exon:1;Parent=SPBP8B7.12c.1;product=CENP-H ortholog Fta3;extra_copy_number=0
+II	Liftoff	CDS	3754553	3755215	.	-	0	ID=SPBP8B7.12c.1:CDS:1;Parent=SPBP8B7.12c.1;product=CENP-H ortholog Fta3;extra_copy_number=0
+II	Liftoff	gene	3755624	3756454	.	+	.	ID=SPBP8B7.13;Name=vac7;characterisation_status=biological role inferred;uniprot=O94262;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBP8B7.13_0
+II	Liftoff	mRNA	3755624	3756454	.	+	.	ID=SPBP8B7.13.1;Parent=SPBP8B7.13;product=PAS complex subunit Vac7;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3755624	3755783	.	+	.	ID=SPBP8B7.13.1:exon:1;Parent=SPBP8B7.13.1;product=PAS complex subunit Vac7;extra_copy_number=0
+II	Liftoff	exon	3755859	3756454	.	+	.	ID=SPBP8B7.13.1:exon:2;Parent=SPBP8B7.13.1;product=PAS complex subunit Vac7;extra_copy_number=0
+II	Liftoff	CDS	3755624	3755783	.	+	0	ID=SPBP8B7.13.1:CDS:1;Parent=SPBP8B7.13.1;product=PAS complex subunit Vac7;extra_copy_number=0
+II	Liftoff	CDS	3755859	3756454	.	+	2	ID=SPBP8B7.13.1:CDS:2;Parent=SPBP8B7.13.1;product=PAS complex subunit Vac7;extra_copy_number=0

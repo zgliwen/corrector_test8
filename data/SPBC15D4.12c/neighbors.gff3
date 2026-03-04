@@ -1,0 +1,36 @@
+II	Liftoff	gene	3128771	3130258	.	-	.	ID=SPBC15D4.10c;Name=amo1;characterisation_status=biological role published;uniprot=O74315;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC15D4.10c_0
+II	Liftoff	mRNA	3128771	3130258	.	-	.	ID=SPBC15D4.10c.1;Parent=SPBC15D4.10c;product=nuclear rim protein Amo1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=amo1
+II	Liftoff	exon	3128771	3128943	.	-	.	ID=SPBC15D4.10c.1:exon:2;Parent=SPBC15D4.10c.1;product=nuclear rim protein Amo1;extra_copy_number=0;Name=amo1
+II	Liftoff	exon	3129004	3130258	.	-	.	ID=SPBC15D4.10c.1:exon:1;Parent=SPBC15D4.10c.1;product=nuclear rim protein Amo1;extra_copy_number=0;Name=amo1
+II	Liftoff	CDS	3128771	3128943	.	-	2	ID=SPBC15D4.10c.1:CDS:2;Parent=SPBC15D4.10c.1;product=nuclear rim protein Amo1;extra_copy_number=0;Name=amo1
+II	Liftoff	CDS	3129004	3130258	.	-	0	ID=SPBC15D4.10c.1:CDS:1;Parent=SPBC15D4.10c.1;product=nuclear rim protein Amo1;extra_copy_number=0;Name=amo1
+II	Liftoff	gene	3130437	3131407	.	-	.	ID=SPBC15D4.11c;Name=mam3302;characterisation_status=biological role inferred;uniprot=O74316;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC15D4.11c_0
+II	Liftoff	mRNA	3130437	3131407	.	-	.	ID=SPBC15D4.11c.1;Parent=SPBC15D4.11c;product=mitochondrial Mam33 family protein, Mam3302;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=mam3302
+II	Liftoff	exon	3130437	3130787	.	-	.	ID=SPBC15D4.11c.1:exon:3;Parent=SPBC15D4.11c.1;product=mitochondrial Mam33 family protein, Mam3302;extra_copy_number=0;Name=mam3302
+II	Liftoff	exon	3130826	3130979	.	-	.	ID=SPBC15D4.11c.1:exon:2;Parent=SPBC15D4.11c.1;product=mitochondrial Mam33 family protein, Mam3302;extra_copy_number=0;Name=mam3302
+II	Liftoff	exon	3131121	3131407	.	-	.	ID=SPBC15D4.11c.1:exon:1;Parent=SPBC15D4.11c.1;product=mitochondrial Mam33 family protein, Mam3302;extra_copy_number=0;Name=mam3302
+II	Liftoff	CDS	3130437	3130787	.	-	0	ID=SPBC15D4.11c.1:CDS:3;Parent=SPBC15D4.11c.1;product=mitochondrial Mam33 family protein, Mam3302;extra_copy_number=0;Name=mam3302
+II	Liftoff	CDS	3130826	3130979	.	-	1	ID=SPBC15D4.11c.1:CDS:2;Parent=SPBC15D4.11c.1;product=mitochondrial Mam33 family protein, Mam3302;extra_copy_number=0;Name=mam3302
+II	Liftoff	CDS	3131121	3131407	.	-	0	ID=SPBC15D4.11c.1:CDS:1;Parent=SPBC15D4.11c.1;product=mitochondrial Mam33 family protein, Mam3302;extra_copy_number=0;Name=mam3302
+II	TBtools	gene	3131816	3132287	.	-	.	ID=SPBC15D4.12c;Name=mug98;characterisation_status=Schizosaccharomyces specific protein, uncharacterized;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC15D4.12c_0
+II	GSAman	mRNA	3131816	3132287	.	-	.	ID=SPBC15D4.12c.1;Parent=SPBC15D4.12c;product=Schizosaccharomyces specific protein Mug98;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=mug98
+II	GSAman	exon	3131816	3132123	.	-	.	ID=SPBC15D4.12c.1:exon:3;Parent=SPBC15D4.12c.1;product=Schizosaccharomyces specific protein Mug98;extra_copy_number=0;Name=mug98
+II	GSAman	exon	3132162	3132227	.	-	.	ID=SPBC15D4.12c.1:exon:2;Parent=SPBC15D4.12c.1;product=Schizosaccharomyces specific protein Mug98;extra_copy_number=0;Name=mug98
+II	GSAman	exon	3132269	3132287	.	-	.	ID=SPBC15D4.12c.1:exon:1;Parent=SPBC15D4.12c.1;product=Schizosaccharomyces specific protein Mug98;extra_copy_number=0;Name=mug98
+II	GSAman	CDS	3131816	3132123	.	-	2	ID=SPBC15D4.12c.1:CDS:3;Parent=SPBC15D4.12c.1;product=Schizosaccharomyces specific protein Mug98;extra_copy_number=0;Name=mug98
+II	GSAman	CDS	3132162	3132227	.	-	2	ID=SPBC15D4.12c.1:CDS:2;Parent=SPBC15D4.12c.1;product=Schizosaccharomyces specific protein Mug98;extra_copy_number=0;Name=mug98
+II	GSAman	CDS	3132269	3132287	.	-	0	ID=SPBC15D4.12c.1:CDS:1;Parent=SPBC15D4.12c.1;product=Schizosaccharomyces specific protein Mug98;extra_copy_number=0;Name=mug98
+II	TBtools	gene	3132558	3133288	.	-	.	ID=SPBC15D4.13c;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC15D4.13c_0;Name=SPBC15D4.13c
+II	GSAman	mRNA	3132558	3133288	.	-	.	ID=SPBC15D4.13c.1;Parent=SPBC15D4.13c;product=activating signal cointegrator 1 complex subunit, human ASCC1 ortholog;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=SPBC15D4.13c
+II	GSAman	exon	3132558	3132776	.	-	.	ID=SPBC15D4.13c.1:exon:3;Parent=SPBC15D4.13c.1;product=activating signal cointegrator 1 complex subunit, human ASCC1 ortholog;extra_copy_number=0;Name=SPBC15D4.13c
+II	GSAman	exon	3132827	3132888	.	-	.	ID=SPBC15D4.13c.1:exon:2;Parent=SPBC15D4.13c.1;product=activating signal cointegrator 1 complex subunit, human ASCC1 ortholog;extra_copy_number=0;Name=SPBC15D4.13c
+II	GSAman	exon	3132931	3133288	.	-	.	ID=SPBC15D4.13c.1:exon:1;Parent=SPBC15D4.13c.1;product=activating signal cointegrator 1 complex subunit, human ASCC1 ortholog;extra_copy_number=0;Name=SPBC15D4.13c
+II	GSAman	CDS	3132558	3132776	.	-	0	ID=SPBC15D4.13c.1:CDS:3;Parent=SPBC15D4.13c.1;product=activating signal cointegrator 1 complex subunit, human ASCC1 ortholog;extra_copy_number=0;Name=SPBC15D4.13c
+II	GSAman	CDS	3132827	3132888	.	-	2	ID=SPBC15D4.13c.1:CDS:2;Parent=SPBC15D4.13c.1;product=activating signal cointegrator 1 complex subunit, human ASCC1 ortholog;extra_copy_number=0;Name=SPBC15D4.13c
+II	GSAman	CDS	3132931	3133288	.	-	0	ID=SPBC15D4.13c.1:CDS:1;Parent=SPBC15D4.13c.1;product=activating signal cointegrator 1 complex subunit, human ASCC1 ortholog;extra_copy_number=0;Name=SPBC15D4.13c
+II	Liftoff	gene	3133947	3135931	.	+	.	ID=SPBC15D4.14;Name=taf51;characterisation_status=biological role published;uniprot=O74319;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC15D4.14_0
+II	Liftoff	mRNA	3133947	3135931	.	+	.	ID=SPBC15D4.14.1;Parent=SPBC15D4.14;product=transcription factor TFIID complex subunit Taf5-like;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=taf51
+II	Liftoff	exon	3133947	3135419	.	+	.	ID=SPBC15D4.14.1:exon:1;Parent=SPBC15D4.14.1;product=transcription factor TFIID complex subunit Taf5-like;extra_copy_number=0;Name=taf51
+II	Liftoff	exon	3135476	3135931	.	+	.	ID=SPBC15D4.14.1:exon:2;Parent=SPBC15D4.14.1;product=transcription factor TFIID complex subunit Taf5-like;extra_copy_number=0;Name=taf51
+II	Liftoff	CDS	3133947	3135419	.	+	0	ID=SPBC15D4.14.1:CDS:1;Parent=SPBC15D4.14.1;product=transcription factor TFIID complex subunit Taf5-like;extra_copy_number=0;Name=taf51
+II	Liftoff	CDS	3135476	3135931	.	+	0	ID=SPBC15D4.14.1:CDS:2;Parent=SPBC15D4.14.1;product=transcription factor TFIID complex subunit Taf5-like;extra_copy_number=0;Name=taf51

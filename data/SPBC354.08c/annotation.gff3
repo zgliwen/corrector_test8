@@ -1,0 +1,32 @@
+II	Liftoff	gene	609862	610847	.	+	.	ID=SPBC354.06;Name=mrps16;characterisation_status=biological role inferred;uniprot=O43020;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC354.06_0
+II	Liftoff	mRNA	609862	610847	.	+	.	ID=SPBC354.06.1;Parent=SPBC354.06;product=mitochondrial ribosomal protein subunit S16;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	609862	609938	.	+	.	ID=SPBC354.06.1:exon:1;Parent=SPBC354.06.1;product=mitochondrial ribosomal protein subunit S16;extra_copy_number=0
+II	Liftoff	exon	610368	610548	.	+	.	ID=SPBC354.06.1:exon:2;Parent=SPBC354.06.1;product=mitochondrial ribosomal protein subunit S16;extra_copy_number=0
+II	Liftoff	exon	610815	610847	.	+	.	ID=SPBC354.06.1:exon:3;Parent=SPBC354.06.1;product=mitochondrial ribosomal protein subunit S16;extra_copy_number=0
+II	Liftoff	CDS	609862	609938	.	+	0	ID=SPBC354.06.1:CDS:1;Parent=SPBC354.06.1;product=mitochondrial ribosomal protein subunit S16;extra_copy_number=0
+II	Liftoff	CDS	610368	610548	.	+	1	ID=SPBC354.06.1:CDS:2;Parent=SPBC354.06.1;product=mitochondrial ribosomal protein subunit S16;extra_copy_number=0
+II	Liftoff	CDS	610815	610847	.	+	0	ID=SPBC354.06.1:CDS:3;Parent=SPBC354.06.1;product=mitochondrial ribosomal protein subunit S16;extra_copy_number=0
+II	Liftoff	gene	612304	614261	.	-	.	ID=SPBC354.07c;Name=osh42;characterisation_status=biological role published;uniprot=O43021;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC354.07c_0
+II	Liftoff	mRNA	612304	614261	.	-	.	ID=SPBC354.07c.1;Parent=SPBC354.07c;product=sterol transfer protein Osh42;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	612304	613194	.	-	.	ID=SPBC354.07c.1:exon:5;Parent=SPBC354.07c.1;product=sterol transfer protein Osh42;extra_copy_number=0
+II	Liftoff	exon	613242	613443	.	-	.	ID=SPBC354.07c.1:exon:4;Parent=SPBC354.07c.1;product=sterol transfer protein Osh42;extra_copy_number=0
+II	Liftoff	exon	613972	613997	.	-	.	ID=SPBC354.07c.1:exon:3;Parent=SPBC354.07c.1;product=sterol transfer protein Osh42;extra_copy_number=0
+II	Liftoff	exon	614120	614132	.	-	.	ID=SPBC354.07c.1:exon:2;Parent=SPBC354.07c.1;product=sterol transfer protein Osh42;extra_copy_number=0
+II	Liftoff	exon	614200	614261	.	-	.	ID=SPBC354.07c.1:exon:1;Parent=SPBC354.07c.1;product=sterol transfer protein Osh42;extra_copy_number=0
+II	Liftoff	CDS	612304	613194	.	-	0	ID=SPBC354.07c.1:CDS:5;Parent=SPBC354.07c.1;product=sterol transfer protein Osh42;extra_copy_number=0
+II	Liftoff	CDS	613242	613443	.	-	1	ID=SPBC354.07c.1:CDS:4;Parent=SPBC354.07c.1;product=sterol transfer protein Osh42;extra_copy_number=0
+II	Liftoff	CDS	613972	613997	.	-	0	ID=SPBC354.07c.1:CDS:3;Parent=SPBC354.07c.1;product=sterol transfer protein Osh42;extra_copy_number=0
+II	Liftoff	CDS	614120	614132	.	-	1	ID=SPBC354.07c.1:CDS:2;Parent=SPBC354.07c.1;product=sterol transfer protein Osh42;extra_copy_number=0
+II	Liftoff	CDS	614200	614261	.	-	0	ID=SPBC354.07c.1:CDS:1;Parent=SPBC354.07c.1;product=sterol transfer protein Osh42;extra_copy_number=0
+II	TBtools	gene	615473	618106	.	-	.	ID=SPBC354.08c;Name=rsn1;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC354.08c_0
+II	GSAman	mRNA	615473	618106	.	-	.	ID=SPBC354.08c.1;Parent=SPBC354.08c;product=plasma membrane calcium ion transmembrane transporter;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+II	GSAman	exon	615473	618106	.	-	.	ID=SPBC354.08c.1:exon:1;Parent=SPBC354.08c.1;product=plasma membrane calcium ion transmembrane transporter;extra_copy_number=0
+II	GSAman	CDS	615473	618106	.	-	0	ID=SPBC354.08c.1:CDS:1;Parent=SPBC354.08c.1;product=plasma membrane calcium ion transmembrane transporter;extra_copy_number=0
+II	Liftoff	gene	619279	621663	.	-	.	ID=SPBC354.09c;Name=tre1;characterisation_status=biological role inferred;uniprot=O43023;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC354.09c_0
+II	Liftoff	mRNA	619279	621663	.	-	.	ID=SPBC354.09c.1;Parent=SPBC354.09c;product=Transferrin receptor-like protease Tre1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	619279	621663	.	-	.	ID=SPBC354.09c.1:exon:1;Parent=SPBC354.09c.1;product=Transferrin receptor-like protease Tre1;extra_copy_number=0
+II	Liftoff	CDS	619279	621663	.	-	0	ID=SPBC354.09c.1:CDS:1;Parent=SPBC354.09c.1;product=Transferrin receptor-like protease Tre1;extra_copy_number=0
+II	Liftoff	gene	625030	627921	.	+	.	ID=SPBC354.10;Name=def1;characterisation_status=biological role inferred;uniprot=O43024;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC354.10_0
+II	Liftoff	mRNA	625030	627921	.	+	.	ID=SPBC354.10.1;Parent=SPBC354.10;product=RNAPII degradation factor Def1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	625030	627921	.	+	.	ID=SPBC354.10.1:exon:1;Parent=SPBC354.10.1;product=RNAPII degradation factor Def1;extra_copy_number=0
+II	Liftoff	CDS	625030	627921	.	+	0	ID=SPBC354.10.1:CDS:1;Parent=SPBC354.10.1;product=RNAPII degradation factor Def1;extra_copy_number=0

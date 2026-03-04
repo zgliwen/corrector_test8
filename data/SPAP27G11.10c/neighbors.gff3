@@ -1,0 +1,26 @@
+I	Liftoff	gene	1634148	1635376	.	-	.	ID=SPAP27G11.08c;Name=meu32;characterisation_status=biological role inferred;uniprot=Q9P7N0;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAP27G11.08c_0
+I	Liftoff	mRNA	1634148	1635376	.	-	.	ID=SPAP27G11.08c.1;Parent=SPAP27G11.08c;product=meiosis-specific with OB domain-containing protein, human MEIOB ortholog, Meu32;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=meu32
+I	Liftoff	exon	1634148	1634704	.	-	.	ID=SPAP27G11.08c.1:exon:2;Parent=SPAP27G11.08c.1;product=meiosis-specific with OB domain-containing protein, human MEIOB ortholog, Meu32;extra_copy_number=0;Name=meu32
+I	Liftoff	exon	1634755	1635376	.	-	.	ID=SPAP27G11.08c.1:exon:1;Parent=SPAP27G11.08c.1;product=meiosis-specific with OB domain-containing protein, human MEIOB ortholog, Meu32;extra_copy_number=0;Name=meu32
+I	Liftoff	CDS	1634148	1634704	.	-	2	ID=SPAP27G11.08c.1:CDS:2;Parent=SPAP27G11.08c.1;product=meiosis-specific with OB domain-containing protein, human MEIOB ortholog, Meu32;extra_copy_number=0;Name=meu32
+I	Liftoff	CDS	1634755	1635376	.	-	0	ID=SPAP27G11.08c.1:CDS:1;Parent=SPAP27G11.08c.1;product=meiosis-specific with OB domain-containing protein, human MEIOB ortholog, Meu32;extra_copy_number=0;Name=meu32
+I	Liftoff	gene	1635947	1636927	.	-	.	ID=SPAP27G11.09c;Name=rib1;characterisation_status=biological role inferred;uniprot=Q9P7M9;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAP27G11.09c_0
+I	Liftoff	mRNA	1635947	1636927	.	-	.	ID=SPAP27G11.09c.1;Parent=SPAP27G11.09c;product=GTP cyclohydrolase Rib1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=rib1
+I	Liftoff	exon	1635947	1636927	.	-	.	ID=SPAP27G11.09c.1:exon:1;Parent=SPAP27G11.09c.1;product=GTP cyclohydrolase Rib1;extra_copy_number=0;Name=rib1
+I	Liftoff	CDS	1635947	1636927	.	-	0	ID=SPAP27G11.09c.1:CDS:1;Parent=SPAP27G11.09c.1;product=GTP cyclohydrolase Rib1;extra_copy_number=0;Name=rib1
+I	Liftoff	gene	1637394	1642351	.	-	.	ID=SPAP27G11.10c;Name=nup184;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=0.999;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAP27G11.10c_0
+I	Liftoff	mRNA	1637394	1642351	.	-	.	ID=SPAP27G11.10c.1;Parent=SPAP27G11.10c;product=nucleoporin Nup184;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0;Name=nup184
+I	Liftoff	exon	1637394	1642263	.	-	.	ID=SPAP27G11.10c.1:exon:2;Parent=SPAP27G11.10c.1;product=nucleoporin Nup184;extra_copy_number=0;Name=nup184
+I	Liftoff	exon	1642335	1642351	.	-	.	ID=SPAP27G11.10c.1:exon:1;Parent=SPAP27G11.10c.1;product=nucleoporin Nup184;extra_copy_number=0;Name=nup184
+I	Liftoff	CDS	1637394	1642263	.	-	1	ID=SPAP27G11.10c.1:CDS:2;Parent=SPAP27G11.10c.1;product=nucleoporin Nup184;extra_copy_number=0;Name=nup184
+I	Liftoff	CDS	1642335	1642351	.	-	0	ID=SPAP27G11.10c.1:CDS:1;Parent=SPAP27G11.10c.1;product=nucleoporin Nup184;extra_copy_number=0;Name=nup184
+I	Liftoff	gene	1643410	1643713	.	-	.	ID=SPAP27G11.11c;characterisation_status=dubious;uniprot=Q9P7M7;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAP27G11.11c_0;Name=SPAP27G11.11c
+I	Liftoff	mRNA	1643410	1643713	.	-	.	ID=SPAP27G11.11c.1;Parent=SPAP27G11.11c;product=dubious;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPAP27G11.11c
+I	Liftoff	exon	1643410	1643608	.	-	.	ID=SPAP27G11.11c.1:exon:2;Parent=SPAP27G11.11c.1;product=dubious;extra_copy_number=0;Name=SPAP27G11.11c
+I	Liftoff	exon	1643691	1643713	.	-	.	ID=SPAP27G11.11c.1:exon:1;Parent=SPAP27G11.11c.1;product=dubious;extra_copy_number=0;Name=SPAP27G11.11c
+I	Liftoff	CDS	1643410	1643608	.	-	1	ID=SPAP27G11.11c.1:CDS:2;Parent=SPAP27G11.11c.1;product=dubious;extra_copy_number=0;Name=SPAP27G11.11c
+I	Liftoff	CDS	1643691	1643713	.	-	0	ID=SPAP27G11.11c.1:CDS:1;Parent=SPAP27G11.11c.1;product=dubious;extra_copy_number=0;Name=SPAP27G11.11c
+I	Liftoff	gene	1643793	1644107	.	+	.	ID=SPAP27G11.16;characterisation_status=dubious;uniprot=Q9C109;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAP27G11.16_0;Name=SPAP27G11.16
+I	Liftoff	mRNA	1643793	1644107	.	+	.	ID=SPAP27G11.16.1;Parent=SPAP27G11.16;product=dubious, TSS is downstream of MET, relates to 5'UTR of adjacent gene;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPAP27G11.16
+I	Liftoff	exon	1643793	1644107	.	+	.	ID=SPAP27G11.16.1:exon:1;Parent=SPAP27G11.16.1;product=dubious, TSS is downstream of MET, relates to 5'UTR of adjacent gene;extra_copy_number=0;Name=SPAP27G11.16
+I	Liftoff	CDS	1643793	1644107	.	+	0	ID=SPAP27G11.16.1:CDS:1;Parent=SPAP27G11.16.1;product=dubious, TSS is downstream of MET, relates to 5'UTR of adjacent gene;extra_copy_number=0;Name=SPAP27G11.16

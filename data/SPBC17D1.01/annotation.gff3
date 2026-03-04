@@ -1,0 +1,52 @@
+II	Liftoff	gene	3417852	3419531	.	+	.	ID=SPBC17D11.06;Name=spp2;characterisation_status=biological role published;uniprot=O74761;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC17D11.06_0
+II	Liftoff	mRNA	3417852	3419531	.	+	.	ID=SPBC17D11.06.1;Parent=SPBC17D11.06;product=DNA primase large subunit Spp2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3418471	3419062	.	+	.	ID=SPBC17D11.06.1:exon:3;Parent=SPBC17D11.06.1;product=DNA primase large subunit Spp2;extra_copy_number=0
+II	Liftoff	exon	3419106	3419531	.	+	.	ID=SPBC17D11.06.1:exon:4;Parent=SPBC17D11.06.1;product=DNA primase large subunit Spp2;extra_copy_number=0
+II	Liftoff	CDS	3418471	3419062	.	+	1	ID=SPBC17D11.06.1:CDS:3;Parent=SPBC17D11.06.1;product=DNA primase large subunit Spp2;extra_copy_number=0
+II	Liftoff	CDS	3419106	3419531	.	+	0	ID=SPBC17D11.06.1:CDS:4;Parent=SPBC17D11.06.1;product=DNA primase large subunit Spp2;extra_copy_number=0
+II	Liftoff	gene	3419952	3422910	.	-	.	ID=SPBC17D11.07c;Name=rpn2;characterisation_status=biological role published;uniprot=O74762;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC17D11.07c_0
+II	Liftoff	mRNA	3419952	3422910	.	-	.	ID=SPBC17D11.07c.1;Parent=SPBC17D11.07c;product=19S proteasome regulatory subunit Rpn2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3419952	3422803	.	-	.	ID=SPBC17D11.07c.1:exon:2;Parent=SPBC17D11.07c.1;product=19S proteasome regulatory subunit Rpn2;extra_copy_number=0
+II	Liftoff	exon	3422865	3422910	.	-	.	ID=SPBC17D11.07c.1:exon:1;Parent=SPBC17D11.07c.1;product=19S proteasome regulatory subunit Rpn2;extra_copy_number=0
+II	Liftoff	CDS	3419952	3422803	.	-	2	ID=SPBC17D11.07c.1:CDS:2;Parent=SPBC17D11.07c.1;product=19S proteasome regulatory subunit Rpn2;extra_copy_number=0
+II	Liftoff	CDS	3422865	3422910	.	-	0	ID=SPBC17D11.07c.1:CDS:1;Parent=SPBC17D11.07c.1;product=19S proteasome regulatory subunit Rpn2;extra_copy_number=0
+II	Liftoff	gene	3424098	3425668	.	+	.	ID=SPBC17D11.08;Name=dca7;characterisation_status=conserved unknown;uniprot=O74763;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC17D11.08_0
+II	Liftoff	mRNA	3424098	3425668	.	+	.	ID=SPBC17D11.08.1;Parent=SPBC17D11.08;product=WD repeat protein, DDB1 and CUL4-associated factor Dca7, implicated in gene expression;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3424098	3424340	.	+	.	ID=SPBC17D11.08.1:exon:1;Parent=SPBC17D11.08.1;product=WD repeat protein, DDB1 and CUL4-associated factor Dca7, implicated in gene expression;extra_copy_number=0
+II	Liftoff	exon	3424456	3424689	.	+	.	ID=SPBC17D11.08.1:exon:2;Parent=SPBC17D11.08.1;product=WD repeat protein, DDB1 and CUL4-associated factor Dca7, implicated in gene expression;extra_copy_number=0
+II	Liftoff	exon	3424730	3424971	.	+	.	ID=SPBC17D11.08.1:exon:3;Parent=SPBC17D11.08.1;product=WD repeat protein, DDB1 and CUL4-associated factor Dca7, implicated in gene expression;extra_copy_number=0
+II	Liftoff	exon	3425036	3425593	.	+	.	ID=SPBC17D11.08.1:exon:4;Parent=SPBC17D11.08.1;product=WD repeat protein, DDB1 and CUL4-associated factor Dca7, implicated in gene expression;extra_copy_number=0
+II	Liftoff	exon	3425638	3425668	.	+	.	ID=SPBC17D11.08.1:exon:5;Parent=SPBC17D11.08.1;product=WD repeat protein, DDB1 and CUL4-associated factor Dca7, implicated in gene expression;extra_copy_number=0
+II	Liftoff	CDS	3424098	3424340	.	+	0	ID=SPBC17D11.08.1:CDS:1;Parent=SPBC17D11.08.1;product=WD repeat protein, DDB1 and CUL4-associated factor Dca7, implicated in gene expression;extra_copy_number=0
+II	Liftoff	CDS	3424456	3424689	.	+	0	ID=SPBC17D11.08.1:CDS:2;Parent=SPBC17D11.08.1;product=WD repeat protein, DDB1 and CUL4-associated factor Dca7, implicated in gene expression;extra_copy_number=0
+II	Liftoff	CDS	3424730	3424971	.	+	0	ID=SPBC17D11.08.1:CDS:3;Parent=SPBC17D11.08.1;product=WD repeat protein, DDB1 and CUL4-associated factor Dca7, implicated in gene expression;extra_copy_number=0
+II	Liftoff	CDS	3425036	3425593	.	+	1	ID=SPBC17D11.08.1:CDS:4;Parent=SPBC17D11.08.1;product=WD repeat protein, DDB1 and CUL4-associated factor Dca7, implicated in gene expression;extra_copy_number=0
+II	Liftoff	CDS	3425638	3425668	.	+	1	ID=SPBC17D11.08.1:CDS:5;Parent=SPBC17D11.08.1;product=WD repeat protein, DDB1 and CUL4-associated factor Dca7, implicated in gene expression;extra_copy_number=0
+II	TBtools	gene	3427348	3428982	.	+	.	ID=SPBC17D1.01;Name=spp41;characterisation_status=conserved unknown;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC17D1.01_0
+II	GSAman	mRNA	3427348	3428982	.	+	.	ID=SPBC17D1.01.1;Parent=SPBC17D1.01;product=DUF3020 family conserved fungal protein Spp41;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+II	GSAman	exon	3427348	3427545	.	+	.	ID=SPBC17D1.01.1:exon:1;Parent=SPBC17D1.01.1;product=DUF3020 family conserved fungal protein Spp41;extra_copy_number=0
+II	GSAman	exon	3427666	3428982	.	+	.	ID=SPBC17D1.01.1:exon:2;Parent=SPBC17D1.01.1;product=DUF3020 family conserved fungal protein Spp41;extra_copy_number=0
+II	GSAman	CDS	3427348	3427545	.	+	0	ID=SPBC17D1.01.1:CDS:1;Parent=SPBC17D1.01.1;product=DUF3020 family conserved fungal protein Spp41;extra_copy_number=0
+II	GSAman	CDS	3427666	3428982	.	+	0	ID=SPBC17D1.01.1:CDS:2;Parent=SPBC17D1.01.1;product=DUF3020 family conserved fungal protein Spp41;extra_copy_number=0
+II	Liftoff	gene	3429888	3431565	.	+	.	ID=SPBC17D1.02;Name=dph2;characterisation_status=biological role inferred;uniprot=Q10206;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC17D1.02_0
+II	Liftoff	mRNA	3429888	3431565	.	+	.	ID=SPBC17D1.02.1;Parent=SPBC17D1.02;product=diphthamide biosynthesis protein Dph2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3429888	3430046	.	+	.	ID=SPBC17D1.02.1:exon:1;Parent=SPBC17D1.02.1;product=diphthamide biosynthesis protein Dph2;extra_copy_number=0
+II	Liftoff	exon	3430119	3430309	.	+	.	ID=SPBC17D1.02.1:exon:2;Parent=SPBC17D1.02.1;product=diphthamide biosynthesis protein Dph2;extra_copy_number=0
+II	Liftoff	exon	3430358	3431036	.	+	.	ID=SPBC17D1.02.1:exon:3;Parent=SPBC17D1.02.1;product=diphthamide biosynthesis protein Dph2;extra_copy_number=0
+II	Liftoff	exon	3431083	3431565	.	+	.	ID=SPBC17D1.02.1:exon:4;Parent=SPBC17D1.02.1;product=diphthamide biosynthesis protein Dph2;extra_copy_number=0
+II	Liftoff	CDS	3429888	3430046	.	+	0	ID=SPBC17D1.02.1:CDS:1;Parent=SPBC17D1.02.1;product=diphthamide biosynthesis protein Dph2;extra_copy_number=0
+II	Liftoff	CDS	3430119	3430309	.	+	0	ID=SPBC17D1.02.1:CDS:2;Parent=SPBC17D1.02.1;product=diphthamide biosynthesis protein Dph2;extra_copy_number=0
+II	Liftoff	CDS	3430358	3431036	.	+	1	ID=SPBC17D1.02.1:CDS:3;Parent=SPBC17D1.02.1;product=diphthamide biosynthesis protein Dph2;extra_copy_number=0
+II	Liftoff	CDS	3431083	3431565	.	+	0	ID=SPBC17D1.02.1:CDS:4;Parent=SPBC17D1.02.1;product=diphthamide biosynthesis protein Dph2;extra_copy_number=0
+II	Liftoff	gene	3431822	3432838	.	-	.	ID=SPBC17D1.03c;Name=rrp43;characterisation_status=biological role published;uniprot=Q10205;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC17D1.03c_0
+II	Liftoff	mRNA	3431822	3432838	.	-	.	ID=SPBC17D1.03c.1;Parent=SPBC17D1.03c;product=exosome subunit Rrp43;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3431822	3432254	.	-	.	ID=SPBC17D1.03c.1:exon:3;Parent=SPBC17D1.03c.1;product=exosome subunit Rrp43;extra_copy_number=0
+II	Liftoff	exon	3432361	3432696	.	-	.	ID=SPBC17D1.03c.1:exon:2;Parent=SPBC17D1.03c.1;product=exosome subunit Rrp43;extra_copy_number=0
+II	Liftoff	exon	3432795	3432838	.	-	.	ID=SPBC17D1.03c.1:exon:1;Parent=SPBC17D1.03c.1;product=exosome subunit Rrp43;extra_copy_number=0
+II	Liftoff	CDS	3431822	3432254	.	-	1	ID=SPBC17D1.03c.1:CDS:3;Parent=SPBC17D1.03c.1;product=exosome subunit Rrp43;extra_copy_number=0
+II	Liftoff	CDS	3432361	3432696	.	-	1	ID=SPBC17D1.03c.1:CDS:2;Parent=SPBC17D1.03c.1;product=exosome subunit Rrp43;extra_copy_number=0
+II	Liftoff	CDS	3432795	3432838	.	-	0	ID=SPBC17D1.03c.1:CDS:1;Parent=SPBC17D1.03c.1;product=exosome subunit Rrp43;extra_copy_number=0
+II	Liftoff	gene	3433672	3434424	.	+	.	ID=SPBC17D1.04;Name=acr1;characterisation_status=biological role published;uniprot=Q10204;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC17D1.04_0
+II	Liftoff	mRNA	3433672	3434424	.	+	.	ID=SPBC17D1.04.1;Parent=SPBC17D1.04;product=RNA polymerase I upstream activation factor complex subunit Acr1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3433672	3434424	.	+	.	ID=SPBC17D1.04.1:exon:1;Parent=SPBC17D1.04.1;product=RNA polymerase I upstream activation factor complex subunit Acr1;extra_copy_number=0
+II	Liftoff	CDS	3433672	3434424	.	+	0	ID=SPBC17D1.04.1:CDS:1;Parent=SPBC17D1.04.1;product=RNA polymerase I upstream activation factor complex subunit Acr1;extra_copy_number=0

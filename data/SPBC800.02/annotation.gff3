@@ -1,0 +1,38 @@
+II	Liftoff	gene	299652	300573	.	+	.	ID=SPBC31E1.04;Name=pep12;characterisation_status=biological role published;uniprot=O94651;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC31E1.04_0
+II	Liftoff	mRNA	299652	300573	.	+	.	ID=SPBC31E1.04.1;Parent=SPBC31E1.04;product=vacuolar membrane t-SNARE Pep12;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	299652	300231	.	+	.	ID=SPBC31E1.04.1:exon:1;Parent=SPBC31E1.04.1;product=vacuolar membrane t-SNARE Pep12;extra_copy_number=0
+II	Liftoff	exon	300362	300573	.	+	.	ID=SPBC31E1.04.1:exon:2;Parent=SPBC31E1.04.1;product=vacuolar membrane t-SNARE Pep12;extra_copy_number=0
+II	Liftoff	CDS	299652	300231	.	+	0	ID=SPBC31E1.04.1:CDS:1;Parent=SPBC31E1.04.1;product=vacuolar membrane t-SNARE Pep12;extra_copy_number=0
+II	Liftoff	CDS	300362	300573	.	+	2	ID=SPBC31E1.04.1:CDS:2;Parent=SPBC31E1.04.1;product=vacuolar membrane t-SNARE Pep12;extra_copy_number=0
+II	Liftoff	gene	301195	302687	.	+	.	ID=SPBC31E1.05;Name=gle1;characterisation_status=biological role published;uniprot=O94652;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC31E1.05_0
+II	Liftoff	mRNA	301195	302687	.	+	.	ID=SPBC31E1.05.1;Parent=SPBC31E1.05;product=RNA export factor, cytoplasmic nucleoporin Gle1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	301195	301332	.	+	.	ID=SPBC31E1.05.1:exon:1;Parent=SPBC31E1.05.1;product=RNA export factor, cytoplasmic nucleoporin Gle1;extra_copy_number=0
+II	Liftoff	exon	301383	302687	.	+	.	ID=SPBC31E1.05.1:exon:2;Parent=SPBC31E1.05.1;product=RNA export factor, cytoplasmic nucleoporin Gle1;extra_copy_number=0
+II	Liftoff	CDS	301195	301332	.	+	0	ID=SPBC31E1.05.1:CDS:1;Parent=SPBC31E1.05.1;product=RNA export factor, cytoplasmic nucleoporin Gle1;extra_copy_number=0
+II	Liftoff	CDS	301383	302687	.	+	0	ID=SPBC31E1.05.1:CDS:2;Parent=SPBC31E1.05.1;product=RNA export factor, cytoplasmic nucleoporin Gle1;extra_copy_number=0
+II	Liftoff	gene	303021	306433	.	+	.	ID=SPBC31E1.06;Name=bms1;characterisation_status=biological role inferred;uniprot=O94653;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC31E1.06_0
+II	Liftoff	mRNA	303021	306433	.	+	.	ID=SPBC31E1.06.1;Parent=SPBC31E1.06;product=GTP binding protein Bms1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	303021	303122	.	+	.	ID=SPBC31E1.06.1:exon:1;Parent=SPBC31E1.06.1;product=GTP binding protein Bms1;extra_copy_number=0
+II	Liftoff	exon	303170	306433	.	+	.	ID=SPBC31E1.06.1:exon:2;Parent=SPBC31E1.06.1;product=GTP binding protein Bms1;extra_copy_number=0
+II	Liftoff	CDS	303021	303122	.	+	0	ID=SPBC31E1.06.1:CDS:1;Parent=SPBC31E1.06.1;product=GTP binding protein Bms1;extra_copy_number=0
+II	Liftoff	CDS	303170	306433	.	+	0	ID=SPBC31E1.06.1:CDS:2;Parent=SPBC31E1.06.1;product=GTP binding protein Bms1;extra_copy_number=0
+II	TBtools	gene	307082	307918	.	+	.	ID=SPBC800.02;Name=whi5;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC800.02_0
+II	GSAman	mRNA	307082	307918	.	+	.	ID=SPBC800.02.1;Parent=SPBC800.02;product=SBF complex transcription corepressor, Whi5;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+II	GSAman	exon	307082	307165	.	+	.	ID=SPBC800.02.1:exon:1;Parent=SPBC800.02.1;product=SBF complex transcription corepressor, Whi5;extra_copy_number=0
+II	GSAman	exon	307286	307918	.	+	.	ID=SPBC800.02.1:exon:2;Parent=SPBC800.02.1;product=SBF complex transcription corepressor, Whi5;extra_copy_number=0
+II	GSAman	CDS	307082	307165	.	+	0	ID=SPBC800.02.1:CDS:1;Parent=SPBC800.02.1;product=SBF complex transcription corepressor, Whi5;extra_copy_number=0
+II	GSAman	CDS	307286	307918	.	+	0	ID=SPBC800.02.1:CDS:2;Parent=SPBC800.02.1;product=SBF complex transcription corepressor, Whi5;extra_copy_number=0
+II	Liftoff	gene	308756	310819	.	+	.	ID=SPBC800.03;Name=clr3;characterisation_status=biological role published;uniprot=P56523;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC800.03_0
+II	Liftoff	mRNA	308756	310819	.	+	.	ID=SPBC800.03.1;Parent=SPBC800.03;product=SHREC complex histone deacetylase (class II) subunit, Clr3;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	308756	310819	.	+	.	ID=SPBC800.03.1:exon:1;Parent=SPBC800.03.1;product=SHREC complex histone deacetylase (class II) subunit, Clr3;extra_copy_number=0
+II	Liftoff	CDS	308756	310819	.	+	0	ID=SPBC800.03.1:CDS:1;Parent=SPBC800.03.1;product=SHREC complex histone deacetylase (class II) subunit, Clr3;extra_copy_number=0
+II	Liftoff	gene	313511	313895	.	-	.	ID=SPBC800.04c;Name=rpl4301;characterisation_status=biological role published;uniprot=Q9HGL8;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC800.04c_0
+II	Liftoff	mRNA	313511	313895	.	-	.	ID=SPBC800.04c.1;Parent=SPBC800.04c;product=60S ribosomal protein L37a;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	313511	313638	.	-	.	ID=SPBC800.04c.1:exon:2;Parent=SPBC800.04c.1;product=60S ribosomal protein L37a;extra_copy_number=0
+II	Liftoff	exon	313739	313895	.	-	.	ID=SPBC800.04c.1:exon:1;Parent=SPBC800.04c.1;product=60S ribosomal protein L37a;extra_copy_number=0
+II	Liftoff	CDS	313511	313638	.	-	2	ID=SPBC800.04c.1:CDS:2;Parent=SPBC800.04c.1;product=60S ribosomal protein L37a;extra_copy_number=0
+II	Liftoff	CDS	313739	313895	.	-	0	ID=SPBC800.04c.1:CDS:1;Parent=SPBC800.04c.1;product=60S ribosomal protein L37a;extra_copy_number=0
+II	Liftoff	gene	314659	316008	.	-	.	ID=SPBC800.05c;Name=atb2;characterisation_status=biological role published;uniprot=P04689;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC800.05c_0
+II	Liftoff	mRNA	314659	316008	.	-	.	ID=SPBC800.05c.1;Parent=SPBC800.05c;product=tubulin alpha 2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	314659	316008	.	-	.	ID=SPBC800.05c.1:exon:1;Parent=SPBC800.05c.1;product=tubulin alpha 2;extra_copy_number=0
+II	Liftoff	CDS	314659	316008	.	-	0	ID=SPBC800.05c.1:CDS:1;Parent=SPBC800.05c.1;product=tubulin alpha 2;extra_copy_number=0

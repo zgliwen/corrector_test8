@@ -1,0 +1,18 @@
+I	Manual	gene	5597927	5598429	.	-	.	ID=SPA2025.10;so_term_name=pseudogene
+I	Manual	exon	5597927	5598429	.	-	.	ID=SPA2025.10.1:exon:1;Parent=SPA2025.10.1;product=DNA helicase in rearranged telomeric region,truncated
+I	Manual	CDS	5597927	5598429	.	-	0	ID=SPA2025.10.1:CDS:1;Parent=SPA2025.10.1;product=DNA helicase in rearranged telomeric region,truncated
+I	Liftoff	gene	5600285	5600656	.	-	.	ID=SPAC750.07c;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;uniprot=Q9P3E4;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC750.07c_0
+I	Liftoff	mRNA	5600285	5600656	.	-	.	ID=SPAC750.07c.1;Parent=SPAC750.07c;product=Schizosaccharomyces pombe specific protein, GPI anchored;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+I	Liftoff	exon	5600285	5600656	.	-	.	ID=SPAC750.07c.1:exon:1;Parent=SPAC750.07c.1;product=Schizosaccharomyces pombe specific protein, GPI anchored;extra_copy_number=0
+I	Liftoff	CDS	5600285	5600656	.	-	0	ID=SPAC750.07c.1:CDS:1;Parent=SPAC750.07c.1;product=Schizosaccharomyces pombe specific protein, GPI anchored;extra_copy_number=0
+I	TBtools	gene	5603539	5605236	.	-	.	ID=SPAC750.08c;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPAC750.08c_0
+I	GSAman	mRNA	5603539	5605236	.	-	.	ID=SPAC750.08c.1;Parent=SPAC750.08c;product=NAD-dependent malic enzyme;extra_copy_number=0;matches_ref_protein=True;valid_ORF=False;missing_start_codon=True
+I	GSAman	exon	5603539	5605236	.	-	.	ID=SPAC750.08c.1:exon:1;Parent=SPAC750.08c.1;product=NAD-dependent malic enzyme;extra_copy_number=0
+I	GSAman	CDS	5603539	5605236	.	-	0	ID=SPAC750.08c.1:CDS:1;Parent=SPAC750.08c.1;product=NAD-dependent malic enzyme;extra_copy_number=0
+I	Liftoff	gene	5606483	5607114	.	+	.	ID=SPA2025.11;so_term_name=pseudogene;coverage=1.0;sequence_ID=0.998;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPA2025.11_0
+I	Liftoff	exon	5606483	5607114	.	+	.	ID=SPA2025.11.1:exon:1;Parent=SPA2025.11.1;product=pseudogene malic acid transport protein;extra_copy_number=0
+I	Liftoff	CDS	5606483	5607114	.	+	0	ID=SPA2025.11.1:CDS:1;Parent=SPA2025.11.1;product=pseudogene malic acid transport protein;extra_copy_number=0
+I	Liftoff	gene	5607152	5612929	.	+	.	ID=SPA2025.12;Name=tlh3;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=0.996;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPA2025.12_0
+I	Liftoff	mRNA	5607152	5612929	.	+	.	ID=SPA2025.12.1;Parent=SPA2025.12;product=RecQ type DNA helicase Tlh1;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	5607152	5612929	.	+	.	ID=SPA2025.12.1:exon:1;Parent=SPA2025.12.1;product=RecQ type DNA helicase Tlh1;extra_copy_number=0
+I	Liftoff	CDS	5607152	5612929	.	+	0	ID=SPA2025.12.1:CDS:1;Parent=SPA2025.12.1;product=RecQ type DNA helicase Tlh1;extra_copy_number=0

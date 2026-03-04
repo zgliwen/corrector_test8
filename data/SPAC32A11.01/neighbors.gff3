@@ -1,0 +1,28 @@
+I	Liftoff	gene	2455210	2456350	.	+	.	ID=SPAC6B12.16;Name=meu26;characterisation_status=conserved unknown;uniprot=O14220;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC6B12.16_0
+I	Liftoff	mRNA	2455210	2456350	.	+	.	ID=SPAC6B12.16.1;Parent=SPAC6B12.16;product=DUF4451 family conserved fungal protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=meu26
+I	Liftoff	exon	2455210	2456155	.	+	.	ID=SPAC6B12.16.1:exon:1;Parent=SPAC6B12.16.1;product=DUF4451 family conserved fungal protein;extra_copy_number=0;Name=meu26
+I	Liftoff	exon	2456262	2456350	.	+	.	ID=SPAC6B12.16.1:exon:2;Parent=SPAC6B12.16.1;product=DUF4451 family conserved fungal protein;extra_copy_number=0;Name=meu26
+I	Liftoff	CDS	2455210	2456155	.	+	0	ID=SPAC6B12.16.1:CDS:1;Parent=SPAC6B12.16.1;product=DUF4451 family conserved fungal protein;extra_copy_number=0;Name=meu26
+I	Liftoff	CDS	2456262	2456350	.	+	2	ID=SPAC6B12.16.1:CDS:2;Parent=SPAC6B12.16.1;product=DUF4451 family conserved fungal protein;extra_copy_number=0;Name=meu26
+I	Liftoff	gene	2456507	2457552	.	-	.	ID=SPAC32A11.04c;Name=tif212;characterisation_status=biological role inferred;uniprot=P56329;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC32A11.04c_0
+I	Liftoff	mRNA	2456507	2457552	.	-	.	ID=SPAC32A11.04c.1;Parent=SPAC32A11.04c;product=translation initiation factor eIF2 beta subunit;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=tif212
+I	Liftoff	exon	2456507	2457442	.	-	.	ID=SPAC32A11.04c.1:exon:2;Parent=SPAC32A11.04c.1;product=translation initiation factor eIF2 beta subunit;extra_copy_number=0;Name=tif212
+I	Liftoff	exon	2457523	2457552	.	-	.	ID=SPAC32A11.04c.1:exon:1;Parent=SPAC32A11.04c.1;product=translation initiation factor eIF2 beta subunit;extra_copy_number=0;Name=tif212
+I	Liftoff	CDS	2456507	2457442	.	-	0	ID=SPAC32A11.04c.1:CDS:2;Parent=SPAC32A11.04c.1;product=translation initiation factor eIF2 beta subunit;extra_copy_number=0;Name=tif212
+I	Liftoff	CDS	2457523	2457552	.	-	0	ID=SPAC32A11.04c.1:CDS:1;Parent=SPAC32A11.04c.1;product=translation initiation factor eIF2 beta subunit;extra_copy_number=0;Name=tif212
+I	TBtools	gene	2457849	2460106	.	+	.	ID=SPAC32A11.01;Name=mug8;characterisation_status=conserved unknown;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC32A11.01_0
+I	GSAman	mRNA	2457849	2460106	.	+	.	ID=SPAC32A11.01.1;Parent=SPAC32A11.01;product=DUF1708 (GAP) family conserved fungal protein, cell division site;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=mug8
+I	GSAman	exon	2457849	2457933	.	+	.	ID=SPAC32A11.01.1:exon:1;Parent=SPAC32A11.01.1;product=DUF1708 (GAP) family conserved fungal protein, cell division site;extra_copy_number=0;Name=mug8
+I	GSAman	exon	2457994	2458489	.	+	.	ID=SPAC32A11.01.1:exon:2;Parent=SPAC32A11.01.1;product=DUF1708 (GAP) family conserved fungal protein, cell division site;extra_copy_number=0;Name=mug8
+I	GSAman	exon	2458573	2460106	.	+	.	ID=SPAC32A11.01.1:exon:3;Parent=SPAC32A11.01.1;product=DUF1708 (GAP) family conserved fungal protein, cell division site;extra_copy_number=0;Name=mug8
+I	GSAman	CDS	2457849	2457933	.	+	0	ID=SPAC32A11.01.1:CDS:1;Parent=SPAC32A11.01.1;product=DUF1708 (GAP) family conserved fungal protein, cell division site;extra_copy_number=0;Name=mug8
+I	GSAman	CDS	2457994	2458489	.	+	2	ID=SPAC32A11.01.1:CDS:2;Parent=SPAC32A11.01.1;product=DUF1708 (GAP) family conserved fungal protein, cell division site;extra_copy_number=0;Name=mug8
+I	GSAman	CDS	2458573	2460106	.	+	1	ID=SPAC32A11.01.1:CDS:3;Parent=SPAC32A11.01.1;product=DUF1708 (GAP) family conserved fungal protein, cell division site;extra_copy_number=0;Name=mug8
+I	Liftoff	gene	2460469	2463024	.	-	.	ID=SPAC32A11.02c;characterisation_status=conserved unknown;uniprot=Q10327;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC32A11.02c_0;Name=SPAC32A11.02c
+I	Liftoff	mRNA	2460469	2463024	.	-	.	ID=SPAC32A11.02c.1;Parent=SPAC32A11.02c;product=DUF4449 family conserved fungal protein, involved in cell-cell communication in N. crassa, and negative regulation of mating in C. neoformans;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPAC32A11.02c
+I	Liftoff	exon	2460469	2463024	.	-	.	ID=SPAC32A11.02c.1:exon:1;Parent=SPAC32A11.02c.1;product=DUF4449 family conserved fungal protein, involved in cell-cell communication in N. crassa, and negative regulation of mating in C. neoformans;extra_copy_number=0;Name=SPAC32A11.02c
+I	Liftoff	CDS	2460469	2463024	.	-	0	ID=SPAC32A11.02c.1:CDS:1;Parent=SPAC32A11.02c.1;product=DUF4449 family conserved fungal protein, involved in cell-cell communication in N. crassa, and negative regulation of mating in C. neoformans;extra_copy_number=0;Name=SPAC32A11.02c
+I	Liftoff	gene	2465240	2468068	.	-	.	ID=SPAC32A11.03c;Name=phx1;characterisation_status=biological role published;uniprot=Q10328;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC32A11.03c_0
+I	Liftoff	mRNA	2465240	2468068	.	-	.	ID=SPAC32A11.03c.1;Parent=SPAC32A11.03c;product=DNA-binding transcription factor, stationary phase-specific Phx1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=phx1
+I	Liftoff	exon	2465240	2468068	.	-	.	ID=SPAC32A11.03c.1:exon:1;Parent=SPAC32A11.03c.1;product=DNA-binding transcription factor, stationary phase-specific Phx1;extra_copy_number=0;Name=phx1
+I	Liftoff	CDS	2465240	2468068	.	-	0	ID=SPAC32A11.03c.1:CDS:1;Parent=SPAC32A11.03c.1;product=DNA-binding transcription factor, stationary phase-specific Phx1;extra_copy_number=0;Name=phx1

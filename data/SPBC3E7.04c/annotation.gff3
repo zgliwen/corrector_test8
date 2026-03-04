@@ -1,0 +1,34 @@
+II	Liftoff	gene	2760557	2760988	.	-	.	ID=SPBC3E7.02c;Name=hsp16;characterisation_status=biological role published;uniprot=O14368;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC3E7.02c_0
+II	Liftoff	mRNA	2760557	2760988	.	-	.	ID=SPBC3E7.02c.1;Parent=SPBC3E7.02c;product=heat shock protein Hsp16;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2760557	2760988	.	-	.	ID=SPBC3E7.02c.1:exon:1;Parent=SPBC3E7.02c.1;product=heat shock protein Hsp16;extra_copy_number=0
+II	Liftoff	CDS	2760557	2760988	.	-	0	ID=SPBC3E7.02c.1:CDS:1;Parent=SPBC3E7.02c.1;product=heat shock protein Hsp16;extra_copy_number=0
+II	Liftoff	gene	2761863	2762045	.	+	.	ID=SPBC3E7.17;characterisation_status=dubious;uniprot=G2TRQ5;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC3E7.17_0
+II	Liftoff	mRNA	2761863	2762045	.	+	.	ID=SPBC3E7.17.1;Parent=SPBC3E7.17;product=dubious;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2761863	2762045	.	+	.	ID=SPBC3E7.17.1:exon:1;Parent=SPBC3E7.17.1;product=dubious;extra_copy_number=0
+II	Liftoff	CDS	2761863	2762045	.	+	0	ID=SPBC3E7.17.1:CDS:1;Parent=SPBC3E7.17.1;product=dubious;extra_copy_number=0
+II	TBtools	gene	2762730	2764719	.	-	.	ID=SPBC3E7.04c;Name=ric8;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC3E7.04c_0
+II	GSAman	mRNA	2762730	2764719	.	-	.	ID=SPBC3E7.04c.1;Parent=SPBC3E7.04c;product=synembryn family GEF, Ric8;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+II	GSAman	exon	2762730	2762826	.	-	.	ID=SPBC3E7.04c.1:exon:6;Parent=SPBC3E7.04c.1;product=synembryn family GEF, Ric8;extra_copy_number=0
+II	GSAman	exon	2762905	2763642	.	-	.	ID=SPBC3E7.04c.1:exon:5;Parent=SPBC3E7.04c.1;product=synembryn family GEF, Ric8;extra_copy_number=0
+II	GSAman	exon	2763705	2763841	.	-	.	ID=SPBC3E7.04c.1:exon:4;Parent=SPBC3E7.04c.1;product=synembryn family GEF, Ric8;extra_copy_number=0
+II	GSAman	exon	2763895	2764008	.	-	.	ID=SPBC3E7.04c.1:exon:3;Parent=SPBC3E7.04c.1;product=synembryn family GEF, Ric8;extra_copy_number=0
+II	GSAman	exon	2764142	2764303	.	-	.	ID=SPBC3E7.04c.1:exon:2;Parent=SPBC3E7.04c.1;product=synembryn family GEF, Ric8;extra_copy_number=0
+II	GSAman	exon	2764543	2764719	.	-	.	ID=SPBC3E7.04c.1:exon:1;Parent=SPBC3E7.04c.1;product=synembryn family GEF, Ric8;extra_copy_number=0
+II	GSAman	CDS	2762730	2762826	.	-	1	ID=SPBC3E7.04c.1:CDS:6;Parent=SPBC3E7.04c.1;product=synembryn family GEF, Ric8;extra_copy_number=0
+II	GSAman	CDS	2762905	2763642	.	-	1	ID=SPBC3E7.04c.1:CDS:5;Parent=SPBC3E7.04c.1;product=synembryn family GEF, Ric8;extra_copy_number=0
+II	GSAman	CDS	2763705	2763841	.	-	0	ID=SPBC3E7.04c.1:CDS:4;Parent=SPBC3E7.04c.1;product=synembryn family GEF, Ric8;extra_copy_number=0
+II	GSAman	CDS	2763895	2764008	.	-	0	ID=SPBC3E7.04c.1:CDS:3;Parent=SPBC3E7.04c.1;product=synembryn family GEF, Ric8;extra_copy_number=0
+II	GSAman	CDS	2764142	2764303	.	-	0	ID=SPBC3E7.04c.1:CDS:2;Parent=SPBC3E7.04c.1;product=synembryn family GEF, Ric8;extra_copy_number=0
+II	GSAman	CDS	2764543	2764719	.	-	0	ID=SPBC3E7.04c.1:CDS:1;Parent=SPBC3E7.04c.1;product=synembryn family GEF, Ric8;extra_copy_number=0
+II	Liftoff	gene	2765733	2767462	.	-	.	ID=SPBC3E7.05c;Name=mic60;characterisation_status=biological role published;uniprot=O59725;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC3E7.05c_0
+II	Liftoff	mRNA	2765733	2767462	.	-	.	ID=SPBC3E7.05c.1;Parent=SPBC3E7.05c;product=MICOS complex subunit Mic60;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2765733	2765789	.	-	.	ID=SPBC3E7.05c.1:exon:3;Parent=SPBC3E7.05c.1;product=MICOS complex subunit Mic60;extra_copy_number=0
+II	Liftoff	exon	2765828	2767360	.	-	.	ID=SPBC3E7.05c.1:exon:2;Parent=SPBC3E7.05c.1;product=MICOS complex subunit Mic60;extra_copy_number=0
+II	Liftoff	exon	2767400	2767462	.	-	.	ID=SPBC3E7.05c.1:exon:1;Parent=SPBC3E7.05c.1;product=MICOS complex subunit Mic60;extra_copy_number=0
+II	Liftoff	CDS	2765733	2765789	.	-	0	ID=SPBC3E7.05c.1:CDS:3;Parent=SPBC3E7.05c.1;product=MICOS complex subunit Mic60;extra_copy_number=0
+II	Liftoff	CDS	2765828	2767360	.	-	0	ID=SPBC3E7.05c.1:CDS:2;Parent=SPBC3E7.05c.1;product=MICOS complex subunit Mic60;extra_copy_number=0
+II	Liftoff	CDS	2767400	2767462	.	-	0	ID=SPBC3E7.05c.1:CDS:1;Parent=SPBC3E7.05c.1;product=MICOS complex subunit Mic60;extra_copy_number=0
+II	Liftoff	gene	2768274	2770007	.	-	.	ID=SPBC3E7.06c;Name=fnx2;characterisation_status=biological role published;uniprot=O59726;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC3E7.06c_0
+II	Liftoff	mRNA	2768274	2770007	.	-	.	ID=SPBC3E7.06c.1;Parent=SPBC3E7.06c;product=vacuolar amino acid transmembrane transporter Fnx2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	2768274	2770007	.	-	.	ID=SPBC3E7.06c.1:exon:1;Parent=SPBC3E7.06c.1;product=vacuolar amino acid transmembrane transporter Fnx2;extra_copy_number=0
+II	Liftoff	CDS	2768274	2770007	.	-	0	ID=SPBC3E7.06c.1:CDS:1;Parent=SPBC3E7.06c.1;product=vacuolar amino acid transmembrane transporter Fnx2;extra_copy_number=0

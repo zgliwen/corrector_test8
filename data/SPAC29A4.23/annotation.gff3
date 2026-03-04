@@ -1,0 +1,33 @@
+I	Liftoff	gene	5153758	5155749	.	+	.	ID=SPAC29A4.08c;Name=prp19;characterisation_status=biological role published;uniprot=O14011;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC29A4.08c_0
+I	Liftoff	mRNA	5153758	5155749	.	+	.	ID=SPAC29A4.08c.1;Parent=SPAC29A4.08c;product=Prp19 complex subunit, ubiquitin-protein ligase E4 Prp19;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	5154446	5155749	.	+	.	ID=SPAC29A4.08c.1:exon:3;Parent=SPAC29A4.08c.1;product=Prp19 complex subunit, ubiquitin-protein ligase E4 Prp19;extra_copy_number=0
+I	Liftoff	CDS	5154446	5155749	.	+	2	ID=SPAC29A4.08c.1:CDS:3;Parent=SPAC29A4.08c.1;product=Prp19 complex subunit, ubiquitin-protein ligase E4 Prp19;extra_copy_number=0
+I	Liftoff	gene	5155939	5156349	.	-	.	ID=SPAC29A4.07;Name=srb6;characterisation_status=biological role published;uniprot=O14010;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC29A4.07_0
+I	Liftoff	mRNA	5155939	5156349	.	-	.	ID=SPAC29A4.07.1;Parent=SPAC29A4.07;product=mediator complex subunit Med22;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	5155939	5156349	.	-	.	ID=SPAC29A4.07.1:exon:1;Parent=SPAC29A4.07.1;product=mediator complex subunit Med22;extra_copy_number=0
+I	Liftoff	CDS	5155939	5156349	.	-	0	ID=SPAC29A4.07.1:CDS:1;Parent=SPAC29A4.07.1;product=mediator complex subunit Med22;extra_copy_number=0
+I	Liftoff	gene	5156683	5157792	.	+	.	ID=SPAC29A4.06c;characterisation_status=biological role published;uniprot=O14009;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC29A4.06c_0
+I	Liftoff	mRNA	5156683	5157792	.	+	.	ID=SPAC29A4.06c.1;Parent=SPAC29A4.06c;product=splicing or surveillance protein, human NSRP1 ortholog;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	5156683	5156878	.	+	.	ID=SPAC29A4.06c.1:exon:1;Parent=SPAC29A4.06c.1;product=splicing or surveillance protein, human NSRP1 ortholog;extra_copy_number=0
+I	Liftoff	exon	5156921	5157792	.	+	.	ID=SPAC29A4.06c.1:exon:2;Parent=SPAC29A4.06c.1;product=splicing or surveillance protein, human NSRP1 ortholog;extra_copy_number=0
+I	Liftoff	CDS	5156683	5156878	.	+	0	ID=SPAC29A4.06c.1:CDS:1;Parent=SPAC29A4.06c.1;product=splicing or surveillance protein, human NSRP1 ortholog;extra_copy_number=0
+I	Liftoff	CDS	5156921	5157792	.	+	2	ID=SPAC29A4.06c.1:CDS:2;Parent=SPAC29A4.06c.1;product=splicing or surveillance protein, human NSRP1 ortholog;extra_copy_number=0
+I	Liftoff	gene	5158071	5158502	.	-	.	ID=SPAC29A4.05;Name=cam2;characterisation_status=biological role published;uniprot=O14008;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC29A4.05_0
+I	Liftoff	mRNA	5158071	5158502	.	-	.	ID=SPAC29A4.05.1;Parent=SPAC29A4.05;product=myosin I light chain Cam2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	5158071	5158502	.	-	.	ID=SPAC29A4.05.1:exon:1;Parent=SPAC29A4.05.1;product=myosin I light chain Cam2;extra_copy_number=0
+I	Liftoff	CDS	5158071	5158502	.	-	0	ID=SPAC29A4.05.1:CDS:1;Parent=SPAC29A4.05.1;product=myosin I light chain Cam2;extra_copy_number=0
+I	Liftoff	gene	5159546	5160007	.	+	.	ID=SPAC29A4.23;Name=tdk2;characterisation_status=Schizosaccharomyces specific protein, uncharacterized;so_term_name=pseudogene;coverage=1.0;sequence_ID=1.0;valid_ORFs=0;extra_copy_number=0;copy_num_ID=SPAC29A4.23_0
+I	Liftoff	exon	5159546	5160007	.	+	.	ID=SPAC29A4.23.1:exon:1;Parent=SPAC29A4.23.1;product=Schizosaccharomyces specific protein;extra_copy_number=0
+I	Liftoff	CDS	5159546	5160007	.	+	0	ID=SPAC29A4.23.1:CDS:1;Parent=SPAC29A4.23.1;product=Schizosaccharomyces specific protein;extra_copy_number=0
+I	Liftoff	gene	5160923	5162347	.	+	.	ID=SPAC29A4.04c;Name=cbf5;characterisation_status=biological role inferred;uniprot=O14007;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC29A4.04c_0
+I	Liftoff	mRNA	5160923	5162347	.	+	.	ID=SPAC29A4.04c.1;Parent=SPAC29A4.04c;product=pseudouridine synthase Cbf5;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	5160923	5162347	.	+	.	ID=SPAC29A4.04c.1:exon:1;Parent=SPAC29A4.04c.1;product=pseudouridine synthase Cbf5;extra_copy_number=0
+I	Liftoff	CDS	5160923	5162347	.	+	0	ID=SPAC29A4.04c.1:CDS:1;Parent=SPAC29A4.04c.1;product=pseudouridine synthase Cbf5;extra_copy_number=0
+I	Liftoff	gene	5162923	5163741	.	+	.	ID=SPAC29A4.03c;Name=mrps9;characterisation_status=biological role inferred;uniprot=A0AAN2H954;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=0.998;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC29A4.03c_0
+I	Liftoff	mRNA	5162923	5163741	.	+	.	ID=SPAC29A4.03c.1;Parent=SPAC29A4.03c;product=mitochondrial ribosomal protein subunit S9;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	5162923	5163741	.	+	.	ID=SPAC29A4.03c.1:exon:1;Parent=SPAC29A4.03c.1;product=mitochondrial ribosomal protein subunit S9;extra_copy_number=0
+I	Liftoff	CDS	5162923	5163741	.	+	0	ID=SPAC29A4.03c.1:CDS:1;Parent=SPAC29A4.03c.1;product=mitochondrial ribosomal protein subunit S9;extra_copy_number=0
+I	Liftoff	gene	5164335	5165857	.	+	.	ID=SPAC29A4.02c;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC29A4.02c_0
+I	Liftoff	mRNA	5164335	5165857	.	+	.	ID=SPAC29A4.02c.1;Parent=SPAC29A4.02c;product=translation elongation factor EF-1 gamma subunit;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	5164335	5164551	.	+	.	ID=SPAC29A4.02c.1:exon:1;Parent=SPAC29A4.02c.1;product=translation elongation factor EF-1 gamma subunit;extra_copy_number=0
+I	Liftoff	CDS	5164335	5164551	.	+	0	ID=SPAC29A4.02c.1:CDS:1;Parent=SPAC29A4.02c.1;product=translation elongation factor EF-1 gamma subunit;extra_copy_number=0

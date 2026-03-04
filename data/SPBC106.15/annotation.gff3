@@ -1,0 +1,46 @@
+II	Liftoff	gene	455100	456284	.	-	.	ID=SPBC106.12c;Name=tho4;characterisation_status=biological role inferred;uniprot=Q9URV0;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC106.12c_0
+II	Liftoff	mRNA	455100	456284	.	-	.	ID=SPBC106.12c.1;Parent=SPBC106.12c;product=THO complex subunit Tho4;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	455779	455845	.	-	.	ID=SPBC106.12c.1:exon:4;Parent=SPBC106.12c.1;product=THO complex subunit Tho4;extra_copy_number=0
+II	Liftoff	exon	455952	456076	.	-	.	ID=SPBC106.12c.1:exon:3;Parent=SPBC106.12c.1;product=THO complex subunit Tho4;extra_copy_number=0
+II	Liftoff	exon	456130	456198	.	-	.	ID=SPBC106.12c.1:exon:2;Parent=SPBC106.12c.1;product=THO complex subunit Tho4;extra_copy_number=0
+II	Liftoff	exon	456240	456284	.	-	.	ID=SPBC106.12c.1:exon:1;Parent=SPBC106.12c.1;product=THO complex subunit Tho4;extra_copy_number=0
+II	Liftoff	CDS	455779	455845	.	-	1	ID=SPBC106.12c.1:CDS:4;Parent=SPBC106.12c.1;product=THO complex subunit Tho4;extra_copy_number=0
+II	Liftoff	CDS	455952	456076	.	-	0	ID=SPBC106.12c.1:CDS:3;Parent=SPBC106.12c.1;product=THO complex subunit Tho4;extra_copy_number=0
+II	Liftoff	CDS	456130	456198	.	-	0	ID=SPBC106.12c.1:CDS:2;Parent=SPBC106.12c.1;product=THO complex subunit Tho4;extra_copy_number=0
+II	Liftoff	CDS	456240	456284	.	-	0	ID=SPBC106.12c.1:CDS:1;Parent=SPBC106.12c.1;product=THO complex subunit Tho4;extra_copy_number=0
+II	Liftoff	gene	456631	457957	.	+	.	ID=SPBC106.13;Name=gid9;characterisation_status=biological role inferred;uniprot=Q9URU9;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC106.13_0
+II	Liftoff	mRNA	456631	457957	.	+	.	ID=SPBC106.13.1;Parent=SPBC106.13;product=GID complex subunit Gid9;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	456631	456858	.	+	.	ID=SPBC106.13.1:exon:1;Parent=SPBC106.13.1;product=GID complex subunit Gid9;extra_copy_number=0
+II	Liftoff	exon	456921	457442	.	+	.	ID=SPBC106.13.1:exon:2;Parent=SPBC106.13.1;product=GID complex subunit Gid9;extra_copy_number=0
+II	Liftoff	exon	457493	457957	.	+	.	ID=SPBC106.13.1:exon:3;Parent=SPBC106.13.1;product=GID complex subunit Gid9;extra_copy_number=0
+II	Liftoff	CDS	456631	456858	.	+	0	ID=SPBC106.13.1:CDS:1;Parent=SPBC106.13.1;product=GID complex subunit Gid9;extra_copy_number=0
+II	Liftoff	CDS	456921	457442	.	+	0	ID=SPBC106.13.1:CDS:2;Parent=SPBC106.13.1;product=GID complex subunit Gid9;extra_copy_number=0
+II	Liftoff	CDS	457493	457957	.	+	0	ID=SPBC106.13.1:CDS:3;Parent=SPBC106.13.1;product=GID complex subunit Gid9;extra_copy_number=0
+II	Liftoff	gene	458197	460356	.	-	.	ID=SPBC106.14c;Name=sda1;characterisation_status=biological role inferred;uniprot=Q10342;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC106.14c_0
+II	Liftoff	mRNA	458197	460356	.	-	.	ID=SPBC106.14c.1;Parent=SPBC106.14c;product=SDA1 family protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	458197	460356	.	-	.	ID=SPBC106.14c.1:exon:1;Parent=SPBC106.14c.1;product=SDA1 family protein;extra_copy_number=0
+II	Liftoff	CDS	458197	460356	.	-	0	ID=SPBC106.14c.1:CDS:1;Parent=SPBC106.14c.1;product=SDA1 family protein;extra_copy_number=0
+II	TBtools	gene	460809	461612	.	+	.	ID=SPBC106.15;Name=idi1;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC106.15_0
+II	GSAman	mRNA	460809	461612	.	+	.	ID=SPBC106.15.1;Parent=SPBC106.15;product=isopentenyl-diphosphate delta-isomerase Idi1;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+II	GSAman	exon	460809	460926	.	+	.	ID=SPBC106.15.1:exon:1;Parent=SPBC106.15.1;product=isopentenyl-diphosphate delta-isomerase Idi1;extra_copy_number=0
+II	GSAman	exon	460991	461329	.	+	.	ID=SPBC106.15.1:exon:2;Parent=SPBC106.15.1;product=isopentenyl-diphosphate delta-isomerase Idi1;extra_copy_number=0
+II	GSAman	exon	461386	461612	.	+	.	ID=SPBC106.15.1:exon:3;Parent=SPBC106.15.1;product=isopentenyl-diphosphate delta-isomerase Idi1;extra_copy_number=0
+II	GSAman	CDS	460809	460926	.	+	0	ID=SPBC106.15.1:CDS:1;Parent=SPBC106.15.1;product=isopentenyl-diphosphate delta-isomerase Idi1;extra_copy_number=0
+II	GSAman	CDS	460991	461329	.	+	2	ID=SPBC106.15.1:CDS:2;Parent=SPBC106.15.1;product=isopentenyl-diphosphate delta-isomerase Idi1;extra_copy_number=0
+II	GSAman	CDS	461386	461612	.	+	2	ID=SPBC106.15.1:CDS:3;Parent=SPBC106.15.1;product=isopentenyl-diphosphate delta-isomerase Idi1;extra_copy_number=0
+II	Liftoff	gene	463431	464388	.	+	.	ID=SPBC106.16;Name=pre6;characterisation_status=biological role published;uniprot=Q10329;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC106.16_0
+II	Liftoff	mRNA	463431	464388	.	+	.	ID=SPBC106.16.1;Parent=SPBC106.16;product=20S proteasome complex subunit alpha 4 Pre6;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	463431	463529	.	+	.	ID=SPBC106.16.1:exon:1;Parent=SPBC106.16.1;product=20S proteasome complex subunit alpha 4 Pre6;extra_copy_number=0
+II	Liftoff	exon	463590	463963	.	+	.	ID=SPBC106.16.1:exon:2;Parent=SPBC106.16.1;product=20S proteasome complex subunit alpha 4 Pre6;extra_copy_number=0
+II	Liftoff	exon	464082	464388	.	+	.	ID=SPBC106.16.1:exon:3;Parent=SPBC106.16.1;product=20S proteasome complex subunit alpha 4 Pre6;extra_copy_number=0
+II	Liftoff	CDS	463431	463529	.	+	0	ID=SPBC106.16.1:CDS:1;Parent=SPBC106.16.1;product=20S proteasome complex subunit alpha 4 Pre6;extra_copy_number=0
+II	Liftoff	CDS	463590	463963	.	+	0	ID=SPBC106.16.1:CDS:2;Parent=SPBC106.16.1;product=20S proteasome complex subunit alpha 4 Pre6;extra_copy_number=0
+II	Liftoff	CDS	464082	464388	.	+	1	ID=SPBC106.16.1:CDS:3;Parent=SPBC106.16.1;product=20S proteasome complex subunit alpha 4 Pre6;extra_copy_number=0
+II	Liftoff	gene	465055	466569	.	-	.	ID=SPBC106.17c;Name=cys2;characterisation_status=biological role published;uniprot=Q10341;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC106.17c_0
+II	Liftoff	mRNA	465055	466569	.	-	.	ID=SPBC106.17c.1;Parent=SPBC106.17c;product=serine O-acetyltransferase/serine O-succinyltransferase Cys2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	465055	466569	.	-	.	ID=SPBC106.17c.1:exon:1;Parent=SPBC106.17c.1;product=serine O-acetyltransferase/serine O-succinyltransferase Cys2;extra_copy_number=0
+II	Liftoff	CDS	465055	466569	.	-	0	ID=SPBC106.17c.1:CDS:1;Parent=SPBC106.17c.1;product=serine O-acetyltransferase/serine O-succinyltransferase Cys2;extra_copy_number=0
+II	Liftoff	gene	467491	468156	.	+	.	ID=SPBC106.18;Name=rpl2501;characterisation_status=biological role published;uniprot=Q10330;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC106.18_0
+II	Liftoff	mRNA	467491	468156	.	+	.	ID=SPBC106.18.1;Parent=SPBC106.18;product=60S ribosomal protein L25;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	467491	467588	.	+	.	ID=SPBC106.18.1:exon:1;Parent=SPBC106.18.1;product=60S ribosomal protein L25;extra_copy_number=0
+II	Liftoff	CDS	467491	467588	.	+	0	ID=SPBC106.18.1:CDS:1;Parent=SPBC106.18.1;product=60S ribosomal protein L25;extra_copy_number=0

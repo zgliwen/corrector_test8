@@ -1,0 +1,40 @@
+II	Liftoff	gene	3461886	3462501	.	+	.	ID=SPBC11C11.07;Name=rpl1801;characterisation_status=biological role published;uniprot=Q10192;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC11C11.07_0
+II	Liftoff	mRNA	3461886	3462501	.	+	.	ID=SPBC11C11.07.1;Parent=SPBC11C11.07;product=60S ribosomal protein L18;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3461941	3462501	.	+	.	ID=SPBC11C11.07.1:exon:2;Parent=SPBC11C11.07.1;product=60S ribosomal protein L18;extra_copy_number=0
+II	Liftoff	CDS	3461941	3462501	.	+	0	ID=SPBC11C11.07.1:CDS:2;Parent=SPBC11C11.07.1;product=60S ribosomal protein L18;extra_copy_number=0
+II	Liftoff	gene	3462953	3463875	.	+	.	ID=SPBC11C11.08;Name=srp1;characterisation_status=biological role published;uniprot=Q10193;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC11C11.08_0
+II	Liftoff	mRNA	3462953	3463875	.	+	.	ID=SPBC11C11.08.1;Parent=SPBC11C11.08;product=SR family protein, human SRFS2 ortholog Srp1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3462953	3463038	.	+	.	ID=SPBC11C11.08.1:exon:1;Parent=SPBC11C11.08.1;product=SR family protein, human SRFS2 ortholog Srp1;extra_copy_number=0
+II	Liftoff	exon	3463085	3463141	.	+	.	ID=SPBC11C11.08.1:exon:2;Parent=SPBC11C11.08.1;product=SR family protein, human SRFS2 ortholog Srp1;extra_copy_number=0
+II	Liftoff	exon	3463191	3463875	.	+	.	ID=SPBC11C11.08.1:exon:3;Parent=SPBC11C11.08.1;product=SR family protein, human SRFS2 ortholog Srp1;extra_copy_number=0
+II	Liftoff	CDS	3462953	3463038	.	+	0	ID=SPBC11C11.08.1:CDS:1;Parent=SPBC11C11.08.1;product=SR family protein, human SRFS2 ortholog Srp1;extra_copy_number=0
+II	Liftoff	CDS	3463085	3463141	.	+	1	ID=SPBC11C11.08.1:CDS:2;Parent=SPBC11C11.08.1;product=SR family protein, human SRFS2 ortholog Srp1;extra_copy_number=0
+II	Liftoff	CDS	3463191	3463875	.	+	1	ID=SPBC11C11.08.1:CDS:3;Parent=SPBC11C11.08.1;product=SR family protein, human SRFS2 ortholog Srp1;extra_copy_number=0
+II	Liftoff	gene	3464815	3465699	.	-	.	ID=SPBC11C11.09c;Name=rpl502;characterisation_status=biological role published;uniprot=O74306;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC11C11.09c_0
+II	Liftoff	mRNA	3464815	3465699	.	-	.	ID=SPBC11C11.09c.1;Parent=SPBC11C11.09c;product=60S ribosomal protein L5;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3464815	3465699	.	-	.	ID=SPBC11C11.09c.1:exon:1;Parent=SPBC11C11.09c.1;product=60S ribosomal protein L5;extra_copy_number=0
+II	Liftoff	CDS	3464815	3465699	.	-	0	ID=SPBC11C11.09c.1:CDS:1;Parent=SPBC11C11.09c.1;product=60S ribosomal protein L5;extra_copy_number=0
+II	Liftoff	gene	3465900	3467085	.	+	.	ID=SPBC11C11.10;Name=pus4;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC11C11.10_0
+II	Liftoff	mRNA	3465900	3467085	.	+	.	ID=SPBC11C11.10.1;Parent=SPBC11C11.10;product=tRNA pseudouridine(55) synthase Pus4;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3465900	3465963	.	+	.	ID=SPBC11C11.10.1:exon:1;Parent=SPBC11C11.10.1;product=tRNA pseudouridine(55) synthase Pus4;extra_copy_number=0
+II	Liftoff	exon	3466067	3467085	.	+	.	ID=SPBC11C11.10.1:exon:2;Parent=SPBC11C11.10.1;product=tRNA pseudouridine(55) synthase Pus4;extra_copy_number=0
+II	Liftoff	CDS	3465900	3465963	.	+	0	ID=SPBC11C11.10.1:CDS:1;Parent=SPBC11C11.10.1;product=tRNA pseudouridine(55) synthase Pus4;extra_copy_number=0
+II	Liftoff	CDS	3466067	3467085	.	+	2	ID=SPBC11C11.10.1:CDS:2;Parent=SPBC11C11.10.1;product=tRNA pseudouridine(55) synthase Pus4;extra_copy_number=0
+II	Liftoff	gene	3467240	3469289	.	-	.	ID=SPBC11C11.11c;Name=irc3;characterisation_status=biological role inferred;uniprot=Q1MTR1;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC11C11.11c_0
+II	Liftoff	mRNA	3467240	3469289	.	-	.	ID=SPBC11C11.11c.1;Parent=SPBC11C11.11c;product=mitochondrial DNA branch migration helicase Irc3;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3467240	3468273	.	-	.	ID=SPBC11C11.11c.1:exon:6;Parent=SPBC11C11.11c.1;product=mitochondrial DNA branch migration helicase Irc3;extra_copy_number=0
+II	Liftoff	exon	3468315	3468466	.	-	.	ID=SPBC11C11.11c.1:exon:5;Parent=SPBC11C11.11c.1;product=mitochondrial DNA branch migration helicase Irc3;extra_copy_number=0
+II	Liftoff	exon	3468515	3468544	.	-	.	ID=SPBC11C11.11c.1:exon:4;Parent=SPBC11C11.11c.1;product=mitochondrial DNA branch migration helicase Irc3;extra_copy_number=0
+II	Liftoff	exon	3468584	3468876	.	-	.	ID=SPBC11C11.11c.1:exon:3;Parent=SPBC11C11.11c.1;product=mitochondrial DNA branch migration helicase Irc3;extra_copy_number=0
+II	Liftoff	exon	3468934	3469065	.	-	.	ID=SPBC11C11.11c.1:exon:2;Parent=SPBC11C11.11c.1;product=mitochondrial DNA branch migration helicase Irc3;extra_copy_number=0
+II	Liftoff	exon	3469110	3469289	.	-	.	ID=SPBC11C11.11c.1:exon:1;Parent=SPBC11C11.11c.1;product=mitochondrial DNA branch migration helicase Irc3;extra_copy_number=0
+II	Liftoff	CDS	3467240	3468273	.	-	2	ID=SPBC11C11.11c.1:CDS:6;Parent=SPBC11C11.11c.1;product=mitochondrial DNA branch migration helicase Irc3;extra_copy_number=0
+II	Liftoff	CDS	3468315	3468466	.	-	1	ID=SPBC11C11.11c.1:CDS:5;Parent=SPBC11C11.11c.1;product=mitochondrial DNA branch migration helicase Irc3;extra_copy_number=0
+II	Liftoff	CDS	3468515	3468544	.	-	1	ID=SPBC11C11.11c.1:CDS:4;Parent=SPBC11C11.11c.1;product=mitochondrial DNA branch migration helicase Irc3;extra_copy_number=0
+II	Liftoff	CDS	3468584	3468876	.	-	0	ID=SPBC11C11.11c.1:CDS:3;Parent=SPBC11C11.11c.1;product=mitochondrial DNA branch migration helicase Irc3;extra_copy_number=0
+II	Liftoff	CDS	3468934	3469065	.	-	0	ID=SPBC11C11.11c.1:CDS:2;Parent=SPBC11C11.11c.1;product=mitochondrial DNA branch migration helicase Irc3;extra_copy_number=0
+II	Liftoff	CDS	3469110	3469289	.	-	0	ID=SPBC11C11.11c.1:CDS:1;Parent=SPBC11C11.11c.1;product=mitochondrial DNA branch migration helicase Irc3;extra_copy_number=0
+II	Liftoff	gene	3469647	3472253	.	-	.	ID=SPBC3B8.11;Name=rrn6;characterisation_status=biological role inferred;uniprot=O59719;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC3B8.11_0
+II	Liftoff	mRNA	3469647	3472253	.	-	.	ID=SPBC3B8.11.1;Parent=SPBC3B8.11;product=RNA polymerase I general transcription initiation factor subunit Rrn6;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+II	Liftoff	exon	3469647	3472253	.	-	.	ID=SPBC3B8.11.1:exon:1;Parent=SPBC3B8.11.1;product=RNA polymerase I general transcription initiation factor subunit Rrn6;extra_copy_number=0
+II	Liftoff	CDS	3469647	3472253	.	-	0	ID=SPBC3B8.11.1:CDS:1;Parent=SPBC3B8.11.1;product=RNA polymerase I general transcription initiation factor subunit Rrn6;extra_copy_number=0

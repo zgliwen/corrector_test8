@@ -1,0 +1,26 @@
+II	Liftoff	gene	3160637	3161548	.	+	.	ID=SPBC30D10.18c;Name=rpl102;characterisation_status=biological role published;uniprot=O14363;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC30D10.18c_0
+II	Liftoff	mRNA	3160637	3161548	.	+	.	ID=SPBC30D10.18c.1;Parent=SPBC30D10.18c;product=60S ribosomal protein L10a;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=rpl102
+II	Liftoff	exon	3160637	3161024	.	+	.	ID=SPBC30D10.18c.1:exon:1;Parent=SPBC30D10.18c.1;product=60S ribosomal protein L10a;extra_copy_number=0;Name=rpl102
+II	Liftoff	exon	3161286	3161548	.	+	.	ID=SPBC30D10.18c.1:exon:2;Parent=SPBC30D10.18c.1;product=60S ribosomal protein L10a;extra_copy_number=0;Name=rpl102
+II	Liftoff	CDS	3160637	3161024	.	+	0	ID=SPBC30D10.18c.1:CDS:1;Parent=SPBC30D10.18c.1;product=60S ribosomal protein L10a;extra_copy_number=0;Name=rpl102
+II	Liftoff	CDS	3161286	3161548	.	+	2	ID=SPBC30D10.18c.1:CDS:2;Parent=SPBC30D10.18c.1;product=60S ribosomal protein L10a;extra_copy_number=0;Name=rpl102
+II	Liftoff	gene	3162380	3163894	.	+	.	ID=SPBC30D10.17c;Name=smi1;characterisation_status=biological role published;uniprot=O14362;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC30D10.17c_0
+II	Liftoff	mRNA	3162380	3163894	.	+	.	ID=SPBC30D10.17c.1;Parent=SPBC30D10.17c;product=beta-glucan synthase adaptor protein Smi1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=smi1
+II	Liftoff	exon	3162380	3163894	.	+	.	ID=SPBC30D10.17c.1:exon:1;Parent=SPBC30D10.17c.1;product=beta-glucan synthase adaptor protein Smi1;extra_copy_number=0;Name=smi1
+II	Liftoff	CDS	3162380	3163894	.	+	0	ID=SPBC30D10.17c.1:CDS:1;Parent=SPBC30D10.17c.1;product=beta-glucan synthase adaptor protein Smi1;extra_copy_number=0;Name=smi1
+II	TBtools	gene	3164290	3165298	.	-	.	ID=SPBC30D10.16;Name=pha2;characterisation_status=biological role published;uniprot=O14361;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC30D10.16_0
+II	GSAman	mRNA	3164290	3165298	.	-	.	ID=SPBC30D10.16.1;Parent=SPBC30D10.16;product=phrenate dehydratase;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=pha2
+II	GSAman	exon	3164290	3164999	.	-	.	ID=SPBC30D10.16.1:exon:3;Parent=SPBC30D10.16.1;product=phrenate dehydratase;extra_copy_number=0;Name=pha2
+II	GSAman	exon	3165045	3165099	.	-	.	ID=SPBC30D10.16.1:exon:2;Parent=SPBC30D10.16.1;product=phrenate dehydratase;extra_copy_number=0;Name=pha2
+II	GSAman	exon	3165245	3165298	.	-	.	ID=SPBC30D10.16.1:exon:1;Parent=SPBC30D10.16.1;product=phrenate dehydratase;extra_copy_number=0;Name=pha2
+II	GSAman	CDS	3164290	3164999	.	-	2	ID=SPBC30D10.16.1:CDS:3;Parent=SPBC30D10.16.1;product=phrenate dehydratase;extra_copy_number=0;Name=pha2
+II	GSAman	CDS	3165045	3165099	.	-	0	ID=SPBC30D10.16.1:CDS:2;Parent=SPBC30D10.16.1;product=phrenate dehydratase;extra_copy_number=0;Name=pha2
+II	GSAman	CDS	3165245	3165298	.	-	0	ID=SPBC30D10.16.1:CDS:1;Parent=SPBC30D10.16.1;product=phrenate dehydratase;extra_copy_number=0;Name=pha2
+II	Liftoff	gene	3166014	3167564	.	-	.	ID=SPBC30D10.15;Name=naf1;characterisation_status=biological role inferred;uniprot=O14360;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC30D10.15_0
+II	Liftoff	mRNA	3166014	3167564	.	-	.	ID=SPBC30D10.15.1;Parent=SPBC30D10.15;product=snoRNP assembly factor Naf1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=naf1
+II	Liftoff	exon	3166014	3167564	.	-	.	ID=SPBC30D10.15.1:exon:1;Parent=SPBC30D10.15.1;product=snoRNP assembly factor Naf1;extra_copy_number=0;Name=naf1
+II	Liftoff	CDS	3166014	3167564	.	-	0	ID=SPBC30D10.15.1:CDS:1;Parent=SPBC30D10.15.1;product=snoRNP assembly factor Naf1;extra_copy_number=0;Name=naf1
+II	Liftoff	gene	3168063	3168812	.	-	.	ID=SPBC30D10.14;characterisation_status=conserved unknown;uniprot=O14359;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC30D10.14_0;Name=SPBC30D10.14
+II	Liftoff	mRNA	3168063	3168812	.	-	.	ID=SPBC30D10.14.1;Parent=SPBC30D10.14;product=dienelactone hydrolase family;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPBC30D10.14
+II	Liftoff	exon	3168063	3168812	.	-	.	ID=SPBC30D10.14.1:exon:1;Parent=SPBC30D10.14.1;product=dienelactone hydrolase family;extra_copy_number=0;Name=SPBC30D10.14
+II	Liftoff	CDS	3168063	3168812	.	-	0	ID=SPBC30D10.14.1:CDS:1;Parent=SPBC30D10.14.1;product=dienelactone hydrolase family;extra_copy_number=0;Name=SPBC30D10.14

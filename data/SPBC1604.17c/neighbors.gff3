@@ -1,0 +1,30 @@
+II	Liftoff	gene	3995485	3997461	.	+	.	ID=SPBC1604.19c;Name=trs8501;characterisation_status=biological role inferred;uniprot=O94731;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1604.19c_0
+II	Liftoff	mRNA	3995485	3997461	.	+	.	ID=SPBC1604.19c.1;Parent=SPBC1604.19c;product=TRAPP III complex subunit Trs85a;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=trs8501
+II	Liftoff	exon	3995485	3997461	.	+	.	ID=SPBC1604.19c.1:exon:1;Parent=SPBC1604.19c.1;product=TRAPP III complex subunit Trs85a;extra_copy_number=0;Name=trs8501
+II	Liftoff	CDS	3995485	3997461	.	+	0	ID=SPBC1604.19c.1:CDS:1;Parent=SPBC1604.19c.1;product=TRAPP III complex subunit Trs85a;extra_copy_number=0;Name=trs8501
+II	Liftoff	gene	3998171	3999624	.	+	.	ID=SPBC1604.18c;Name=cmp7;characterisation_status=biological role published;uniprot=O94730;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1604.18c_0
+II	Liftoff	mRNA	3998171	3999624	.	+	.	ID=SPBC1604.18c.1;Parent=SPBC1604.18c;product=ESCRT III complex subunit, nuclear envelope specific subunit Cmp7;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=cmp7
+II	Liftoff	exon	3998171	3998449	.	+	.	ID=SPBC1604.18c.1:exon:1;Parent=SPBC1604.18c.1;product=ESCRT III complex subunit, nuclear envelope specific subunit Cmp7;extra_copy_number=0;Name=cmp7
+II	Liftoff	exon	3998493	3998894	.	+	.	ID=SPBC1604.18c.1:exon:2;Parent=SPBC1604.18c.1;product=ESCRT III complex subunit, nuclear envelope specific subunit Cmp7;extra_copy_number=0;Name=cmp7
+II	Liftoff	exon	3998956	3999624	.	+	.	ID=SPBC1604.18c.1:exon:3;Parent=SPBC1604.18c.1;product=ESCRT III complex subunit, nuclear envelope specific subunit Cmp7;extra_copy_number=0;Name=cmp7
+II	Liftoff	CDS	3998171	3998449	.	+	0	ID=SPBC1604.18c.1:CDS:1;Parent=SPBC1604.18c.1;product=ESCRT III complex subunit, nuclear envelope specific subunit Cmp7;extra_copy_number=0;Name=cmp7
+II	Liftoff	CDS	3998493	3998894	.	+	0	ID=SPBC1604.18c.1:CDS:2;Parent=SPBC1604.18c.1;product=ESCRT III complex subunit, nuclear envelope specific subunit Cmp7;extra_copy_number=0;Name=cmp7
+II	Liftoff	CDS	3998956	3999624	.	+	0	ID=SPBC1604.18c.1:CDS:3;Parent=SPBC1604.18c.1;product=ESCRT III complex subunit, nuclear envelope specific subunit Cmp7;extra_copy_number=0;Name=cmp7
+II	TBtools	gene	4000122	4001617	.	+	.	ID=SPBC1604.17c;Name=tti2;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1604.17c_0
+II	GSAman	mRNA	4000122	4001617	.	+	.	ID=SPBC1604.17c.1;Parent=SPBC1604.17c;product=TTT co-chaperone complex subunit Tti2;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=tti2
+II	GSAman	exon	4000122	4000196	.	+	.	ID=SPBC1604.17c.1:exon:1;Parent=SPBC1604.17c.1;product=TTT co-chaperone complex subunit Tti2;extra_copy_number=0;Name=tti2
+II	GSAman	exon	4000241	4000352	.	+	.	ID=SPBC1604.17c.1:exon:2;Parent=SPBC1604.17c.1;product=TTT co-chaperone complex subunit Tti2;extra_copy_number=0;Name=tti2
+II	GSAman	exon	4000395	4001245	.	+	.	ID=SPBC1604.17c.1:exon:3;Parent=SPBC1604.17c.1;product=TTT co-chaperone complex subunit Tti2;extra_copy_number=0;Name=tti2
+II	GSAman	exon	4001294	4001617	.	+	.	ID=SPBC1604.17c.1:exon:4;Parent=SPBC1604.17c.1;product=TTT co-chaperone complex subunit Tti2;extra_copy_number=0;Name=tti2
+II	GSAman	CDS	4000122	4000196	.	+	0	ID=SPBC1604.17c.1:CDS:1;Parent=SPBC1604.17c.1;product=TTT co-chaperone complex subunit Tti2;extra_copy_number=0;Name=tti2
+II	GSAman	CDS	4000241	4000352	.	+	0	ID=SPBC1604.17c.1:CDS:2;Parent=SPBC1604.17c.1;product=TTT co-chaperone complex subunit Tti2;extra_copy_number=0;Name=tti2
+II	GSAman	CDS	4000395	4001245	.	+	2	ID=SPBC1604.17c.1:CDS:3;Parent=SPBC1604.17c.1;product=TTT co-chaperone complex subunit Tti2;extra_copy_number=0;Name=tti2
+II	GSAman	CDS	4001294	4001617	.	+	0	ID=SPBC1604.17c.1:CDS:4;Parent=SPBC1604.17c.1;product=TTT co-chaperone complex subunit Tti2;extra_copy_number=0;Name=tti2
+II	Liftoff	gene	4001707	4002306	.	+	.	ID=SPBC1604.16c;characterisation_status=conserved unknown;uniprot=O94728;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1604.16c_0;Name=SPBC1604.16c
+II	Liftoff	mRNA	4001707	4002306	.	+	.	ID=SPBC1604.16c.1;Parent=SPBC1604.16c;product=RNA-binding protein, G-patch type, human GPANK1 ortholog;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPBC1604.16c
+II	Liftoff	exon	4001707	4002306	.	+	.	ID=SPBC1604.16c.1:exon:1;Parent=SPBC1604.16c.1;product=RNA-binding protein, G-patch type, human GPANK1 ortholog;extra_copy_number=0;Name=SPBC1604.16c
+II	Liftoff	CDS	4001707	4002306	.	+	0	ID=SPBC1604.16c.1:CDS:1;Parent=SPBC1604.16c.1;product=RNA-binding protein, G-patch type, human GPANK1 ortholog;extra_copy_number=0;Name=SPBC1604.16c
+II	Liftoff	gene	4002495	4004132	.	-	.	ID=SPBC1604.15;Name=gpi16;characterisation_status=biological role inferred;uniprot=O94380;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC1604.15_0
+II	Liftoff	mRNA	4002495	4004132	.	-	.	ID=SPBC1604.15.1;Parent=SPBC1604.15;product=GPI-anchor transamidase complex subunit Pig-T, Gpi16;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=gpi16
+II	Liftoff	exon	4002495	4004132	.	-	.	ID=SPBC1604.15.1:exon:1;Parent=SPBC1604.15.1;product=GPI-anchor transamidase complex subunit Pig-T, Gpi16;extra_copy_number=0;Name=gpi16
+II	Liftoff	CDS	4002495	4004132	.	-	0	ID=SPBC1604.15.1:CDS:1;Parent=SPBC1604.15.1;product=GPI-anchor transamidase complex subunit Pig-T, Gpi16;extra_copy_number=0;Name=gpi16

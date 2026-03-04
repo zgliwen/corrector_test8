@@ -1,0 +1,30 @@
+II	Liftoff	gene	2136249	2137916	.	+	.	ID=SPBC29A3.06;Name=utp18;characterisation_status=biological role published;uniprot=A0AAN2H6F9;so_term_name=protein_coding_gene;coverage=0.999;sequence_ID=0.999;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC29A3.06_0
+II	Liftoff	mRNA	2136249	2137916	.	+	.	ID=SPBC29A3.06.1;Parent=SPBC29A3.06;product=small subunit processome, CGI-48 family Utp18;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0;Name=utp18
+II	Liftoff	exon	2136249	2137916	.	+	.	ID=SPBC29A3.06.1:exon:1;Parent=SPBC29A3.06.1;product=small subunit processome, CGI-48 family Utp18;extra_copy_number=0;Name=utp18
+II	Liftoff	CDS	2136249	2137916	.	+	0	ID=SPBC29A3.06.1:CDS:1;Parent=SPBC29A3.06.1;product=small subunit processome, CGI-48 family Utp18;extra_copy_number=0;Name=utp18
+II	Liftoff	gene	2138278	2138715	.	-	.	ID=SPBC29A3.07c;Name=sap14;characterisation_status=biological role published;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC29A3.07c_0
+II	Liftoff	mRNA	2138278	2138715	.	-	.	ID=SPBC29A3.07c.1;Parent=SPBC29A3.07c;product=U2 snRNP-associated protein SF3B14 Sap14;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=sap14
+II	Liftoff	exon	2138278	2138378	.	-	.	ID=SPBC29A3.07c.1:exon:2;Parent=SPBC29A3.07c.1;product=U2 snRNP-associated protein SF3B14 Sap14;extra_copy_number=0;Name=sap14
+II	Liftoff	exon	2138472	2138715	.	-	.	ID=SPBC29A3.07c.1:exon:1;Parent=SPBC29A3.07c.1;product=U2 snRNP-associated protein SF3B14 Sap14;extra_copy_number=0;Name=sap14
+II	Liftoff	CDS	2138278	2138378	.	-	2	ID=SPBC29A3.07c.1:CDS:2;Parent=SPBC29A3.07c.1;product=U2 snRNP-associated protein SF3B14 Sap14;extra_copy_number=0;Name=sap14
+II	Liftoff	CDS	2138472	2138715	.	-	0	ID=SPBC29A3.07c.1:CDS:1;Parent=SPBC29A3.07c.1;product=U2 snRNP-associated protein SF3B14 Sap14;extra_copy_number=0;Name=sap14
+II	Liftoff	gene	2141053	2141844	.	+	.	ID=SPBC29A3.08;Name=pof4;characterisation_status=biological role inferred;uniprot=O59671;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=0.998;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC29A3.08_0
+II	Liftoff	mRNA	2141053	2141844	.	+	.	ID=SPBC29A3.08.1;Parent=SPBC29A3.08;product=elongin-A, F-box protein Pof4;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0;Name=pof4
+II	Liftoff	exon	2141053	2141844	.	+	.	ID=SPBC29A3.08.1:exon:1;Parent=SPBC29A3.08.1;product=elongin-A, F-box protein Pof4;extra_copy_number=0;Name=pof4
+II	Liftoff	CDS	2141053	2141844	.	+	0	ID=SPBC29A3.08.1:CDS:1;Parent=SPBC29A3.08.1;product=elongin-A, F-box protein Pof4;extra_copy_number=0;Name=pof4
+II	Liftoff	gene	2142235	2144445	.	-	.	ID=SPBC29A3.09c;Name=gcn20;characterisation_status=biological role inferred;uniprot=O59672;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC29A3.09c_0
+II	Liftoff	mRNA	2142235	2144445	.	-	.	ID=SPBC29A3.09c.1;Parent=SPBC29A3.09c;product=AAA family ATPase Gcn20;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=gcn20
+II	Liftoff	exon	2142235	2144445	.	-	.	ID=SPBC29A3.09c.1:exon:1;Parent=SPBC29A3.09c.1;product=AAA family ATPase Gcn20;extra_copy_number=0;Name=gcn20
+II	Liftoff	CDS	2142235	2144445	.	-	0	ID=SPBC29A3.09c.1:CDS:1;Parent=SPBC29A3.09c.1;product=AAA family ATPase Gcn20;extra_copy_number=0;Name=gcn20
+II	Liftoff	gene	2145119	2145623	.	-	.	ID=SPBC29A3.10c;Name=atp14;characterisation_status=biological role inferred;uniprot=O59673;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPBC29A3.10c_0
+II	Liftoff	mRNA	2145119	2145623	.	-	.	ID=SPBC29A3.10c.1;Parent=SPBC29A3.10c;product=F1-FO ATP synthase F(o) subunit H, Atp14;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=atp14
+II	Liftoff	exon	2145119	2145142	.	-	.	ID=SPBC29A3.10c.1:exon:5;Parent=SPBC29A3.10c.1;product=F1-FO ATP synthase F(o) subunit H, Atp14;extra_copy_number=0;Name=atp14
+II	Liftoff	exon	2145189	2145379	.	-	.	ID=SPBC29A3.10c.1:exon:4;Parent=SPBC29A3.10c.1;product=F1-FO ATP synthase F(o) subunit H, Atp14;extra_copy_number=0;Name=atp14
+II	Liftoff	exon	2145432	2145467	.	-	.	ID=SPBC29A3.10c.1:exon:3;Parent=SPBC29A3.10c.1;product=F1-FO ATP synthase F(o) subunit H, Atp14;extra_copy_number=0;Name=atp14
+II	Liftoff	exon	2145516	2145561	.	-	.	ID=SPBC29A3.10c.1:exon:2;Parent=SPBC29A3.10c.1;product=F1-FO ATP synthase F(o) subunit H, Atp14;extra_copy_number=0;Name=atp14
+II	Liftoff	exon	2145609	2145623	.	-	.	ID=SPBC29A3.10c.1:exon:1;Parent=SPBC29A3.10c.1;product=F1-FO ATP synthase F(o) subunit H, Atp14;extra_copy_number=0;Name=atp14
+II	Liftoff	CDS	2145119	2145142	.	-	0	ID=SPBC29A3.10c.1:CDS:5;Parent=SPBC29A3.10c.1;product=F1-FO ATP synthase F(o) subunit H, Atp14;extra_copy_number=0;Name=atp14
+II	Liftoff	CDS	2145189	2145379	.	-	2	ID=SPBC29A3.10c.1:CDS:4;Parent=SPBC29A3.10c.1;product=F1-FO ATP synthase F(o) subunit H, Atp14;extra_copy_number=0;Name=atp14
+II	Liftoff	CDS	2145432	2145467	.	-	2	ID=SPBC29A3.10c.1:CDS:3;Parent=SPBC29A3.10c.1;product=F1-FO ATP synthase F(o) subunit H, Atp14;extra_copy_number=0;Name=atp14
+II	Liftoff	CDS	2145516	2145561	.	-	0	ID=SPBC29A3.10c.1:CDS:2;Parent=SPBC29A3.10c.1;product=F1-FO ATP synthase F(o) subunit H, Atp14;extra_copy_number=0;Name=atp14
+II	Liftoff	CDS	2145609	2145623	.	-	0	ID=SPBC29A3.10c.1:CDS:1;Parent=SPBC29A3.10c.1;product=F1-FO ATP synthase F(o) subunit H, Atp14;extra_copy_number=0;Name=atp14

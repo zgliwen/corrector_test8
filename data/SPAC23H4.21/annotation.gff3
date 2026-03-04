@@ -1,0 +1,46 @@
+I	Liftoff	gene	1590821	1592047	.	+	.	ID=SPAC23H4.16c;Name=not11;characterisation_status=biological role inferred;uniprot=O13957;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC23H4.16c_0
+I	Liftoff	mRNA	1590821	1592047	.	+	.	ID=SPAC23H4.16c.1;Parent=SPAC23H4.16c;product=CCR4-Not complex subunit 11;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1591300	1591491	.	+	.	ID=SPAC23H4.16c.1:exon:3;Parent=SPAC23H4.16c.1;product=CCR4-Not complex subunit 11;extra_copy_number=0
+I	Liftoff	exon	1591550	1592047	.	+	.	ID=SPAC23H4.16c.1:exon:4;Parent=SPAC23H4.16c.1;product=CCR4-Not complex subunit 11;extra_copy_number=0
+I	Liftoff	CDS	1591300	1591491	.	+	0	ID=SPAC23H4.16c.1:CDS:3;Parent=SPAC23H4.16c.1;product=CCR4-Not complex subunit 11;extra_copy_number=0
+I	Liftoff	CDS	1591550	1592047	.	+	0	ID=SPAC23H4.16c.1:CDS:4;Parent=SPAC23H4.16c.1;product=CCR4-Not complex subunit 11;extra_copy_number=0
+I	Liftoff	gene	1592263	1594614	.	-	.	ID=SPAC23H4.15;Name=tsr1;characterisation_status=biological role inferred;uniprot=O13956;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC23H4.15_0
+I	Liftoff	mRNA	1592263	1594614	.	-	.	ID=SPAC23H4.15.1;Parent=SPAC23H4.15;product=ribosome biogenesis protein Tsr1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1592263	1594614	.	-	.	ID=SPAC23H4.15.1:exon:1;Parent=SPAC23H4.15.1;product=ribosome biogenesis protein Tsr1;extra_copy_number=0
+I	Liftoff	CDS	1592263	1594614	.	-	0	ID=SPAC23H4.15.1:CDS:1;Parent=SPAC23H4.15.1;product=ribosome biogenesis protein Tsr1;extra_copy_number=0
+I	Liftoff	gene	1595032	1597950	.	-	.	ID=SPAC23H4.14;Name=vam6;characterisation_status=biological role published;uniprot=O13955;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC23H4.14_0
+I	Liftoff	mRNA	1595032	1597950	.	-	.	ID=SPAC23H4.14.1;Parent=SPAC23H4.14;product=HOPS complex RabGEF subunit Vam6;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1595032	1595104	.	-	.	ID=SPAC23H4.14.1:exon:5;Parent=SPAC23H4.14.1;product=HOPS complex RabGEF subunit Vam6;extra_copy_number=0
+I	Liftoff	exon	1595164	1597552	.	-	.	ID=SPAC23H4.14.1:exon:4;Parent=SPAC23H4.14.1;product=HOPS complex RabGEF subunit Vam6;extra_copy_number=0
+I	Liftoff	exon	1597599	1597703	.	-	.	ID=SPAC23H4.14.1:exon:3;Parent=SPAC23H4.14.1;product=HOPS complex RabGEF subunit Vam6;extra_copy_number=0
+I	Liftoff	exon	1597755	1597832	.	-	.	ID=SPAC23H4.14.1:exon:2;Parent=SPAC23H4.14.1;product=HOPS complex RabGEF subunit Vam6;extra_copy_number=0
+I	Liftoff	exon	1597878	1597950	.	-	.	ID=SPAC23H4.14.1:exon:1;Parent=SPAC23H4.14.1;product=HOPS complex RabGEF subunit Vam6;extra_copy_number=0
+I	Liftoff	CDS	1595032	1595104	.	-	1	ID=SPAC23H4.14.1:CDS:5;Parent=SPAC23H4.14.1;product=HOPS complex RabGEF subunit Vam6;extra_copy_number=0
+I	Liftoff	CDS	1595164	1597552	.	-	2	ID=SPAC23H4.14.1:CDS:4;Parent=SPAC23H4.14.1;product=HOPS complex RabGEF subunit Vam6;extra_copy_number=0
+I	Liftoff	CDS	1597599	1597703	.	-	2	ID=SPAC23H4.14.1:CDS:3;Parent=SPAC23H4.14.1;product=HOPS complex RabGEF subunit Vam6;extra_copy_number=0
+I	Liftoff	CDS	1597755	1597832	.	-	2	ID=SPAC23H4.14.1:CDS:2;Parent=SPAC23H4.14.1;product=HOPS complex RabGEF subunit Vam6;extra_copy_number=0
+I	Liftoff	CDS	1597878	1597950	.	-	0	ID=SPAC23H4.14.1:CDS:1;Parent=SPAC23H4.14.1;product=HOPS complex RabGEF subunit Vam6;extra_copy_number=0
+I	TBtools	gene	1598520	1598902	.	-	.	ID=SPAC23H4.21;characterisation_status=conserved unknown;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC23H4.21_0
+I	GSAman	mRNA	1598520	1598902	.	-	.	ID=SPAC23H4.21.1;Parent=SPAC23H4.21;product=DUF4050 family protein, conserved in fungi and plants;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+I	GSAman	exon	1598520	1598603	.	-	.	ID=SPAC23H4.21.1:exon:2;Parent=SPAC23H4.21.1;product=DUF4050 family protein, conserved in fungi and plants;extra_copy_number=0
+I	GSAman	exon	1598696	1598902	.	-	.	ID=SPAC23H4.21.1:exon:1;Parent=SPAC23H4.21.1;product=DUF4050 family protein, conserved in fungi and plants;extra_copy_number=0
+I	GSAman	CDS	1598520	1598603	.	-	0	ID=SPAC23H4.21.1:CDS:2;Parent=SPAC23H4.21.1;product=DUF4050 family protein, conserved in fungi and plants;extra_copy_number=0
+I	GSAman	CDS	1598696	1598902	.	-	0	ID=SPAC23H4.21.1:CDS:1;Parent=SPAC23H4.21.1;product=DUF4050 family protein, conserved in fungi and plants;extra_copy_number=0
+I	Liftoff	gene	1599200	1599834	.	+	.	ID=SPAC23H4.13c;characterisation_status=Schizosaccharomyces specific protein, uncharacterized;uniprot=O13954;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC23H4.13c_0
+I	Liftoff	mRNA	1599200	1599834	.	+	.	ID=SPAC23H4.13c.1;Parent=SPAC23H4.13c;product=Schizosaccharomyces specific protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1599200	1599370	.	+	.	ID=SPAC23H4.13c.1:exon:1;Parent=SPAC23H4.13c.1;product=Schizosaccharomyces specific protein;extra_copy_number=0
+I	Liftoff	exon	1599451	1599834	.	+	.	ID=SPAC23H4.13c.1:exon:2;Parent=SPAC23H4.13c.1;product=Schizosaccharomyces specific protein;extra_copy_number=0
+I	Liftoff	CDS	1599200	1599370	.	+	0	ID=SPAC23H4.13c.1:CDS:1;Parent=SPAC23H4.13c.1;product=Schizosaccharomyces specific protein;extra_copy_number=0
+I	Liftoff	CDS	1599451	1599834	.	+	0	ID=SPAC23H4.13c.1:CDS:2;Parent=SPAC23H4.13c.1;product=Schizosaccharomyces specific protein;extra_copy_number=0
+I	Liftoff	gene	1599996	1601058	.	-	.	ID=SPAC23H4.12;Name=alp13;characterisation_status=biological role published;uniprot=O13953;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC23H4.12_0
+I	Liftoff	mRNA	1599996	1601058	.	-	.	ID=SPAC23H4.12.1;Parent=SPAC23H4.12;product=Clr6 histone deacetylase complex, chromodomain subunit Alp13/Eaf3;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1599996	1600080	.	-	.	ID=SPAC23H4.12.1:exon:2;Parent=SPAC23H4.12.1;product=Clr6 histone deacetylase complex, chromodomain subunit Alp13/Eaf3;extra_copy_number=0
+I	Liftoff	exon	1600130	1601058	.	-	.	ID=SPAC23H4.12.1:exon:1;Parent=SPAC23H4.12.1;product=Clr6 histone deacetylase complex, chromodomain subunit Alp13/Eaf3;extra_copy_number=0
+I	Liftoff	CDS	1599996	1600080	.	-	1	ID=SPAC23H4.12.1:CDS:2;Parent=SPAC23H4.12.1;product=Clr6 histone deacetylase complex, chromodomain subunit Alp13/Eaf3;extra_copy_number=0
+I	Liftoff	CDS	1600130	1601058	.	-	0	ID=SPAC23H4.12.1:CDS:1;Parent=SPAC23H4.12.1;product=Clr6 histone deacetylase complex, chromodomain subunit Alp13/Eaf3;extra_copy_number=0
+I	Liftoff	gene	1601462	1602099	.	+	.	ID=SPAC23H4.11c;Name=cnl2;characterisation_status=biological role published;uniprot=O13952;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC23H4.11c_0
+I	Liftoff	mRNA	1601462	1602099	.	+	.	ID=SPAC23H4.11c.1;Parent=SPAC23H4.11c;product=centromere localized protein Cnl2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	1601462	1601898	.	+	.	ID=SPAC23H4.11c.1:exon:1;Parent=SPAC23H4.11c.1;product=centromere localized protein Cnl2;extra_copy_number=0
+I	Liftoff	exon	1601970	1602099	.	+	.	ID=SPAC23H4.11c.1:exon:2;Parent=SPAC23H4.11c.1;product=centromere localized protein Cnl2;extra_copy_number=0
+I	Liftoff	CDS	1601462	1601898	.	+	0	ID=SPAC23H4.11c.1:CDS:1;Parent=SPAC23H4.11c.1;product=centromere localized protein Cnl2;extra_copy_number=0
+I	Liftoff	CDS	1601970	1602099	.	+	1	ID=SPAC23H4.11c.1:CDS:2;Parent=SPAC23H4.11c.1;product=centromere localized protein Cnl2;extra_copy_number=0

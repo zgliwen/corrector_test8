@@ -1,0 +1,4 @@
+track name="Neighbor genes" description="Target +/- 2 genes" itemRgb=On
+III	34360	35332	tdk8	0	-	34360	35332	0,0,150
+III	37093	37429	SPCP20C8.02c	0	-	37093	37429	0,0,150
+III	38529	39402	tdk9	0	+	38529	39402	0,0,150
